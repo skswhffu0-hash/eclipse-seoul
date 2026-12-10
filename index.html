@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#05060c">
+<title>이클립스 서울: 제7경계선 — 크랙 4부작 세계관</title>
+<meta name="description" content="밤마다 서울에 이계 균열이 열린다. 심연 경계, 세 개의 코드, 그리고 다가오는 완전 일식. 크랙 4부작 &lt;이클립스 서울: 제7경계선&gt; 공식 세계관 아카이브.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="이클립스 서울: 제7경계선">
+<meta property="og:description" content="밤이 되면 서울의 지도가 다시 그려진다. 심연 경계 · 3대 세력 · 3개의 코드 · 완전 일식.">
+<meta property="og:locale" content="ko_KR">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305060c'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%2335e5f0' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='17' fill='%2305060c'/%3E%3Ccircle cx='40' cy='24' r='15' fill='%2305060c'/%3E%3Cpath d='M20 46 L44 18' stroke='%23ff2e52' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg" aria-hidden="true">
+  <div class="bg-grid"></div>
+  <div class="bg-aurora a1"></div>
+  <div class="bg-aurora a2"></div>
+  <div class="bg-aurora a3"></div>
+  <div class="bg-rift"></div>
+  <div class="bg-noise"></div>
+  <div class="bg-vignette"></div>
+</div>
+
+<a class="skip" href="#main">본문으로</a>
+
+<header class="topbar" id="topbar">
+  <a class="brand" href="#top">
+    <span class="brand-mark" aria-hidden="true">
+      <svg viewBox="0 0 32 32" width="22" height="22"><circle cx="16" cy="16" r="10" fill="none" stroke="currentColor" stroke-width="1.6"/><circle cx="21" cy="11" r="9" fill="#05060c"/><path d="M9 25 L24 7" stroke="#ff2e52" stroke-width="1.6"/></svg>
+    </span>
+    <span class="brand-text">
+      <b>ECLIPSE SEOUL</b>
+      <i>제7경계선</i>
+    </span>
+  </a>
+  <nav class="tabs" role="tablist" aria-label="세계관 섹션">
+    <button class="tab is-active" role="tab" id="tab-world" aria-controls="panel-world" aria-selected="true" data-panel="world">세계관</button>
+    <button class="tab" role="tab" id="tab-faction" aria-controls="panel-faction" aria-selected="false" data-panel="faction" tabindex="-1">세력</button>
+    <button class="tab" role="tab" id="tab-works" aria-controls="panel-works" aria-selected="false" data-panel="works" tabindex="-1">4부작</button>
+    <button class="tab" role="tab" id="tab-guide" aria-controls="panel-guide" aria-selected="false" data-panel="guide" tabindex="-1">플레이</button>
+  </nav>
+</header>
+
+<main id="main">
+  <!-- ═══════════ HERO ═══════════ -->
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <p class="eyebrow reveal"><span class="dot"></span>CRACK ORIGINAL · 도시 판타지 4부작</p>
+      <h1 class="hero-title reveal">
+        <span class="t-en">ECLIPSE</span>
+        <span class="t-en">SEOUL</span>
+        <span class="t-kr">이클립스 서울<span class="colon">:</span> 제7경계선</span>
+      </h1>
+      <p class="hero-lead reveal">
+        밤이 되면 서울의 지도가 다시 그려진다.<br>
+        심연 경계가 열리고, 괴이가 법을 대신하며,<br>
+        사람들은 아무 일도 없었다는 얼굴로 아침을 맞는다.
+      </p>
+      <div class="hero-actions reveal">
+        <button class="btn btn-primary" type="button" data-goto="world">
+          세계관 열람 <span aria-hidden="true">→</span>
+        </button>
+        <a class="btn btn-ghost" href="#panel-works" data-goto="works">
+          4부작 보기
+        </a>
+      </div>
+      <ul class="hero-stats reveal" aria-label="작품 개요">
+        <li><b>04</b><span>부작</span></li>
+        <li><b>3</b><span>대 세력</span></li>
+        <li><b>3</b><span>개의 코드</span></li>
+        <li><b>600</b><span>장 대작</span></li>
+      </ul>
+    </div>
+    <div class="hero-seal" aria-hidden="true">
+      <div class="seal-ring r1"></div>
+      <div class="seal-ring r2"></div>
+      <div class="seal-ring r3"></div>
+      <div class="seal-core"><span>TOTAL<br>ECLIPSE</span></div>
+      <div class="seal-tick">D-?</div>
+    </div>
+    <div class="scroll-hint" aria-hidden="true"><span></span>SCROLL</div>
+  </section>
+
+  <!-- ═══════════ WORLD ═══════════ -->
+  <section class="panel is-active" id="panel-world" role="tabpanel" aria-labelledby="tab-world" tabindex="0">
+    <header class="section-head reveal">
+      <p class="kicker">WORLD SETTING</p>
+      <h2>세계관 <em>— 서울은 아직 지도 위에 없다</em></h2>
+      <p class="section-desc">해가 지면 행정구역 대신 경계선이 남는다. 이 페이지는 그 경계선 밖의 기록이다.</p>
+    </header>
+
+    <div class="lore-grid">
+      <article class="card lore-card reveal" style="--accent:var(--cyan)">
+        <p class="lore-no">01</p>
+        <h3>심연 경계 <span class="en">ABYSS LINE</span></h3>
+        <p>밤마다 서울 일부 구역에 이계로 통하는 균열이 열린다. 낮의 법과 밤의 법이 서로 다른 도시에서, 이능 범죄와 괴이가 경계선을 넘나든다. 시민들은 균열을 '지하철 지연'이나 '가스 냄새' 정도로만 안다.</p>
+        <ul class="tags"><li>야간 개방</li><li>이능 범죄</li><li>괴이 출현</li></ul>
+      </article>
+
+      <article class="card lore-card reveal" style="--accent:var(--violet)">
+        <p class="lore-no">02</p>
+        <h3>제0경계 붕괴 <span class="en">THE 0TH COLLAPSE</span></h3>
+        <p>3년 전, 가장 안쪽 경계가 무너진 대참사. 그날 서울에서 사라진 것은 사람만이 아니었다. <strong>세 개의 핵심 코드</strong>가 함께 봉인되었고, 공식 기록은 그 밤을 '미상의 대형 사고'로 정리했다.</p>
+        <ul class="tags"><li>3년 전</li><li>봉인된 코드 3</li><li>삭제된 기록</li></ul>
+      </article>
+
+      <article class="card lore-card reveal" style="--accent:var(--red)">
+        <p class="lore-no">03</p>
+        <h3>완전 일식 <span class="en">TOTAL ECLIPSE</span></h3>
+        <p>봉인되었던 코드가 다시 깨어나고 있다. 세 코드가 한자리에 모이는 순간, 서울 전체가 하나의 경계 안으로 삼켜진다. 사람들은 그것을 재앙이라 부르고, 누군가는 그것을 <em>완성</em>이라 부른다.</p>
+        <ul class="tags"><li>최종 재앙</li><li>코드 각성</li><li>서울 전역</li></ul>
+      </article>
+    </div>
+
+    <div class="split">
+      <div class="card codes reveal">
+        <header class="mini-head">
+          <h3>핵심 코드 <span class="en">CORE CODES</span></h3>
+          <p>제0경계 붕괴와 함께 사라진 세 개의 열쇠</p>
+        </header>
+        <ol class="code-list">
+          <li>
+            <span class="code-id">CODE Ⅰ</span>
+            <span class="code-state s-lock">봉인</span>
+            <p>첫 번째 단서와 함께 모습을 드러낸다.</p>
+          </li>
+          <li>
+            <span class="code-id">CODE Ⅱ</span>
+            <span class="code-state s-warn">기록 조작</span>
+            <p>누군가의 손으로 존재가 지워진 흔적.</p>
+          </li>
+          <li>
+            <span class="code-id">CODE Ⅲ</span>
+            <span class="code-state s-live">각성 징후</span>
+            <p>멸망의 열쇠를 쥔 자에게서 반응한다.</p>
+          </li>
+        </ol>
+      </div>
+
+      <div class="card risk reveal">
+        <header class="mini-head">
+          <h3>심연 경계 위험도 <span class="en">THREAT INDEX</span></h3>
+          <p>야간 기준 · 세계관 설정</p>
+        </header>
+        <ul class="meters">
+          <li><span class="m-name">종로구</span><span class="m-bar"><i style="--w:92%"></i></span><span class="m-val">92</span></li>
+          <li><span class="m-name">중구</span><span class="m-bar"><i style="--w:78%"></i></span><span class="m-val">78</span></li>
+          <li><span class="m-name">강남구</span><span class="m-bar"><i style="--w:61%"></i></span><span class="m-val">61</span></li>
+          <li><span class="m-name">마포구</span><span class="m-bar"><i style="--w:54%"></i></span><span class="m-val">54</span></li>
+          <li><span class="m-name">송파구</span><span class="m-bar"><i style="--w:37%"></i></span><span class="m-val">37</span></li>
+        </ul>
+        <p class="meter-note">※ 위험도는 플레이 중 <code>!지도</code>로 확인할 수 있다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════ FACTION ═══════════ -->
+  <section class="panel" id="panel-faction" role="tabpanel" aria-labelledby="tab-faction" tabindex="0" hidden>
+    <header class="section-head reveal">
+      <p class="kicker">FACTIONS</p>
+      <h2>세 개의 세력, <em>하나의 서울</em></h2>
+      <p class="section-desc">질서를 지키는 자, 정보를 파는 자, 그리고 아무도 본 적 없는 자.</p>
+    </header>
+
+    <div class="faction-list">
+      <article class="card faction reveal" style="--accent:var(--cyan)">
+        <div class="f-top">
+          <span class="f-no">Ⅰ</span>
+          <div>
+            <h3>이클립스 <span class="en">ECLIPSE</span></h3>
+            <p class="f-role">국가 · 대기업 직속 이능력 관리국</p>
+          </div>
+        </div>
+        <p class="f-desc">표면적으로는 서울의 질서를 수호하는 공식 기관. 이능력자 등록, 경계 관리, 사건 은폐까지 모두 이들의 손을 거친다. 하지만 조직 깊은 곳에는 제0경계 붕괴의 진실이 봉인되어 있다.</p>
+        <ul class="tags"><li>공식 기관</li><li>이능력 통제</li><li>내부의 비밀</li></ul>
+      </article>
+
+      <article class="card faction reveal" style="--accent:var(--violet)">
+        <div class="f-top">
+          <span class="f-no">Ⅱ</span>
+          <div>
+            <h3>블랙 미러 <span class="en">BLACK MIRROR</span></h3>
+            <p class="f-role">서울 지하 암시장 최대 정보 길드</p>
+          </div>
+        </div>
+        <p class="f-desc">돈이 있으면 무엇이든 사고팔 수 있는 그림자 세력. 사람의 약점, 기관의 기밀, 그리고 조작된 기록까지 거래된다. 이들이 파는 것은 정보가 아니라 사람의 다음 선택이다.</p>
+        <ul class="tags"><li>정보 거래</li><li>암시장</li><li>기밀 매매</li></ul>
+      </article>
+
+      <article class="card faction reveal" style="--accent:var(--red)">
+        <div class="f-top">
+          <span class="f-no">Ⅲ</span>
+          <div>
+            <h3>제로 크라운 <span class="en">ZERO CROWN</span></h3>
+            <p class="f-role">제0경계 붕괴의 배후로 지목된 조직</p>
+          </div>
+        </div>
+        <p class="f-desc">3년 전 그 밤을 설계했다고 지목된 정체불명의 흑막. 이름 외에 확인된 것은 없고, 이름을 말한 사람은 모두 사라졌다. 이들의 목적은 파괴가 아니라 완전 일식의 완성이다.</p>
+        <ul class="tags"><li>정체불명</li><li>붕괴의 배후</li><li>완전 일식</li></ul>
+      </article>
+    </div>
+
+    <blockquote class="quote reveal">
+      “경계는 지켜지는 것이 아니라, <em>합의되는</em> 것이다.”
+      <cite>— 블랙 미러 거래 기록 中</cite>
+    </blockquote>
+  </section>
+
+  <!-- ═══════════ WORKS ═══════════ -->
+  <section class="panel" id="panel-works" role="tabpanel" aria-labelledby="tab-works" tabindex="0" hidden>
+    <header class="section-head reveal">
+      <p class="kicker">4-PART SERIES</p>
+      <h2>네 개의 이야기, <em>하나의 결말</em></h2>
+      <p class="section-desc">7편과 8편에서 모인 단서가, 9편과 10편에서 하나의 밤으로 수렴한다.</p>
+    </header>
+
+    <div class="works">
+      <article class="card work reveal" style="--accent:var(--cyan)">
+        <div class="w-head">
+          <span class="w-no">07</span>
+          <span class="w-badge soon">공개 예정</span>
+        </div>
+        <h3>강세아</h3>
+        <p class="w-role">이클립스 제1전투과 과장</p>
+        <p class="w-desc">최강의 냉혈 빙결·검술 이능력자. 3년 전 사건의 첫 번째 단서를 쥐고 있으며, 주인공과의 공명으로 폭주를 멈춘다.</p>
+        <ul class="tags"><li>빙결</li><li>검술</li><li>공명</li></ul>
+      </article>
+
+      <article class="card work reveal" style="--accent:var(--violet)">
+        <div class="w-head">
+          <span class="w-no">08</span>
+          <span class="w-badge soon">공개 예정</span>
+        </div>
+        <h3>윤채린</h3>
+        <p class="w-role">블랙 미러 정보상</p>
+        <p class="w-desc">조작된 기밀 기록과 두 번째 단서를 둘러싸고 주인공과 위험한 공조를 맺는다. 무엇을 알고 있는지, 무엇을 숨기는지 알 수 없는 여자.</p>
+        <ul class="tags"><li>정보상</li><li>조작된 기록</li><li>위험한 공조</li></ul>
+      </article>
+
+      <article class="card work reveal" style="--accent:var(--red)">
+        <div class="w-head">
+          <span class="w-no">09</span>
+          <span class="w-badge epic">본 히로인 · 600장 대작</span>
+        </div>
+        <h3>서하연</h3>
+        <p class="w-role">제0경계 붕괴의 유일한 생존자</p>
+        <p class="w-desc">멸망의 열쇠를 쥔 소녀. 두 갈래 출발점 — 7·8편의 인물들을 만나기 전에 시작하는 밤, 혹은 모두를 만나고 돌아온 뒤의 밤.</p>
+        <ul class="tags"><li>유일한 생존자</li><li>멸망의 열쇠</li><li>두 갈래 출발</li></ul>
+        <div class="w-progress"><span>600장</span><span class="w-track"><i style="--w:8%"></i></span></div>
+      </article>
+
+      <article class="card work work-final reveal" style="--accent:var(--gold)">
+        <div class="w-head">
+          <span class="w-no">10</span>
+          <span class="w-badge epic">전체 본스토리 · 600장 대작</span>
+        </div>
+        <h3>이클립스 서울<span class="colon">:</span> 완전 일식</h3>
+        <p class="w-role">멀티 히로인 총집합 본편</p>
+        <p class="w-desc">강세아 · 윤채린 · 서하연이 한 팀으로 모여, 서울을 삼키려는 마지막 밤을 향해 하나의 결말로 나아간다. 지금까지 모은 모든 단서가 여기서 값을 매긴다.</p>
+        <ul class="tags"><li>총집합</li><li>최종 결말</li><li>완전 일식</li></ul>
+        <div class="w-progress"><span>600장</span><span class="w-track"><i style="--w:8%"></i></span></div>
+      </article>
+    </div>
+
+    <p class="works-note reveal">※ 진행 상황과 공개 시점은 크랙 계정 <b>@H룬</b>에서 확인할 수 있습니다.</p>
+  </section>
+
+  <!-- ═══════════ GUIDE ═══════════ -->
+  <section class="panel" id="panel-guide" role="tabpanel" aria-labelledby="tab-guide" tabindex="0" hidden>
+    <header class="section-head reveal">
+      <p class="kicker">HOW TO PLAY</p>
+      <h2>플레이 가이드 <em>— 대화가 곧 선택이다</em></h2>
+      <p class="section-desc">크랙에서 작품을 열고, 채팅창에 명령을 입력하거나 직접 상황을 서술하면 된다.</p>
+    </header>
+
+    <ol class="steps reveal">
+      <li><span class="step-no">STEP 1</span><p>크랙에서 작품을 연다.</p></li>
+      <li><span class="step-no">STEP 2</span><p>프롤로그를 읽고 첫 선택지를 고른다.</p></li>
+      <li><span class="step-no">STEP 3</span><p>대화 중 언제든 아래 명령으로 상태를 확인한다.</p></li>
+    </ol>
+
+    <div class="card cmd-card reveal">
+      <header class="mini-head">
+        <h3>단축키 <span class="en">COMMANDS</span></h3>
+        <p>항목을 누르면 복사됩니다.</p>
+      </header>
+      <ul class="commands">
+        <li class="cmd" data-copy="!스탯" role="button" tabindex="0">
+          <code>!스탯</code>
+          <span>현재 능력치 · 공명률 · 상태 확인</span>
+          <b class="copy-flag">복사</b>
+        </li>
+        <li class="cmd" data-copy="!단서" role="button" tabindex="0">
+          <code>!단서</code>
+          <span>지금까지 모은 제0경계 붕괴 단서 확인</span>
+          <b class="copy-flag">복사</b>
+        </li>
+        <li class="cmd" data-copy="!호감도" role="button" tabindex="0">
+          <code>!호감도</code>
+          <span>동료 · 히로인 신뢰도와 관계 확인</span>
+          <b class="copy-flag">복사</b>
+        </li>
+        <li class="cmd" data-copy="!지도" role="button" tabindex="0">
+          <code>!지도</code>
+          <span>현재 서울 구역과 심연 경계 위험도 확인</span>
+          <b class="copy-flag">복사</b>
+        </li>
+        <li class="cmd" data-copy="!요약" role="button" tabindex="0">
+          <code>!요약</code>
+          <span>지금까지의 줄거리 · 현재 목표 요약</span>
+          <b class="copy-flag">복사</b>
+        </li>
+      </ul>
+    </div>
+
+    <div class="card tip-card reveal">
+      <h3>플레이 팁</h3>
+      <ul>
+        <li>명령은 대화를 끊지 않는다. 원하는 순간에 넣으면 된다.</li>
+        <li>선택지가 마음에 들지 않으면 직접 행동을 서술해도 이어진다.</li>
+        <li>7편·8편에서 모은 단서는 10편의 결말에 그대로 반영된다.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot-brand">
+    <p class="f-en">ECLIPSE SEOUL</p>
+    <p class="f-kr">이클립스 서울<span class="colon">:</span> 제7경계선</p>
+  </div>
+  <p class="foot-meta">크랙 4부작 세계관 아카이브 · 제작 <b>@H룬</b></p>
+  <p class="foot-small">본 페이지는 인터랙티브 스토리 플랫폼 <a href="https://crack.wrtn.ai" target="_blank" rel="noopener">크랙(CRACK)</a> 연재 작품의 세계관 소개 페이지입니다. 등장하는 인물·단체·사건은 모두 허구입니다.</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body>
+</html>
