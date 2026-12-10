@@ -31,7 +31,7 @@
   }
 
   /* ---------- tabs ---------- */
-  var TAB_ORDER = ['world', 'faction', 'works', 'guide'];
+  var TAB_ORDER = ['world', 'faction', 'works', 'gallery', 'guide'];
 
   function activate(name, opts) {
     opts = opts || {};
@@ -179,12 +179,140 @@
     });
   });
 
+  /* ---------- gallery (data driven) ---------- */
+  var GALLERY = window.ECLIPSE_GALLERY || [];
+  var FLAT = [];
+
+  function esc(s) {
+    return String(s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function buildGallery() {
+    var root = doc.getElementById('galleryRoot');
+    if (!root || !GALLERY.length) return;
+    var html = '';
+
+    GALLERY.forEach(function (ep) {
+      var cells = ep.items.map(function (it) {
+        var idx = FLAT.length;
+        var src = ep.dir + it.file;
+        FLAT.push({ src: src, cap: it.cap, kind: it.kind, no: ep.no, epTitle: ep.title });
+        return '<button class="g-item" type="button" data-i="' + idx + '" data-kind="' + esc(it.kind) + '" aria-label="' + esc(it.cap) + ' 크게 보기">' +
+          '<span class="g-tag">' + esc(it.kind) + '</span>' +
+          '<img src="' + src + '" alt="' + esc(it.cap) + '" loading="lazy" decoding="async" width="800" height="1067">' +
+          '<span class="g-cap">' + esc(it.cap) + '</span></button>';
+      }).join('');
+
+      html += '<section class="g-group"><header class="g-head">' +
+        '<span class="g-ep">EP.' + esc(ep.no) + '</span>' +
+        '<span class="g-title">' + esc(ep.title) + '</span>' +
+        '<span class="g-meta">' + esc(ep.character) + ' · <b>' + ep.items.length + '</b> CUTS</span>' +
+        '</header><div class="g-grid">' + cells + '</div></section>';
+    });
+
+    root.innerHTML = html;
+
+    // 4부작 카드의 썸네일 스트립과 이미지 수 문구를 같은 데이터로 채운다
+    doc.querySelectorAll('[data-ep]').forEach(function (box) {
+      var ep = GALLERY.filter(function (g) { return g.id === box.dataset.ep; })[0];
+      if (!ep) return;
+      box.innerHTML = ep.items.slice(0, 3).map(function (it) {
+        return '<img src="' + ep.dir + it.file + '" alt="" loading="lazy" decoding="async" width="200" height="200">';
+      }).join('');
+      box.addEventListener('click', function () { activate('gallery'); });
+    });
+
+    doc.querySelectorAll('[data-count-for]').forEach(function (btn) {
+      var id = btn.dataset.countFor || btn.getAttribute('data-count-for');
+      var ep = GALLERY.filter(function (g) { return g.id === id; })[0];
+      var span = btn.querySelector('span');
+      if (!ep) return;
+      if (span) span.textContent = '일러스트 ' + ep.items.length + '장 보기';
+      if (ep.url) {
+        var link = doc.createElement('a');
+        link.className = 'w-gallery-link is-external';
+        link.href = ep.url;
+        link.target = '_blank';
+        link.rel = 'noopener';
+        link.innerHTML = '크랙에서 플레이 <b aria-hidden="true">↗</b>';
+        btn.parentNode.insertBefore(link, btn.nextSibling);
+      }
+    });
+  }
+
+  /* ---------- lightbox ---------- */
+  var lb = doc.getElementById('lightbox');
+  var lbImg = doc.getElementById('lbImg');
+  var lbTitle = doc.getElementById('lbTitle');
+  var lbSub = doc.getElementById('lbSub');
+  var lbCount = doc.getElementById('lbCount');
+  var lbIndex = -1;
+  var lbLastFocus = null;
+
+  function showLb(i) {
+    var n = FLAT.length;
+    if (!n) return;
+    lbIndex = ((i % n) + n) % n;
+    var it = FLAT[lbIndex];
+    lbImg.src = it.src;
+    lbImg.alt = it.cap + ' 일러스트';
+    lbTitle.textContent = it.cap;
+    lbSub.textContent = 'EP.' + it.no + ' · ' + it.epTitle;
+    lbCount.textContent = (lbIndex + 1) + ' / ' + n;
+    [1, -1].forEach(function (d) { var p = new Image(); p.src = FLAT[(lbIndex + d + n) % n].src; });
+  }
+
+  function openLb(i) {
+    if (!lb) return;
+    lbLastFocus = doc.activeElement;
+    lb.hidden = false;
+    doc.body.classList.add('lb-open');
+    showLb(i);
+    requestAnimationFrame(function () { lb.classList.add('is-open'); });
+    var c = lb.querySelector('.lb-close');
+    if (c) c.focus({ preventScroll: true });
+  }
+
+  function closeLb() {
+    if (!lb || lb.hidden) return;
+    lb.classList.remove('is-open');
+    doc.body.classList.remove('lb-open');
+    setTimeout(function () { lb.hidden = true; }, 220);
+    if (lbLastFocus && lbLastFocus.focus) lbLastFocus.focus({ preventScroll: true });
+  }
+
+  if (lb) {
+    lb.addEventListener('click', function (e) { if (e.target === lb) closeLb(); });
+    lb.querySelector('.lb-close').addEventListener('click', closeLb);
+    lb.querySelector('.lb-prev').addEventListener('click', function () { showLb(lbIndex - 1); });
+    lb.querySelector('.lb-next').addEventListener('click', function () { showLb(lbIndex + 1); });
+    doc.addEventListener('keydown', function (e) {
+      if (lb.hidden) return;
+      if (e.key === 'Escape') { e.preventDefault(); closeLb(); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); showLb(lbIndex - 1); }
+      else if (e.key === 'ArrowRight') { e.preventDefault(); showLb(lbIndex + 1); }
+    });
+
+    var groot = doc.getElementById('galleryRoot');
+    if (groot) {
+      groot.addEventListener('click', function (e) {
+        var btn = e.target.closest('.g-item');
+        if (btn) openLb(parseInt(btn.dataset.i, 10));
+      });
+    }
+  }
+
+  buildGallery();
+
   /* ---------- hash / deep links ---------- */
   function fromHash() {
     var h = (location.hash || '').replace('#', '');
     if (h === 'panel-works') h = 'works';
     if (h === 'panel-faction') h = 'faction';
     if (h === 'panel-guide') h = 'guide';
+    if (h === 'panel-gallery') h = 'gallery';
     if (h === 'panel-world') h = 'world';
     if (TAB_ORDER.indexOf(h) !== -1) {
       activate(h, { scroll: false, instant: true });

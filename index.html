@@ -48,6 +48,7 @@
     <button class="tab is-active" role="tab" id="tab-world" aria-controls="panel-world" aria-selected="true" data-panel="world">세계관</button>
     <button class="tab" role="tab" id="tab-faction" aria-controls="panel-faction" aria-selected="false" data-panel="faction" tabindex="-1">세력</button>
     <button class="tab" role="tab" id="tab-works" aria-controls="panel-works" aria-selected="false" data-panel="works" tabindex="-1">4부작</button>
+    <button class="tab" role="tab" id="tab-gallery" aria-controls="panel-gallery" aria-selected="false" data-panel="gallery" tabindex="-1">갤러리</button>
     <button class="tab" role="tab" id="tab-guide" aria-controls="panel-guide" aria-selected="false" data-panel="guide" tabindex="-1">플레이</button>
   </nav>
 </header>
@@ -233,8 +234,13 @@
         </div>
         <h3>강세아</h3>
         <p class="w-role">이클립스 제1전투과 과장</p>
+        <p class="w-work">심연 경계의 냉혈 선배는 밤마다 나를 부른다</p>
         <p class="w-desc">최강의 냉혈 빙결·검술 이능력자. 3년 전 사건의 첫 번째 단서를 쥐고 있으며, 주인공과의 공명으로 폭주를 멈춘다.</p>
         <ul class="tags"><li>빙결</li><li>검술</li><li>공명</li></ul>
+        <div class="w-thumbs" data-ep="ep07" aria-hidden="true"></div>
+        <button class="w-gallery-link" type="button" data-goto="gallery" data-count-for="ep07">
+          <span>일러스트 보기</span><b aria-hidden="true">→</b>
+        </button>
       </article>
 
       <article class="card work reveal" style="--accent:var(--violet)">
@@ -274,6 +280,17 @@
     </div>
 
     <p class="works-note reveal">※ 진행 상황과 공개 시점은 크랙 계정 <b>@H룬</b>에서 확인할 수 있습니다.</p>
+  </section>
+
+  <!-- ═══════════ GALLERY ═══════════ -->
+  <section class="panel" id="panel-gallery" role="tabpanel" aria-labelledby="tab-gallery" tabindex="0" hidden>
+    <header class="section-head reveal">
+      <p class="kicker">PREVIEW GALLERY</p>
+      <h2>미리보기 도감 <em>— 이클립스 서울의 밤</em></h2>
+      <p class="section-desc">작품에 수록된 일러스트를 모았습니다. 새 편과 새 이미지는 매일 이곳에 함께 추가됩니다.</p>
+    </header>
+    <div class="gallery-root" id="galleryRoot"></div>
+    <p class="gallery-note reveal">이미지를 누르면 크게 볼 수 있습니다. 키보드 <kbd>←</kbd> <kbd>→</kbd> 로 넘기고 <kbd>Esc</kbd> 로 닫습니다.</p>
   </section>
 
   <!-- ═══════════ GUIDE ═══════════ -->
@@ -344,7 +361,19 @@
   <p class="foot-small">본 페이지는 인터랙티브 스토리 플랫폼 <a href="https://crack.wrtn.ai" target="_blank" rel="noopener">크랙(CRACK)</a> 연재 작품의 세계관 소개 페이지입니다. 등장하는 인물·단체·사건은 모두 허구입니다.</p>
 </footer>
 
+<div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="일러스트 크게 보기">
+  <button class="lb-btn lb-close" type="button" aria-label="닫기"><span aria-hidden="true">✕</span></button>
+  <button class="lb-btn lb-prev" type="button" aria-label="이전 이미지"><span aria-hidden="true">‹</span></button>
+  <button class="lb-btn lb-next" type="button" aria-label="다음 이미지"><span aria-hidden="true">›</span></button>
+  <figure class="lb-fig">
+    <img id="lbImg" alt="">
+    <figcaption class="lb-cap"><b id="lbTitle"></b><span id="lbSub"></span></figcaption>
+  </figure>
+  <p class="lb-count" id="lbCount"></p>
+</div>
+
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="gallery-data.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
