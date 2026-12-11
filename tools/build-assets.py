@@ -61,6 +61,22 @@ SLUG = {
     "서울_여명": "bg_seoul_dawn",
     "의무실_안정": "bg_infirmary",
     "비밀_아지트": "bg_hideout",
+    # 8편 — 윤채린
+    "윤채린_기본": "chaerin_basic",
+    # 8편 신규 배경/이벤트
+    "가면_파편": "bg_mask_shard",
+    "강남_심야": "bg_gangnam_night",
+    "격리_복도": "bg_quarantine",
+    "과거_단서": "bg_past_clue",
+    "그림자_포박": "bg_shadow_bind",
+    "금고_개방": "bg_vault_open",
+    "기밀_문서": "bg_classified",
+    "남산_일식": "bg_namsan_eclipse",
+    "봉인_지하철": "bg_sealed_subway",
+    "블랙미러_경매": "bg_bm_auction",
+    "블랙미러_라운지": "bg_bm_lounge",
+    "블랙미러_서버실": "bg_bm_server",
+    "블랙미러_암호실": "bg_bm_cipher",
 }
 
 WIDTH = 800
