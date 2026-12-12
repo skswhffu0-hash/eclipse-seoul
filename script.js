@@ -219,7 +219,10 @@
     doc.querySelectorAll('[data-ep]').forEach(function (box) {
       var ep = GALLERY.filter(function (g) { return g.id === box.dataset.ep; })[0];
       if (!ep) return;
-      box.innerHTML = ep.items.slice(0, 3).map(function (it) {
+      // 카드 썸네일은 그 편의 히로인 컷을 먼저 보여 준다
+      var hero = ep.items.filter(function (it) { return it.cap.indexOf(ep.character) === 0; });
+      var picks = hero.length >= 3 ? hero : hero.concat(ep.items);
+      box.innerHTML = picks.slice(0, 3).map(function (it) {
         return '<img src="' + ep.dir + (it.thumb || it.file) + IMG_V + '" alt="" loading="lazy" decoding="async" width="200" height="200">';
       }).join('');
       box.addEventListener('click', function () { activate('gallery'); });
