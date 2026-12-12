@@ -8,7 +8,7 @@
 - 다가오는 최종 재앙 **완전 일식(TOTAL ECLIPSE)**
 - 세력: 이클립스 / 블랙 미러 / 제로 크라운
 - 4부작: 7편 강세아 · 8편 윤채린 · 9편 서하연 · 10편 완전 일식
-- 7편 일러스트 **22장**을 미리보기 도감(갤러리)으로 수록
+- 7편·8편 일러스트 **각 200컷(합 400컷)** 을 미리보기 도감(갤러리)으로 수록
 
 정적 페이지(HTML/CSS/JS)로 GitHub Pages에서 서비스됩니다. 빌드 도구나 프레임워크는 없습니다.
 
@@ -20,39 +20,31 @@
 | `style.css` | 디자인 전체 (다크 도시 판타지, 모바일 우선) |
 | `gallery-data.js` | **갤러리 데이터** — 작품·이미지 목록은 여기만 고치면 됩니다 |
 | `script.js` | 탭 전환, 갤러리 렌더링, 라이트박스, 단축키 복사 |
-| `assets/ep07/` | 7편 이미지(WebP, 가로 800px, 총 2.1MB) |
-| `tools/build-assets.py` | 크랙 원본 PNG → 웹용 WebP 변환 |
+| `assets/ep07/`, `assets/ep08/` | 7·8편 이미지 — `cut-NNN.webp`(긴 변 1200px, 라이트박스용) + `thumbs/`(가로 480px, 그리드용) |
+| `tools/build-gallery.py` | 크랙 원본 → `cut-NNN.webp`·썸네일 변환 + `gallery-data.js` 생성 |
+| `tools/build-assets.py` | (구) 크랙 원본 PNG → 슬러그 WebP 변환 |
 | `tools/build-preview.py` | CSS/JS를 합친 단일 파일 `preview.html` 생성(로컬 확인용, git 제외) |
 | `preview.png` | 대표 미리보기 이미지(og:image) |
 
 ## 새 편·새 이미지 추가하기
 
-1. **이미지 변환** — 크랙에서 받은 원본을 그 폴더에 두고:
+1. **이미지 변환 + 데이터 생성** — 편별로 한 번씩 실행:
 
    ```bash
-   python3 tools/build-assets.py <원본 media 폴더> assets/ep08 --cover <표지.png>
+   python3 tools/build-gallery.py ep07 --src <원본 폴더> [--src <원본 폴더> ...] \
+       [--drop <뺄 파일명,..>] [--override <파일명>=<대체 이미지 경로>,..]
    ```
 
-   `tools/build-assets.py` 안의 `SLUG` 표에 없는 파일은 건너뛰며 경고를 냅니다.
-   새 캐릭터 이름이 나오면 `"윤채린_기본": "chaerin_basic"` 처럼 한 줄 추가하세요.
-
-2. **데이터 추가** — `gallery-data.js`의 배열 끝에 항목 하나를 추가:
-
-   ```js
-   {
-     id: 'ep08', no: '08', character: '윤채린',
-     title: '작품 제목', role: '블랙 미러 정보상',
-     status: '공개', url: 'https://crack.wrtn.ai/detail/…',   // URL을 넣으면 '크랙에서 플레이' 링크가 자동 생성
-     dir: 'assets/ep08/',
-     items: [
-       { file: 'chaerin_basic.webp', cap: '윤채린 · 기본', kind: '캐릭터' }
-     ]
-   }
-   ```
+   - 원본 파일명 `분류_상황`(예: `강세아_경계`)이 그대로 캡션 `강세아 · 경계` 가 됩니다.
+   - 화면 순서대로 `assets/epNN/cut-001.webp …` 로 다시 매기고, `thumbs/` 에 그리드용 작은 본을 함께 만듭니다.
+   - 검수에서 반려돼 다시 만든 컷은 `--drop <이름> --override <이름>=<새 파일>` 로 최종 통과본을 넣습니다.
+   - 두 편(ep07·ep08)을 모두 변환하면 `tools/gallery-items-epNN.json` 을 모아 `gallery-data.js` 를 다시 씁니다.
+   - 새 편을 추가할 때는 `tools/build-gallery.py` 의 `META` 에 그 편 항목(id·no·character·title·role·url·dir)을,
+     `CHARACTERS`·`BACKGROUND_ORDER` 에 새 분류 이름을 넣으면 됩니다.
 
    4부작 카드의 썸네일·이미지 수 문구·갤러리 섹션·라이트박스가 모두 이 데이터에서 자동으로 만들어집니다.
 
-3. **배포** — `index.html`의 `?v=` 숫자를 하나 올린 뒤(브라우저 캐시 방지) 커밋·푸시하면 1분 내 반영됩니다.
+2. **배포** — `index.html`의 `?v=` 숫자와 `script.js`의 `IMG_V` 값을 하나 올린 뒤(브라우저 캐시 방지) 커밋·푸시하면 1분 내 반영됩니다.
 
    ```bash
    git add -A && git commit -m "8편 갤러리 추가" && git push

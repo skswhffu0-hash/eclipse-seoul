@@ -181,6 +181,7 @@
 
   /* ---------- gallery (data driven) ---------- */
   var GALLERY = window.ECLIPSE_GALLERY || [];
+  var IMG_V = '?v=6'; // 이미지 캐시 갱신용(갤러리 이미지를 다시 만들 때 index.html·이 값을 함께 올린다)
   var FLAT = [];
 
   function esc(s) {
@@ -197,11 +198,11 @@
     GALLERY.forEach(function (ep) {
       var cells = ep.items.map(function (it) {
         var idx = FLAT.length;
-        var src = ep.dir + it.file;
-        FLAT.push({ src: src, cap: it.cap, kind: it.kind, no: ep.no, epTitle: ep.title });
+        var src = ep.dir + (it.thumb || it.file) + IMG_V;
+        FLAT.push({ src: ep.dir + it.file + IMG_V, cap: it.cap, kind: it.kind, no: ep.no, epTitle: ep.title });
         return '<button class="g-item" type="button" data-i="' + idx + '" data-kind="' + esc(it.kind) + '" aria-label="' + esc(it.cap) + ' 크게 보기">' +
           '<span class="g-tag">' + esc(it.kind) + '</span>' +
-          '<img src="' + src + '" alt="' + esc(it.cap) + '" loading="lazy" decoding="async" width="800" height="1067">' +
+          '<img src="' + src + '" alt="' + esc(it.cap) + '" loading="lazy" decoding="async" width="480" height="640">' +
           '<span class="g-cap">' + esc(it.cap) + '</span></button>';
       }).join('');
 
@@ -219,7 +220,7 @@
       var ep = GALLERY.filter(function (g) { return g.id === box.dataset.ep; })[0];
       if (!ep) return;
       box.innerHTML = ep.items.slice(0, 3).map(function (it) {
-        return '<img src="' + ep.dir + it.file + '" alt="" loading="lazy" decoding="async" width="200" height="200">';
+        return '<img src="' + ep.dir + (it.thumb || it.file) + IMG_V + '" alt="" loading="lazy" decoding="async" width="200" height="200">';
       }).join('');
       box.addEventListener('click', function () { activate('gallery'); });
     });
