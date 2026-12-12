@@ -38,20 +38,30 @@ META = {
         "url": "https://crack.wrtn.ai/detail/6b1c4af0d34f9a1a7d1d39fd",
         "dir": "assets/ep08/",
     },
+    "ep09": {
+        "id": "ep09", "no": "09", "character": "서하연",
+        "title": "제0경계의 유일한 생존자는 나를 기다렸다",
+        "role": "제0경계 붕괴의 유일한 생존자",
+        "status": "공개",
+        "url": "https://crack.wrtn.ai/detail/6b1d9c8dcf70797fb785686e",
+        "dir": "assets/ep09/",
+        "cover": "cover.webp",
+    },
 }
 
-CHARACTERS = ["강세아", "윤채린"]
+CHARACTERS = ["강세아", "윤채린", "서하연"]
 
 # 표시 순서용 상황 우선순위 (앞에 오는 것부터)
 SITUATION_ORDER = [
     "기본", "전투", "폭주", "공명", "미소", "사복", "경계", "부상", "기습", "결의",
     "휴식", "훈련장", "집무실", "우산", "야근", "전력전개", "비밀대화", "저녁산책",
     "긴급출동", "해질녘", "감시", "거래", "대치", "추격", "잠입", "작전", "조사", "조력",
+    "일식", "여명", "야경", "안도", "단서", "카페", "폐허", "당황", "저녁식사",
 ]
 
 # 배경 분류 우선순위 (앞에 오는 것부터)
 BACKGROUND_ORDER = [
-    "서울", "심연", "이클립스", "전투", "암시장", "블랙미러", "카페", "성물", "괴이",
+    "서울", "심연", "이클립스", "완전일식", "전투", "암시장", "블랙미러", "카페", "성물", "괴이",
     "제0경계", "제로크라운", "지하", "의무실", "비밀", "연구실", "차량", "완전", "대형",
     "코드", "가면", "강남", "격리", "과거", "그림자", "금고", "기밀", "남산", "봉인",
     "전통찻집", "펜트하우스", "보안",
@@ -146,6 +156,8 @@ def write_data(data):
         lines.append("  {")
         for key in ("id", "no", "character", "title", "role", "status", "url", "dir"):
             lines.append("    %s: %s," % (key, json.dumps(m[key], ensure_ascii=False).replace('"', "'")))
+        if m.get("cover"):
+            lines.append("    cover: %s," % json.dumps(m["cover"], ensure_ascii=False).replace('"', "'"))
         lines.append("    items: [")
         for it in items:
             lines.append(
@@ -188,12 +200,12 @@ def main():
         json.dump(items, f, ensure_ascii=False, indent=1)
     # 두 편 데이터가 모두 준비되면 gallery-data.js 를 다시 쓴다
     data = []
-    for name in ("ep07", "ep08"):
+    for name in ("ep07", "ep08", "ep09"):
         p = os.path.join(ROOT, "tools", "gallery-items-%s.json" % name)
         if os.path.exists(p):
             with open(p, encoding="utf-8") as f:
                 data.append((name, json.load(f)))
-    if len(data) == 2:
+    if len(data) == len(("ep07", "ep08", "ep09")):
         write_data(data)
 
 

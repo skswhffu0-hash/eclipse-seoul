@@ -8,7 +8,7 @@
 - 다가오는 최종 재앙 **완전 일식(TOTAL ECLIPSE)**
 - 세력: 이클립스 / 블랙 미러 / 제로 크라운
 - 4부작: 7편 강세아 · 8편 윤채린 · 9편 서하연 · 10편 완전 일식
-- 7편·8편 일러스트 **각 200컷(합 400컷)** 을 미리보기 도감(갤러리)으로 수록
+- 7편·8편 일러스트 **각 200컷**, 9편 **251컷** — 합 **651컷**을 미리보기 도감(갤러리)으로 수록
 
 정적 페이지(HTML/CSS/JS)로 GitHub Pages에서 서비스됩니다. 빌드 도구나 프레임워크는 없습니다.
 
@@ -20,7 +20,7 @@
 | `style.css` | 디자인 전체 (다크 도시 판타지, 모바일 우선) |
 | `gallery-data.js` | **갤러리 데이터** — 작품·이미지 목록은 여기만 고치면 됩니다 |
 | `script.js` | 탭 전환, 갤러리 렌더링, 라이트박스, 단축키 복사 |
-| `assets/ep07/`, `assets/ep08/` | 7·8편 이미지 — `cut-NNN.webp`(긴 변 1200px, 라이트박스용) + `thumbs/`(가로 480px, 그리드용) |
+| `assets/ep07/`, `assets/ep08/`, `assets/ep09/` | 7·8·9편 이미지 — `cut-NNN.webp`(긴 변 1200px, 라이트박스용) + `thumbs/`(가로 480px, 그리드용) |
 | `tools/build-gallery.py` | 크랙 원본 → `cut-NNN.webp`·썸네일 변환 + `gallery-data.js` 생성 |
 | `tools/build-assets.py` | (구) 크랙 원본 PNG → 슬러그 WebP 변환 |
 | `tools/build-preview.py` | CSS/JS를 합친 단일 파일 `preview.html` 생성(로컬 확인용, git 제외) |
@@ -47,7 +47,7 @@
 2. **배포** — `index.html`의 `?v=` 숫자와 `script.js`의 `IMG_V` 값을 하나 올린 뒤(브라우저 캐시 방지) 커밋·푸시하면 1분 내 반영됩니다.
 
    ```bash
-   git add -A && git commit -m "8편 갤러리 추가" && git push
+   git add -A && git commit -m "9편 갤러리 추가" && git push
    ```
 
 ## 참고

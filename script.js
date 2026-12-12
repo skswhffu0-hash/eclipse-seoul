@@ -181,7 +181,7 @@
 
   /* ---------- gallery (data driven) ---------- */
   var GALLERY = window.ECLIPSE_GALLERY || [];
-  var IMG_V = '?v=6'; // 이미지 캐시 갱신용(갤러리 이미지를 다시 만들 때 index.html·이 값을 함께 올린다)
+  var IMG_V = '?v=7'; // 이미지 캐시 갱신용(갤러리 이미지를 다시 만들 때 index.html·이 값을 함께 올린다)
   var FLAT = [];
 
   function esc(s) {
@@ -222,9 +222,17 @@
       // 카드 썸네일은 그 편의 히로인 컷을 먼저 보여 준다
       var hero = ep.items.filter(function (it) { return it.cap.indexOf(ep.character) === 0; });
       var picks = hero.length >= 3 ? hero : hero.concat(ep.items);
-      box.innerHTML = picks.slice(0, 3).map(function (it) {
+      var html = '';
+      if (ep.cover) {
+        html += '<img src="' + ep.dir + ep.cover + IMG_V + '" alt="" loading="lazy" decoding="async" width="200" height="200">';
+        picks = picks.slice(0, 2);
+      } else {
+        picks = picks.slice(0, 3);
+      }
+      html += picks.map(function (it) {
         return '<img src="' + ep.dir + (it.thumb || it.file) + IMG_V + '" alt="" loading="lazy" decoding="async" width="200" height="200">';
       }).join('');
+      box.innerHTML = html;
       box.addEventListener('click', function () { activate('gallery'); });
     });
 
