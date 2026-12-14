@@ -47,7 +47,18 @@ META = {
         "dir": "assets/ep09/",
         "cover": "cover.webp",
     },
+    "ep10": {
+        "id": "ep10", "no": "10", "character": "강세아 · 윤채린 · 서하연",
+        "title": "완전 일식의 밤 서울을 구하는 세 개의 열쇠",
+        "role": "완결편 · 멀티 히로인 총집합",
+        "status": "공개",
+        "url": "https://crack.wrtn.ai/detail/6b1f79fd9da17c6ff2f3715a",
+        "dir": "assets/ep10/",
+        "cover": "cover.webp",
+    },
 }
+
+EPISODES = ("ep07", "ep08", "ep09", "ep10")
 
 CHARACTERS = ["강세아", "윤채린", "서하연"]
 
@@ -64,7 +75,7 @@ BACKGROUND_ORDER = [
     "서울", "심연", "이클립스", "완전일식", "전투", "암시장", "블랙미러", "카페", "성물", "괴이",
     "제0경계", "제로크라운", "지하", "의무실", "비밀", "연구실", "차량", "완전", "대형",
     "코드", "가면", "강남", "격리", "과거", "그림자", "금고", "기밀", "남산", "봉인",
-    "전통찻집", "펜트하우스", "보안",
+    "전통찻집", "펜트하우스", "보안", "합동",
 ]
 
 FULL_MAX = 1200
@@ -200,12 +211,12 @@ def main():
         json.dump(items, f, ensure_ascii=False, indent=1)
     # 두 편 데이터가 모두 준비되면 gallery-data.js 를 다시 쓴다
     data = []
-    for name in ("ep07", "ep08", "ep09"):
+    for name in EPISODES:
         p = os.path.join(ROOT, "tools", "gallery-items-%s.json" % name)
         if os.path.exists(p):
             with open(p, encoding="utf-8") as f:
                 data.append((name, json.load(f)))
-    if len(data) == len(("ep07", "ep08", "ep09")):
+    if len(data) == len(EPISODES):
         write_data(data)
 
 

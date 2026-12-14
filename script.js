@@ -181,7 +181,7 @@
 
   /* ---------- gallery (data driven) ---------- */
   var GALLERY = window.ECLIPSE_GALLERY || [];
-  var IMG_V = '?v=7'; // 이미지 캐시 갱신용(갤러리 이미지를 다시 만들 때 index.html·이 값을 함께 올린다)
+  var IMG_V = '?v=8'; // 이미지 캐시 갱신용(갤러리 이미지를 다시 만들 때 index.html·이 값을 함께 올린다)
   var FLAT = [];
 
   function esc(s) {
@@ -220,15 +220,22 @@
       var ep = GALLERY.filter(function (g) { return g.id === box.dataset.ep; })[0];
       if (!ep) return;
       // 카드 썸네일은 그 편의 히로인 컷을 먼저 보여 준다
-      var hero = ep.items.filter(function (it) { return it.cap.indexOf(ep.character) === 0; });
-      var picks = hero.length >= 3 ? hero : hero.concat(ep.items);
-      var html = '';
-      if (ep.cover) {
-        html += '<img src="' + ep.dir + ep.cover + IMG_V + '" alt="" loading="lazy" decoding="async" width="200" height="200">';
-        picks = picks.slice(0, 2);
-      } else {
-        picks = picks.slice(0, 3);
+      var names = ep.character.split(/\s*·\s*/);
+      var multi = names.length > 1; // 멀티 히로인 편은 히로인별 대표 컷 3장
+      var hero = ep.items.filter(function (it) {
+        return names.some(function (n) { return it.cap.indexOf(n + ' · ') === 0; });
+      });
+      var picks = hero.length >= names.length ? hero : hero.concat(ep.items);
+      if (multi) {
+        picks = names.map(function (n) {
+          return picks.filter(function (it) { return it.cap.indexOf(n + ' · ') === 0; })[0];
+        }).filter(Boolean);
       }
+      var html = '';
+      if (ep.cover && !multi) {
+        html += '<img src="' + ep.dir + ep.cover + IMG_V + '" alt="" loading="lazy" decoding="async" width="200" height="200">';
+      }
+      picks = picks.slice(0, 3 - (html ? 1 : 0));
       html += picks.map(function (it) {
         return '<img src="' + ep.dir + (it.thumb || it.file) + IMG_V + '" alt="" loading="lazy" decoding="async" width="200" height="200">';
       }).join('');
