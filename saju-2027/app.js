@@ -1059,7 +1059,10 @@
     // daeyun
     var dhtml = '';
     if (chart.yunStart) {
-      dhtml += '<p class="note">대운 시작: 생후 ' + chart.yunStart.year + '년 ' + chart.yunStart.month + '개월 (' + chart.yunStart.solar + ') · ' + (chart.gender === 'F' ? '여' : '남') + ' · ' + (chart.gender === 'M' ? '1' : '0') + '</p>';
+      var yangYear = (p.year.gan % 2 === 0);
+      var isMale = (chart.gender === 'M');
+      var forward = (yangYear === isMale);
+      dhtml += '<p class="note">대운 시작: 생후 ' + chart.yunStart.year + '년 ' + chart.yunStart.month + '개월 (' + chart.yunStart.solar + ') · ' + STEMS[p.year.gan] + BRANCHES[p.year.zhi] + (yangYear ? ' 양년' : ' 음년') + '·' + (isMale ? '남' : '여') + ' → 대운 ' + (forward ? '순행' : '역행') + (chart.timeUnknown ? ' · 시간 모름이라 시작 나이는 참고값' : '') + '</p>';
     }
     dhtml += '<div class="dy-scroll">' + chart.daeyun.slice(0, 8).map(function (d) {
       return '<div class="dy' + (d.current2027 ? ' cur' : '') + '"><b>' + d.gz + '</b><span>' + d.startAge + '~' + d.endAge + '세</span><small>' + d.startYear + '~' + d.endYear + '</small>' + (d.current2027 ? '<em>2027 현재</em>' : '') + '</div>';
