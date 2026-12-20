@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>2027 정미년(丁未) 신년운세 만세력 — 사주팔자·자미두수·세운·궁합</title>
+  <meta name="description" content="2027 정미년(丁未年) 신년운세를 위한 전용 만세력. 사주팔자·오행·십성·대운·신살(귀인/흉살)·용신 힌트·자미두수 12궁 14정성·2027 세운 합충형파해·오늘 일진·2027 월간지를 계산하고 유저노트용 사주 요약을 원클릭으로 복사합니다." />
+  <meta property="og:title" content="2027 정미년(丁未) 신년운세 만세력 — 구미호와 흑룡의 점집" />
+  <meta property="og:description" content="사주팔자·자미두수·2027 세운·궁합·택일·꿈해몽까지 — 유저노트에 붙여넣을 사주 요약을 원클릭 복사." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700;900&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">CRACK EP.14 · 2027 丁未年 MANSEORYEOK</p>
+      <h1>2027 정미년 신년운세 <span>만세력</span></h1>
+      <p class="tagline">한옥 점집 「구미호와 흑룡의 점집」 — 구미호 선녀 <b>연서월</b> · 흑룡 도령 <b>묵현</b> · 삼색 고양이 <b>복희</b></p>
+      <div class="pills">
+        <span>사주팔자 8글자</span>
+        <span>오행 · 십성 · 신살</span>
+        <span>귀인 · 흉살</span>
+        <span>용신/기신 힌트</span>
+        <span>대운 · 2027 세운</span>
+        <span>자미두수 12궁 · 14정성</span>
+        <span>오늘 일진 · 2027 월간지</span>
+        <span>궁합 · 재회</span>
+      </div>
+      <p class="today-line" id="today-line"></p>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <!-- ===================== 입력 ===================== -->
+    <section class="card form-card" id="input-section">
+      <div class="section-head">
+        <span class="num">01</span>
+        <div>
+          <h2>내 사주 입력</h2>
+          <p class="sub">양력·음력(윤달) 모두 OK · 태어난 시간은 모름 선택 가능 · 한국천문연구원(KASI) 절입 시각(KST) 기준</p>
+        </div>
+      </div>
+
+      <div class="form-grid">
+        <div class="field">
+          <label for="p-name">이름 / 닉네임 <small>(선택)</small></label>
+          <input type="text" id="p-name" placeholder="예: 영석" maxlength="20" />
+        </div>
+
+        <div class="field">
+          <label>성별</label>
+          <div class="radio-row">
+            <label class="radio"><input type="radio" name="p-gender" value="M" checked /><span>남성</span></label>
+            <label class="radio"><input type="radio" name="p-gender" value="F" /><span>여성</span></label>
+          </div>
+        </div>
+
+        <div class="field span-2">
+          <label>생년월일</label>
+          <div class="radio-row mb8">
+            <label class="radio"><input type="radio" name="p-cal" value="solar" checked /><span>양력</span></label>
+            <label class="radio"><input type="radio" name="p-cal" value="lunar" /><span>음력</span></label>
+            <label class="check hidden" id="p-leap-wrap"><input type="checkbox" id="p-leap" /><span>윤달(閏月)</span></label>
+          </div>
+          <div class="date-row">
+            <select id="p-y" aria-label="출생 연도"></select>
+            <select id="p-m" aria-label="출생 월"></select>
+            <select id="p-d" aria-label="출생 일"></select>
+          </div>
+        </div>
+
+        <div class="field span-2">
+          <label>태어난 시간 <small>(24시간제 · 5분 단위)</small></label>
+          <div class="date-row time-row">
+            <select id="p-hour" aria-label="출생 시"></select>
+            <select id="p-min" aria-label="출생 분"></select>
+            <label class="check"><input type="checkbox" id="p-time-unknown" /><span>시간 모름</span></label>
+          </div>
+          <p class="hint">23:00~23:59 출생은 야자시(일주는 당일 유지, 시주는 다음날 子時 기준)로 계산해요. 절입 시각 경계 ±1분은 반올림 차이일 수 있어요.</p>
+        </div>
+
+        <div class="field span-2">
+          <label for="p-memo">2026년(병오년) 주요 사건 한 줄 <small>(선택 — 대운 검증 정확도 UP)</small></label>
+          <input type="text" id="p-memo" placeholder="예: 3월 이직, 9월 연애 시작, 11월 시험 합격" maxlength="80" />
+          <p class="hint">작년에 실제로 있었던 큰일을 한 줄 적어 두면 AI가 대운·세운 흐름을 대조해 풀이 정확도를 높일 수 있어요.</p>
+        </div>
+      </div>
+
+      <p class="error hidden" id="form-error"></p>
+      <div class="btn-row">
+        <button class="btn primary" id="btn-calc" type="button">✦ 내 사주 풀기</button>
+        <button class="btn ghost" id="btn-reset" type="button">초기화</button>
+      </div>
+    </section>
+
+    <!-- ===================== 결과 ===================== -->
+    <section class="card hidden" id="result-section">
+      <div class="section-head">
+        <span class="num">02</span>
+        <div>
+          <h2>사주 명식 · 자미두수 · 2027 세운</h2>
+          <p class="sub">아래 결과는 모두 브라우저에서 실시간 계산돼요. 유저노트에는 '사주 요약 복사' 버튼을 눌러 붙여넣으세요.</p>
+        </div>
+      </div>
+
+      <div class="meta-row" id="r-meta"></div>
+
+      <div class="block">
+        <h3 class="bh">사주팔자 (四柱八字)</h3>
+        <div class="pillars" id="r-pillars"></div>
+        <div class="daymaster" id="r-daymaster"></div>
+      </div>
+
+      <div class="two-col">
+        <div class="block">
+          <h3 class="bh">오행 분포 (木火土金水)</h3>
+          <div id="r-elements"></div>
+        </div>
+        <div class="block">
+          <h3 class="bh">십성 분포 (십신)</h3>
+          <div class="ss-grid" id="r-sishin"></div>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3 class="bh">귀인사주 · 흉살풀이 — 신살</h3>
+        <div class="sinsal-grid" id="r-sinsal"></div>
+      </div>
+
+      <div class="block">
+        <h3 class="bh">신강약 · 용신/기신 힌트</h3>
+        <div id="r-yongsin"></div>
+      </div>
+
+      <div class="block">
+        <h3 class="bh">대운 (10년 주기)</h3>
+        <div id="r-daeyun"></div>
+      </div>
+
+      <div class="block">
+        <h3 class="bh">2027 정미년(丁未年) 세운 — 합·충·형·파·해</h3>
+        <div id="r-seun"></div>
+      </div>
+
+      <div class="block">
+        <h3 class="bh">자미두수 (紫微斗數) — 음력 기준 12궁 · 14정성</h3>
+        <div id="r-ziwei"></div>
+      </div>
+
+      <div class="block">
+        <h3 class="bh">오늘 일진 &amp; 2027년 12개월 월간지</h3>
+        <div id="r-iljin"></div>
+      </div>
+
+      <div class="copy-box">
+        <div class="copy-row">
+          <button class="btn primary big" id="btn-copy" type="button">📋 유저노트용 사주 요약 원클릭 복사</button>
+          <button class="btn ghost" id="btn-copy-short" type="button">짧은 요약 복사</button>
+        </div>
+        <p class="hint">복사한 뒤 크랙 스토리의 <b>유저노트(내 정보)</b>에 붙여넣으면 돼요. <b>2026년 주요 사건</b>을 함께 적으면 대운 검증 정확도가 올라가요.</p>
+        <details>
+          <summary>복사될 텍스트 미리보기</summary>
+          <pre id="copy-preview" class="pre"></pre>
+          <hr />
+          <pre id="copy-short-preview" class="pre"></pre>
+        </details>
+      </div>
+    </section>
+
+    <!-- ===================== 궁합 ===================== -->
+    <section class="card" id="compat-section">
+      <div class="section-head">
+        <span class="num">03</span>
+        <div>
+          <h2>궁합 · 속마음 · 재회 분석 <small>(선택)</small></h2>
+          <p class="sub">상대방 생년월일을 넣고 궁합을 보면 일간 합·충, 일지 합·충·형·파·해, 오행 상생, 자미두수 부처궁을 함께 보여 줘요.</p>
+        </div>
+      </div>
+      <button class="btn ghost" id="compat-toggle" type="button">상대방 사주 입력 열기 ▾</button>
+
+      <div id="compat-body" class="hidden mt16">
+        <div class="form-grid">
+          <div class="field">
+            <label for="c-name">상대방 이름 <small>(선택)</small></label>
+            <input type="text" id="c-name" placeholder="예: 연서월" maxlength="20" />
+          </div>
+          <div class="field">
+            <label>상대방 성별</label>
+            <div class="radio-row">
+              <label class="radio"><input type="radio" name="c-gender" value="M" checked /><span>남성</span></label>
+              <label class="radio"><input type="radio" name="c-gender" value="F" /><span>여성</span></label>
+            </div>
+          </div>
+          <div class="field span-2">
+            <label>상대방 생년월일</label>
+            <div class="radio-row mb8">
+              <label class="radio"><input type="radio" name="c-cal" value="solar" checked /><span>양력</span></label>
+              <label class="radio"><input type="radio" name="c-cal" value="lunar" /><span>음력</span></label>
+              <label class="check hidden" id="c-leap-wrap"><input type="checkbox" id="c-leap" /><span>윤달(閏月)</span></label>
+            </div>
+            <div class="date-row">
+              <select id="c-y" aria-label="상대방 출생 연도"></select>
+              <select id="c-m" aria-label="상대방 출생 월"></select>
+              <select id="c-d" aria-label="상대방 출생 일"></select>
+            </div>
+          </div>
+          <div class="field span-2">
+            <label>상대방 태어난 시간</label>
+            <div class="date-row time-row">
+              <select id="c-hour" aria-label="상대방 출생 시"></select>
+              <select id="c-min" aria-label="상대방 출생 분"></select>
+              <label class="check"><input type="checkbox" id="c-time-unknown" /><span>시간 모름</span></label>
+            </div>
+          </div>
+        </div>
+        <p class="error hidden" id="compat-error"></p>
+        <div class="btn-row">
+          <button class="btn primary" id="btn-compat" type="button">♡ 궁합 보기</button>
+        </div>
+
+        <div class="hidden" id="compat-result">
+          <div id="compat-result-inner"></div>
+          <div class="copy-box">
+            <button class="btn primary" id="btn-compat-copy" type="button">📋 궁합 요약 복사</button>
+            <details>
+              <summary>복사될 궁합 텍스트 미리보기</summary>
+              <pre id="compat-preview" class="pre"></pre>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== 가이드 ===================== -->
+    <section class="card guide">
+      <div class="section-head">
+        <span class="num">04</span>
+        <div>
+          <h2>이 만세력이 계산하는 것 &amp; 사용 팁</h2>
+        </div>
+      </div>
+      <ul class="guide-list">
+        <li><b>사주팔자(년·월·일·시주)</b>: 연·월주는 한국천문연구원(KASI) 24절기 절입 시각(KST, ±1분) 기준, 일·시주는 60갑자 계산 + 야자시(23시) 규칙 적용.</li>
+        <li><b>음양력 변환</b>: 한국천문연구원(KARI) 기준 음력 테이블(1000~2050년) 사용 — 중국 음력과 다른 설날(예: 2027 설날 2월 7일)도 한국력으로 정확히 변환.</li>
+        <li><b>오행·십성·신살</b>: 목·화·토·금·수 분포, 십성 10종, 귀인(천을·태극·문창·금여·천덕·월덕)과 살(도화·홍염·역마·화개·장성·양인·괴강·백호·원진·겁살), 2027 삼재 띠까지.</li>
+        <li><b>용신/기신 힌트</b>: 월령 가중 오행 분포로 낸 <b>간이 참고값</b>이에요. 정통 용신은 격국·조후까지 함께 봅니다.</li>
+        <li><b>대운</b>: 생년 간지·성별에 따른 순역행과 절기 거리로 시작 나이를 계산해요(시간 모름이면 대운 시작 나이는 참고값).</li>
+        <li><b>2027 정미년 세운</b>: 천간 丁火·지지 未土와 내 사주 천간·지지의 합·충·형·파·해, 삼재, 세운 십성별 한 줄 가이드.</li>
+        <li><b>자미두수</b>: 한국 음력 생일·시지로 命宮·身宮·12궁, 五行局, 紫微星 배치(補數 奇退偶進), 14정성(자미~파군), 생년 사화와 2027 정미년 사화(태음록·천동권·천기과·거문기)를 계산.</li>
+        <li><b>오늘 일진 &amp; 2027 월간지</b>: 오늘의 일진(간지)과 2027년 1~12월 월주(절입일 KST 포함)를 함께 복사해 연락운·택일·월별운세에서 날짜를 틀리지 않게 해요.</li>
+        <li><b>크랙 14편 「2027 신년운세 — 구미호와 흑룡의 점집」</b> 유저노트에 붙여넣으면, 스토리의 연서월·묵현·복희가 이 명식을 그대로 읽고 풀이해요. 유저노트에 사주가 없으면 생년월일을 묻거나 타로·꿈해몽으로 안내해요.</li>
+      </ul>
+      <p class="disclaimer">※ 이 페이지는 재미와 참고를 위한 동양 명리·자미두수 계산 도구이며, 계산 결과의 길흉을 보장하지 않아요. 운세는 참고로 즐겁게 봐 주세요.</p>
+    </section>
+
+  </main>
+
+  <footer class="foot">
+    <p>2027 정미년 신년운세 만세력 · 크랙 14편 「구미호와 흑룡의 점집」</p>
+    <p class="tiny">음양력: <a href="https://github.com/usingsky/korean_lunar_calendar_js" target="_blank" rel="noopener">korean-lunar-calendar</a>(KARI) · 절기·팔자: lunar-javascript(MIT) · 자미두수: 자체 계산</p>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="lunar.js"></script>
+  <script src="korean-lunar-calendar.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
