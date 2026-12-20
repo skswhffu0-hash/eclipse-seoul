@@ -927,8 +927,26 @@
     };
   }
 
+  function fillTimeSelects(prefix) {
+    var hSel = $(prefix + '-hour'), mSel = $(prefix + '-min');
+    if (!hSel) return;
+    var hz = ['자', '축', '인', '묘', '진', '사', '오', '미', '신', '유', '술', '해'];
+    var html = '';
+    for (var h = 0; h < 24; h++) {
+      var branch = hz[Math.floor(((h + 1) % 24) / 2)];
+      html += '<option value="' + h + '">' + pad2(h) + '시 (' + branch + '시' + (h === 23 ? '·야자시' : '') + ')</option>';
+    }
+    hSel.innerHTML = html;
+    hSel.value = '0';
+    html = '';
+    for (var m = 0; m < 60; m += 5) html += '<option value="' + m + '">' + pad2(m) + '분</option>';
+    mSel.innerHTML = html;
+    mSel.value = '0';
+  }
+
   function initPersonForm(prefix) {
     fillDateSelects(prefix);
+    fillTimeSelects(prefix);
     var radios = document.querySelectorAll('input[name="' + prefix + '-cal"]');
     Array.prototype.forEach.call(radios, function (r) {
       r.addEventListener('change', function () {
