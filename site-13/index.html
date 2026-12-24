@@ -1,0 +1,1089 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>제13격리구역: 변칙 개체 관리국 — 세계관 아카이브</title>
+<meta name="description" content="제13격리구역: 변칙 개체 관리국. 변칙 개체 15인과 격리시설 50컷, 프롤로그 웹툰 10컷 — 총 600장 일러스트 아카이브." />
+<style>
+:root{--bg:#0b0e13;--panel:#131823;--panel2:#1a2130;--line:#2a3447;--txt:#e6ebf3;--dim:#93a0b5;--red:#e5484d;--cyan:#4cc9f0;--amber:#f5b942;--green:#4ade80;}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:"Pretendard","Noto Sans KR","Apple SD Gothic Neo",system-ui,-apple-system,sans-serif;line-height:1.65;}
+a{color:var(--cyan);}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px;}
+.hero{position:relative;padding:64px 0 48px;border-bottom:1px solid var(--line);background:
+ radial-gradient(1200px 500px at 80% -10%,rgba(229,72,77,.18),transparent 60%),
+ radial-gradient(900px 500px at 0% 100%,rgba(76,201,240,.14),transparent 60%),#0b0e13;}
+.hero-grid{display:grid;grid-template-columns:320px 1fr;gap:40px;align-items:center;}
+.hero-cover img{width:100%;border-radius:14px;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.55);display:block;}
+.eyebrow{font-family:ui-monospace,Consolas,monospace;font-size:12px;letter-spacing:.18em;color:var(--red);margin:0 0 10px;text-transform:uppercase;}
+h1{font-size:clamp(30px,4.4vw,50px);line-height:1.2;margin:0 0 14px;font-weight:800;letter-spacing:-.02em;}
+.tagline{font-size:18px;color:var(--cyan);margin:0 0 18px;font-weight:600;}
+.lead{color:var(--dim);margin:0 0 22px;max-width:640px;}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px;}
+.pill{font-size:12px;padding:4px 10px;border:1px solid var(--line);border-radius:999px;background:var(--panel);color:var(--txt);white-space:nowrap;}
+.pill.cls-safe{border-color:rgba(74,222,128,.5);color:var(--green);}
+.pill.cls-euclid{border-color:rgba(245,185,66,.5);color:var(--amber);}
+.pill.cls-keter{border-color:rgba(229,72,77,.55);color:#ff8a8e;}
+.pill.cls-관리국{border-color:rgba(76,201,240,.5);color:var(--cyan);}
+.btns{display:flex;gap:12px;flex-wrap:wrap;}
+.btn{display:inline-block;padding:11px 20px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px;border:1px solid var(--line);color:var(--txt);background:var(--panel);}
+.btn.primary{background:var(--red);border-color:var(--red);color:#fff;}
+.btn.soon{opacity:.6;}
+nav.toc{position:sticky;top:0;z-index:10;background:rgba(11,14,19,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+nav.toc .wrap{display:flex;gap:18px;overflow-x:auto;padding:12px 20px;font-size:14px;}
+nav.toc a{color:var(--dim);text-decoration:none;white-space:nowrap;}
+nav.toc a:hover{color:var(--txt);}
+section{padding:52px 0 8px;}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:20px;border-bottom:1px solid var(--line);padding-bottom:10px;}
+.sec-num{font-family:ui-monospace,Consolas,monospace;color:var(--red);font-size:14px;}
+h2{margin:0;font-size:26px;letter-spacing:-.01em;}
+.grid2{display:grid;grid-template-columns:1.15fr .85fr;gap:20px;}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;}
+.card h3{margin:0 0 10px;font-size:18px;}
+.card p{margin:0 0 10px;color:var(--dim);}
+.card p b{color:var(--txt);}
+.stat-table{width:100%;border-collapse:collapse;font-size:14px;}
+.stat-table th,.stat-table td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;}
+.stat-table th{color:var(--dim);font-weight:500;}
+.stat-table td.n{text-align:right;font-family:ui-monospace,Consolas,monospace;}
+.chars{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;}
+.char-card{display:grid;grid-template-columns:150px 1fr;gap:16px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px;}
+.char-thumb{position:relative;}
+.char-thumb img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;border:1px solid var(--line);display:block;}
+.char-no{position:absolute;left:6px;bottom:6px;font-family:ui-monospace,Consolas,monospace;font-size:11px;background:rgba(0,0,0,.72);padding:2px 6px;border-radius:6px;color:var(--cyan);}
+.char-body h3{margin:0 0 8px;font-size:18px;}
+.char-body h3 small{font-weight:500;font-size:12px;color:var(--dim);margin-left:6px;}
+.char-body p{margin:0 0 8px;font-size:14px;color:var(--dim);}
+.char-body .range{font-size:12px;color:var(--dim);}
+.char-body .range b{color:var(--cyan);font-family:ui-monospace,Consolas,monospace;}
+details summary{cursor:pointer;color:var(--dim);font-size:13px;}
+.sit-list{columns:3;font-size:12px;color:var(--dim);padding-left:20px;margin:8px 0 0;}
+.thumb-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;}
+.thumb{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden;}
+.thumb img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;}
+.thumb.pro img{aspect-ratio:9/16;}
+.thumb figcaption{font-size:11px;color:var(--dim);padding:6px 8px;}
+.thumb figcaption b{color:var(--cyan);font-family:ui-monospace,Consolas,monospace;}
+.gal-group{background:var(--panel);border:1px solid var(--line);border-radius:12px;margin-bottom:12px;padding:0 14px;}
+.gal-group>summary{padding:14px 0;font-size:16px;font-weight:700;color:var(--txt);}
+.gal-group>summary span{font-size:12px;color:var(--dim);font-weight:400;margin-left:8px;font-family:ui-monospace,Consolas,monospace;}
+.gal-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;padding:4px 0 16px;}
+.pro-grid{grid-template-columns:repeat(5,1fr);}
+footer{border-top:1px solid var(--line);margin-top:56px;padding:26px 0 40px;color:var(--dim);font-size:13px;}
+.note{font-size:12px;color:var(--dim);margin-top:10px;}
+@media (max-width:900px){
+ .hero-grid{grid-template-columns:1fr;} .hero-cover{max-width:280px;}
+ .grid2{grid-template-columns:1fr;} .chars{grid-template-columns:1fr;}
+ .thumb-grid,.gal-grid{grid-template-columns:repeat(3,1fr);} .pro-grid{grid-template-columns:repeat(2,1fr);}
+ .sit-list{columns:2;}
+}
+@media (max-width:520px){
+ .char-card{grid-template-columns:110px 1fr;}
+ .thumb-grid,.gal-grid{grid-template-columns:repeat(2,1fr);}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-cover"><img src="cover.png" alt="제13격리구역: 변칙 개체 관리국 표지" /></div>
+    <div>
+      <p class="eyebrow">ARK-13 · SECTOR 13 · CLASSIFIED ARCHIVE · 15+</p>
+      <h1>제13격리구역:<br />변칙 개체 관리국</h1>
+      <p class="tagline">제13격리구역 신입 관리관. 변칙 개체들과의 위험한 동거</p>
+      <p class="lead">깊은 산속 지하 <b>제13격리구역</b>. 봉인된 15인의 변칙 개체와 관리국 인사들이 당신의 첫 출근을 기다린다.
+      관리관의 선택 하나가 격리 등급을 흔들고, 개체들의 신뢰와 오염도를 바꾼다.</p>
+      <div class="pills">
+        <span class="pill">SF/판타지 · 남성향</span>
+        <span class="pill">15세 이용가</span>
+        <span class="pill">총 이미지 600장</span>
+        <span class="pill">인물 15인 × 36컷 = 540장</span>
+        <span class="pill">격리시설·이상현상 50장</span>
+        <span class="pill">프롤로그 웹툰 10장</span>
+      </div>
+      <div class="btns">
+        <span class="btn primary soon">크랙 공개 준비 중</span>
+        <a class="btn" href="#characters">개체 도감 보기</a>
+        <a class="btn" href="#gallery">600장 갤러리</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<nav class="toc"><div class="wrap">
+  <a href="#world">세계관</a><a href="#count">이미지 구성</a><a href="#characters">개체 도감 15인</a><a href="#facility">격리시설 50컷</a><a href="#prologue">프롤로그 웹툰</a><a href="#gallery">전체 갤러리 600컷</a>
+</div></nav>
+
+<main class="wrap">
+  <section id="world">
+    <div class="sec-head"><span class="sec-num">01</span><h2>세계관 — 제13격리구역</h2></div>
+    <div class="grid2">
+      <div class="card">
+        <h3>격리 등급 표기</h3>
+        <p><span class="pill cls-safe">Safe</span> 억제 방식이 확립돼 안정적으로 관리되는 개체.</p>
+        <p><span class="pill cls-euclid">Euclid</span> 예측 불가능하지만 격리 자체는 가능한 개체.</p>
+        <p><span class="pill cls-keter">Keter</span> 격리가 깨지기 쉬워 최고 등급 감시가 필요한 개체.</p>
+        <p><span class="pill cls-관리국">관리국</span> 개체를 관리·연구·진압하는 제13격리구역 소속 인사.</p>
+        <p class="note">표식의 등급은 대화 전개와 사용자의 선택에 따라 변동될 수 있습니다.</p>
+      </div>
+      <div class="card">
+        <h3>관리관의 하루</h3>
+        <p>① <b>아침 브리핑</b> — 밤사이의 격리 이상과 개체 상태를 확인한다.</p>
+        <p>② <b>개체 면담</b> — 격리실·관찰실에서 개체와 대화하고 신뢰도를 쌓는다.</p>
+        <p>③ <b>돌발 사태</b> — 붕괴 경보가 울리면 MTF와 함께 현장에 투입된다.</p>
+        <p>④ <b>보고·기록</b> — 하루의 기록이 다음 날의 격리 등급을 바꾼다.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="count">
+    <div class="sec-head"><span class="sec-num">02</span><h2>이미지 구성 — 총 600장</h2></div>
+    <div class="grid2">
+      <div class="card">
+        <table class="stat-table">
+          <tr><th>구분</th><th>범위</th><th style="text-align:right">장수</th></tr>
+          <tr><td>변칙 개체 · 관리국 인물 15인 × 36컷</td><td>001 ~ 540</td><td class="n">540</td></tr>
+          <tr><td>격리시설 · 이상현상 배경·사건</td><td>541 ~ 590</td><td class="n">50</td></tr>
+          <tr><td>프롤로그 웹툰 컷</td><td>591 ~ 600</td><td class="n">10</td></tr>
+          <tr><th>합계</th><th>001 ~ 600</th><th class="n">600</th></tr>
+        </table>
+        <p class="note">표지 1장(cover.png)을 더해 총 601장이 아카이브에 보관돼 있습니다. 모든 이미지는 외부 HTTPS(이 GitHub Pages)로 연결됩니다.</p>
+      </div>
+      <div class="card">
+        <h3>인물별 번호표</h3>
+        <table class="stat-table">
+          <tr><td>루나</td><td class="n">001 ~ 036</td></tr><tr><td>미호</td><td class="n">037 ~ 072</td></tr><tr><td>카야</td><td class="n">073 ~ 108</td></tr><tr><td>세라핌</td><td class="n">109 ~ 144</td></tr><tr><td>릴리스</td><td class="n">145 ~ 180</td></tr><tr><td>엘라</td><td class="n">181 ~ 216</td></tr><tr><td>제니</td><td class="n">217 ~ 252</td></tr><tr><td>아리아</td><td class="n">253 ~ 288</td></tr><tr><td>베르나</td><td class="n">289 ~ 324</td></tr><tr><td>드라코</td><td class="n">325 ~ 360</td></tr><tr><td>한서연</td><td class="n">361 ~ 396</td></tr><tr><td>강시은</td><td class="n">397 ~ 432</td></tr><tr><td>최도진</td><td class="n">433 ~ 468</td></tr><tr><td>이강혁</td><td class="n">469 ~ 504</td></tr><tr><td>백하준</td><td class="n">505 ~ 540</td></tr>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id="characters">
+    <div class="sec-head"><span class="sec-num">03</span><h2>개체 도감 — 15인</h2></div>
+    <div class="chars">
+      <article class="char-card" id="luna">
+        <div class="char-thumb"><img src="webp/001.webp" alt="루나 대표 이미지" loading="lazy" /><span class="char-no">001–036</span></div>
+        <div class="char-body">
+          <h3>루나 <small>은빛 늑대 수인 · 격리 개체</small></h3>
+          <div class="pills"><span class="pill cls-safe">Safe / Euclid</span><span class="pill">수위 순수 · 충성 · 츤데레 밀착</span></div>
+          <p>제13격리구역에 스스로 걸어 들어온 은빛 늑대 수인. 관리관인 당신을 주인으로 인식하고 경계와 애정 사이를 오간다.</p>
+          <p class="range">이미지 번호 <b>001 ~ 036</b> · 36컷</p>
+          <details><summary>36컷 상황 목록</summary><ol class="sit-list"><li>기본</li><li>미소</li><li>경계</li><li>당황</li><li>위협</li><li>부상</li><li>속삭임</li><li>휴식</li><li>전투</li><li>야간 복도</li><li>기밀 열람</li><li>오열</li><li>뒤돌아보기</li><li>격리실</li><li>유리벽 밀착</li><li>도발</li><li>구속</li><li>빗속</li><li>의무실</li><li>식당</li><li>엿보기</li><li>기지개</li><li>수호</li><li>클로즈업</li><li>나란히 걷기</li><li>유물</li><li>창고</li><li>노을</li><li>사복</li><li>전술복</li><li>소파</li><li>정전</li><li>붕대</li><li>웃음</li><li>경계음</li><li>손짓</li></ol></details>
+        </div>
+      </article>
+      <article class="char-card" id="miho">
+        <div class="char-thumb"><img src="webp/037.webp" alt="미호 대표 이미지" loading="lazy" /><span class="char-no">037–072</span></div>
+        <div class="char-body">
+          <h3>미호 <small>구미호 수인 · 격리 개체</small></h3>
+          <div class="pills"><span class="pill cls-keter">Keter</span><span class="pill">수위 높음 · 매혹 · 도발 · 밀착</span></div>
+          <p>아홉 꼬리를 지닌 구미호. 격리실 유리벽 너머로 속삭이며 관리관의 약점을 알아채는 데 능하다.</p>
+          <p class="range">이미지 번호 <b>037 ~ 072</b> · 36컷</p>
+          <details><summary>36컷 상황 목록</summary><ol class="sit-list"><li>기본</li><li>미소</li><li>경계</li><li>당황</li><li>위협</li><li>부상</li><li>속삭임</li><li>휴식</li><li>전투</li><li>야간 복도</li><li>기밀 열람</li><li>오열</li><li>뒤돌아보기</li><li>격리실</li><li>유리벽 밀착</li><li>도발</li><li>구속</li><li>빗속</li><li>의무실</li><li>식당</li><li>엿보기</li><li>기지개</li><li>수호</li><li>클로즈업</li><li>나란히 걷기</li><li>유물</li><li>창고</li><li>노을</li><li>사복</li><li>전술복</li><li>소파</li><li>정전</li><li>붕대</li><li>웃음</li><li>경계음</li><li>손짓</li></ol></details>
+        </div>
+      </article>
+      <article class="char-card" id="kaya">
+        <div class="char-thumb"><img src="webp/073.webp" alt="카야 대표 이미지" loading="lazy" /><span class="char-no">073–108</span></div>
+        <div class="char-body">
+          <h3>카야 <small>흑표범 수인 · 격리 개체</small></h3>
+          <div class="pills"><span class="pill cls-euclid">Euclid</span><span class="pill">수위 중간 · 야성 · 긴장감</span></div>
+          <p>검은 표범의 야성을 지닌 수인. 말보다 본능이 빠르고, 침묵 속에서 관리관을 시험한다.</p>
+          <p class="range">이미지 번호 <b>073 ~ 108</b> · 36컷</p>
+          <details><summary>36컷 상황 목록</summary><ol class="sit-list"><li>기본</li><li>미소</li><li>경계</li><li>당황</li><li>위협</li><li>부상</li><li>속삭임</li><li>휴식</li><li>전투</li><li>야간 복도</li><li>기밀 열람</li><li>오열</li><li>뒤돌아보기</li><li>격리실</li><li>유리벽 밀착</li><li>도발</li><li>구속</li><li>빗속</li><li>의무실</li><li>식당</li><li>엿보기</li><li>기지개</li><li>수호</li><li>클로즈업</li><li>나란히 걷기</li><li>유물</li><li>창고</li><li>노을</li><li>사복</li><li>전술복</li><li>소파</li><li>정전</li><li>붕대</li><li>웃음</li><li>경계음</li><li>손짓</li></ol></details>
+        </div>
+      </article>
+      <article class="char-card" id="seraphim">
+        <div class="char-thumb"><img src="webp/109.webp" alt="세라핌 대표 이미지" loading="lazy" /><span class="char-no">109–144</span></div>
+        <div class="char-body">
+          <h3>세라핌 <small>타락한 6익 천사 · 격리 개체</small></h3>
+          <div class="pills"><span class="pill cls-keter">Keter</span><span class="pill">수위 높음 · 광기 · 속박 · 집착</span></div>
+          <p>하늘에서 추락한 여섯 날개의 천사. 관리관을 '구원'이라 부르며 광기 어린 집착을 보인다.</p>
+          <p class="range">이미지 번호 <b>109 ~ 144</b> · 36컷</p>
+          <details><summary>36컷 상황 목록</summary><ol class="sit-list"><li>기본</li><li>미소</li><li>경계</li><li>당황</li><li>위협</li><li>부상</li><li>속삭임</li><li>휴식</li><li>전투</li><li>야간 복도</li><li>기밀 열람</li><li>오열</li><li>뒤돌아보기</li><li>격리실</li><li>유리벽 밀착</li><li>도발</li><li>구속</li><li>빗속</li><li>의무실</li><li>식당</li><li>엿보기</li><li>기지개</li><li>수호</li><li>클로즈업</li><li>나란히 걷기</li><li>유물</li><li>창고</li><li>노을</li><li>사복</li><li>전술복</li><li>소파</li><li>정전</li><li>붕대</li><li>웃음</li><li>경계음</li><li>손짓</li></ol></details>
+        </div>
+      </article>
+      <article class="char-card" id="lilith">
+        <div class="char-thumb"><img src="webp/145.webp" alt="릴리스 대표 이미지" loading="lazy" /><span class="char-no">145–180</span></div>
+        <div class="char-body">
+          <h3>릴리스 <small>혈족 뱀파이어 귀족 · 격리 개체</small></h3>
+          <div class="pills"><span class="pill cls-euclid">Euclid</span><span class="pill">수위 높음 · 매혹 · 흡혈 · 지배</span></div>
+          <p>몰락한 혈족의 귀족. 우아한 말투 뒤에 관리관의 피와 충성을 노린다.</p>
+          <p class="range">이미지 번호 <b>145 ~ 180</b> · 36컷</p>
+          <details><summary>36컷 상황 목록</summary><ol class="sit-list"><li>기본</li><li>미소</li><li>경계</li><li>당황</li><li>위협</li><li>부상</li><li>속삭임</li><li>휴식</li><li>전투</li><li>야간 복도</li><li>기밀 열람</li><li>오열</li><li>뒤돌아보기</li><li>격리실</li><li>유리벽 밀착</li><li>도발</li><li>구속</li><li>빗속</li><li>의무실</li><li>식당</li><li>엿보기</li><li>기지개</li><li>수호</li><li>클로즈업</li><li>나란히 걷기</li><li>유물</li><li>창고</li><li>노을</li><li>사복</li><li>전술복</li><li>소파</li><li>정전</li><li>붕대</li><li>웃음</li><li>경계음</li><li>손짓</li></ol></details>
+        </div>
+      </article>
+      <article class="char-card" id="ella">
+        <div class="char-thumb"><img src="webp/181.webp" alt="엘라 대표 이미지" loading="lazy" /><span class="char-no">181–216</span></div>
+        <div class="char-body">
+          <h3>엘라 <small>심해 세이렌 · 격리 개체</small></h3>
+          <div class="pills"><span class="pill cls-safe">Safe</span><span class="pill">수위 낮음 · 신비 · 몽환 · 애틋</span></div>
+          <p>깊은 바다에서 건져 올린 인어. 노래로 사람의 마음을 흔들지만, 관리관 앞에서는 수줍어한다.</p>
+          <p class="range">이미지 번호 <b>181 ~ 216</b> · 36컷</p>
+          <details><summary>36컷 상황 목록</summary><ol class="sit-list"><li>기본</li><li>미소</li><li>경계</li><li>당황</li><li>위협</li><li>부상</li><li>속삭임</li><li>휴식</li><li>전투</li><li>야간 복도</li><li>기밀 열람</li><li>오열</li><li>뒤돌아보기</li><li>격리실</li><li>유리벽 밀착</li><li>도발</li><li>구속</li><li>빗속</li><li>의무실</li><li>식당</li><li>엿보기</li><li>기지개</li><li>수호</li><li>클로즈업</li><li>나란히 걷기</li><li>유물</li><li>창고</li><li>노을</li><li>사복</li><li>전술복</li><li>소파</li><li>정전</li><li>붕대</li><li>웃음</li><li>경계음</li><li>손짓</li></ol></details>
+        </div>
+      </article>
+      <article class="char-card" id="jenny">
+        <div class="char-thumb"><img src="webp/217.webp" alt="제니 대표 이미지" loading="lazy" /><span class="char-no">217–252</span></div>
+        <div class="char-body">
+          <h3>제니 <small>전투 안드로이드 · 격리 개체</small></h3>
+          <div class="pills"><span class="pill cls-safe">Safe</span><span class="pill">수위 낮음 · 코믹 · 무뚝뚝 · 오버히트</span></div>
+          <p>변칙 기술로 만들어진 전투 안드로이드. 감정 모듈이 고장 나 엉뚱한 말을 하지만 관리관을 잘 따른다.</p>
+          <p class="range">이미지 번호 <b>217 ~ 252</b> · 36컷</p>
+          <details><summary>36컷 상황 목록</summary><ol class="sit-list"><li>기본</li><li>미소</li><li>경계</li><li>당황</li><li>위협</li><li>부상</li><li>속삭임</li><li>휴식</li><li>전투</li><li>야간 복도</li><li>기밀 열람</li><li>오열</li><li>뒤돌아보기</li><li>격리실</li><li>유리벽 밀착</li><li>도발</li><li>구속</li><li>빗속</li><li>의무실</li><li>식당</li><li>엿보기</li><li>기지개</li><li>수호</li><li>클로즈업</li><li>나란히 걷기</li><li>유물</li><li>창고</li><li>노을</li><li>사복</li><li>전술복</li><li>소파</li><li>정전</li><li>붕대</li><li>웃음</li><li>경계음</li><li>손짓</li></ol></details>
+        </div>
+      </article>
+      <article class="char-card" id="aria">
+        <div class="char-thumb"><img src="webp/253.webp" alt="아리아 대표 이미지" loading="lazy" /><span class="char-no">253–288</span></div>
+        <div class="char-body">
+          <h3>아리아 <small>변이 슬라임 소녀 · 격리 개체</small></h3>
+          <div class="pills"><span class="pill cls-safe">Safe</span><span class="pill">수위 중상 · 천연 · 밀착</span></div>
+          <p>사람의 모습을 빌린 슬라임. 붙임성 좋고 순수하며, 관리관 곁에 자꾸 달라붙는다.</p>
+          <p class="range">이미지 번호 <b>253 ~ 288</b> · 36컷</p>
+          <details><summary>36컷 상황 목록</summary><ol class="sit-list"><li>기본</li><li>미소</li><li>경계</li><li>당황</li><li>위협</li><li>부상</li><li>속삭임</li><li>휴식</li><li>전투</li><li>야간 복도</li><li>기밀 열람</li><li>오열</li><li>뒤돌아보기</li><li>격리실</li><li>유리벽 밀착</li><li>도발</li><li>구속</li><li>빗속</li><li>의무실</li><li>식당</li><li>엿보기</li><li>기지개</li><li>수호</li><li>클로즈업</li><li>나란히 걷기</li><li>유물</li><li>창고</li><li>노을</li><li>사복</li><li>전술복</li><li>소파</li><li>정전</li><li>붕대</li><li>웃음</li><li>경계음</li><li>손짓</li></ol></details>
+        </div>
+      </article>
+      <article class="char-card" id="berna">
+        <div class="char-thumb"><img src="webp/289.webp" alt="베르나 대표 이미지" loading="lazy" /><span class="char-no">289–324</span></div>
+        <div class="char-body">
+          <h3>베르나 <small>숲의 정령 드라이어드 · 격리 개체</small></h3>
+          <div class="pills"><span class="pill cls-euclid">Euclid</span><span class="pill">수위 중간 · 몽환 · 덩굴 속박</span></div>
+          <p>폐쇄 구역을 덮은 덩굴 속에서 깨어난 숲의 정령. 관리관을 놓아주지 않으려 한다.</p>
+          <p class="range">이미지 번호 <b>289 ~ 324</b> · 36컷</p>
+          <details><summary>36컷 상황 목록</summary><ol class="sit-list"><li>기본</li><li>미소</li><li>경계</li><li>당황</li><li>위협</li><li>부상</li><li>속삭임</li><li>휴식</li><li>전투</li><li>야간 복도</li><li>기밀 열람</li><li>오열</li><li>뒤돌아보기</li><li>격리실</li><li>유리벽 밀착</li><li>도발</li><li>구속</li><li>빗속</li><li>의무실</li><li>식당</li><li>엿보기</li><li>기지개</li><li>수호</li><li>클로즈업</li><li>나란히 걷기</li><li>유물</li><li>창고</li><li>노을</li><li>사복</li><li>전술복</li><li>소파</li><li>정전</li><li>붕대</li><li>웃음</li><li>경계음</li><li>손짓</li></ol></details>
+        </div>
+      </article>
+      <article class="char-card" id="draco">
+        <div class="char-thumb"><img src="webp/325.webp" alt="드라코 대표 이미지" loading="lazy" /><span class="char-no">325–360</span></div>
+        <div class="char-body">
+          <h3>드라코 <small>홍련의 용족 · 격리 개체</small></h3>
+          <div class="pills"><span class="pill cls-keter">Keter</span><span class="pill">수위 낮음 · 유쾌 · 호전 · 열혈</span></div>
+          <p>홍련의 용족 전사. 싸움과 훈련을 좋아하는 유쾌한 성격으로 관리관을 전우로 여긴다.</p>
+          <p class="range">이미지 번호 <b>325 ~ 360</b> · 36컷</p>
+          <details><summary>36컷 상황 목록</summary><ol class="sit-list"><li>기본</li><li>미소</li><li>경계</li><li>당황</li><li>위협</li><li>부상</li><li>속삭임</li><li>휴식</li><li>전투</li><li>야간 복도</li><li>기밀 열람</li><li>오열</li><li>뒤돌아보기</li><li>격리실</li><li>유리벽 밀착</li><li>도발</li><li>구속</li><li>빗속</li><li>의무실</li><li>식당</li><li>엿보기</li><li>기지개</li><li>수호</li><li>클로즈업</li><li>나란히 걷기</li><li>유물</li><li>창고</li><li>노을</li><li>사복</li><li>전술복</li><li>소파</li><li>정전</li><li>붕대</li><li>웃음</li><li>경계음</li><li>손짓</li></ol></details>
+        </div>
+      </article>
+      <article class="char-card" id="seoyeon">
+        <div class="char-thumb"><img src="webp/361.webp" alt="한서연 대표 이미지" loading="lazy" /><span class="char-no">361–396</span></div>
+        <div class="char-body">
+          <h3>한서연 <small>제13격리구역 수석 연구원 · 관리국</small></h3>
+          <div class="pills"><span class="pill cls-관리국">관리국</span><span class="pill">수위 중간 · 지성 · 은근한 호감</span></div>
+          <p>개체 연구의 책임자. 차가운 잣대 뒤에 관리관에 대한 은근한 호감을 숨긴다.</p>
+          <p class="range">이미지 번호 <b>361 ~ 396</b> · 36컷</p>
+          <details><summary>36컷 상황 목록</summary><ol class="sit-list"><li>기본</li><li>미소</li><li>경계</li><li>당황</li><li>위협</li><li>부상</li><li>속삭임</li><li>휴식</li><li>전투</li><li>야간 복도</li><li>기밀 열람</li><li>오열</li><li>뒤돌아보기</li><li>격리실</li><li>유리벽 밀착</li><li>도발</li><li>구속</li><li>빗속</li><li>의무실</li><li>식당</li><li>엿보기</li><li>기지개</li><li>수호</li><li>클로즈업</li><li>나란히 걷기</li><li>유물</li><li>창고</li><li>노을</li><li>사복</li><li>전술복</li><li>소파</li><li>정전</li><li>붕대</li><li>웃음</li><li>경계음</li><li>손짓</li></ol></details>
+        </div>
+      </article>
+      <article class="char-card" id="sieun">
+        <div class="char-thumb"><img src="webp/397.webp" alt="강시은 대표 이미지" loading="lazy" /><span class="char-no">397–432</span></div>
+        <div class="char-body">
+          <h3>강시은 <small>기동특무부대(MTF) 부대장 · 관리국</small></h3>
+          <div class="pills"><span class="pill cls-관리국">관리국</span><span class="pill">수위 낮음 · 진지 · 전우애</span></div>
+          <p>돌발 사태에 가장 먼저 뛰어드는 부대장. 진지하고 무뚝뚝하지만 동료를 끝까지 지킨다.</p>
+          <p class="range">이미지 번호 <b>397 ~ 432</b> · 36컷</p>
+          <details><summary>36컷 상황 목록</summary><ol class="sit-list"><li>기본</li><li>미소</li><li>경계</li><li>당황</li><li>위협</li><li>부상</li><li>속삭임</li><li>휴식</li><li>전투</li><li>야간 복도</li><li>기밀 열람</li><li>오열</li><li>뒤돌아보기</li><li>격리실</li><li>유리벽 밀착</li><li>도발</li><li>구속</li><li>빗속</li><li>의무실</li><li>식당</li><li>엿보기</li><li>기지개</li><li>수호</li><li>클로즈업</li><li>나란히 걷기</li><li>유물</li><li>창고</li><li>노을</li><li>사복</li><li>전술복</li><li>소파</li><li>정전</li><li>붕대</li><li>웃음</li><li>경계음</li><li>손짓</li></ol></details>
+        </div>
+      </article>
+      <article class="char-card" id="dojin">
+        <div class="char-thumb"><img src="webp/433.webp" alt="최도진 대표 이미지" loading="lazy" /><span class="char-no">433–468</span></div>
+        <div class="char-body">
+          <h3>최도진 <small>제13격리구역 총괄 국장 · 관리국</small></h3>
+          <div class="pills"><span class="pill cls-관리국">관리국</span><span class="pill">수위 묵직한 카리스마</span></div>
+          <p>제13격리구역을 총괄하는 국장. 냉정한 판단력으로 신입 관리관인 당신을 시험에 올린다.</p>
+          <p class="range">이미지 번호 <b>433 ~ 468</b> · 36컷</p>
+          <details><summary>36컷 상황 목록</summary><ol class="sit-list"><li>기본</li><li>미소</li><li>경계</li><li>당황</li><li>위협</li><li>부상</li><li>속삭임</li><li>휴식</li><li>전투</li><li>야간 복도</li><li>기밀 열람</li><li>오열</li><li>뒤돌아보기</li><li>격리실</li><li>유리벽 밀착</li><li>도발</li><li>구속</li><li>빗속</li><li>의무실</li><li>식당</li><li>엿보기</li><li>기지개</li><li>수호</li><li>클로즈업</li><li>나란히 걷기</li><li>유물</li><li>창고</li><li>노을</li><li>사복</li><li>전술복</li><li>소파</li><li>정전</li><li>붕대</li><li>웃음</li><li>경계음</li><li>손짓</li></ol></details>
+        </div>
+      </article>
+      <article class="char-card" id="kanghyuk">
+        <div class="char-thumb"><img src="webp/469.webp" alt="이강혁 대표 이미지" loading="lazy" /><span class="char-no">469–504</span></div>
+        <div class="char-body">
+          <h3>이강혁 <small>특수 진압팀장 · 관리국</small></h3>
+          <div class="pills"><span class="pill cls-관리국">관리국</span><span class="pill">수위 거친 의리 · 전우</span></div>
+          <p>거친 말투에 의리로 뭉친 진압팀장. 현장에서 관리관을 지켜 주는 든든한 전우.</p>
+          <p class="range">이미지 번호 <b>469 ~ 504</b> · 36컷</p>
+          <details><summary>36컷 상황 목록</summary><ol class="sit-list"><li>기본</li><li>미소</li><li>경계</li><li>당황</li><li>위협</li><li>부상</li><li>속삭임</li><li>휴식</li><li>전투</li><li>야간 복도</li><li>기밀 열람</li><li>오열</li><li>뒤돌아보기</li><li>격리실</li><li>유리벽 밀착</li><li>도발</li><li>구속</li><li>빗속</li><li>의무실</li><li>식당</li><li>엿보기</li><li>기지개</li><li>수호</li><li>클로즈업</li><li>나란히 걷기</li><li>유물</li><li>창고</li><li>노을</li><li>사복</li><li>전술복</li><li>소파</li><li>정전</li><li>붕대</li><li>웃음</li><li>경계음</li><li>손짓</li></ol></details>
+        </div>
+      </article>
+      <article class="char-card" id="hajun">
+        <div class="char-thumb"><img src="webp/505.webp" alt="백하준 대표 이미지" loading="lazy" /><span class="char-no">505–540</span></div>
+        <div class="char-body">
+          <h3>백하준 <small>기밀 정보관 · 관리국</small></h3>
+          <div class="pills"><span class="pill cls-관리국">관리국</span><span class="pill">수위 능글 · 미스터리 조력자</span></div>
+          <p>모든 개체의 기밀을 들고 있는 정보관. 능글맞은 웃음 뒤에 무언가를 숨기고 있다.</p>
+          <p class="range">이미지 번호 <b>505 ~ 540</b> · 36컷</p>
+          <details><summary>36컷 상황 목록</summary><ol class="sit-list"><li>기본</li><li>미소</li><li>경계</li><li>당황</li><li>위협</li><li>부상</li><li>속삭임</li><li>휴식</li><li>전투</li><li>야간 복도</li><li>기밀 열람</li><li>오열</li><li>뒤돌아보기</li><li>격리실</li><li>유리벽 밀착</li><li>도발</li><li>구속</li><li>빗속</li><li>의무실</li><li>식당</li><li>엿보기</li><li>기지개</li><li>수호</li><li>클로즈업</li><li>나란히 걷기</li><li>유물</li><li>창고</li><li>노을</li><li>사복</li><li>전술복</li><li>소파</li><li>정전</li><li>붕대</li><li>웃음</li><li>경계음</li><li>손짓</li></ol></details>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="facility">
+    <div class="sec-head"><span class="sec-num">04</span><h2>격리시설 · 이상현상 — 50컷</h2></div>
+    <div class="thumb-grid">
+      <figure class="thumb"><img src="webp/541.webp" alt="격리 관찰실" loading="lazy" /><figcaption><b>541</b> 격리 관찰실</figcaption></figure>
+      <figure class="thumb"><img src="webp/542.webp" alt="중앙 연구 복도" loading="lazy" /><figcaption><b>542</b> 중앙 연구 복도</figcaption></figure>
+      <figure class="thumb"><img src="webp/543.webp" alt="격리 붕괴 경보" loading="lazy" /><figcaption><b>543</b> 격리 붕괴 경보</figcaption></figure>
+      <figure class="thumb"><img src="webp/544.webp" alt="중앙 지휘 통제실" loading="lazy" /><figcaption><b>544</b> 중앙 지휘 통제실</figcaption></figure>
+      <figure class="thumb"><img src="webp/545.webp" alt="기밀 아카이브 보관고" loading="lazy" /><figcaption><b>545</b> 기밀 아카이브 보관고</figcaption></figure>
+      <figure class="thumb"><img src="webp/546.webp" alt="발광 변칙 정원" loading="lazy" /><figcaption><b>546</b> 발광 변칙 정원</figcaption></figure>
+      <figure class="thumb"><img src="webp/547.webp" alt="심층 격리 엘리베이터" loading="lazy" /><figcaption><b>547</b> 심층 격리 엘리베이터</figcaption></figure>
+      <figure class="thumb"><img src="webp/548.webp" alt="야간 휴게실" loading="lazy" /><figcaption><b>548</b> 야간 휴게실</figcaption></figure>
+      <figure class="thumb"><img src="webp/549.webp" alt="의료 격리실" loading="lazy" /><figcaption><b>549</b> 의료 격리실</figcaption></figure>
+      <figure class="thumb"><img src="webp/550.webp" alt="기밀 문서실" loading="lazy" /><figcaption><b>550</b> 기밀 문서실</figcaption></figure>
+      <figure class="thumb"><img src="webp/551.webp" alt="파손된 격리 유리" loading="lazy" /><figcaption><b>551</b> 파손된 격리 유리</figcaption></figure>
+      <figure class="thumb"><img src="webp/552.webp" alt="설산 야간 정문" loading="lazy" /><figcaption><b>552</b> 설산 야간 정문</figcaption></figure>
+      <figure class="thumb"><img src="webp/553.webp" alt="지하 무기고" loading="lazy" /><figcaption><b>553</b> 지하 무기고</figcaption></figure>
+      <figure class="thumb"><img src="webp/554.webp" alt="자정의 식당" loading="lazy" /><figcaption><b>554</b> 자정의 식당</figcaption></figure>
+      <figure class="thumb"><img src="webp/555.webp" alt="심해 압력 수조실" loading="lazy" /><figcaption><b>555</b> 심해 압력 수조실</figcaption></figure>
+      <figure class="thumb"><img src="webp/556.webp" alt="부유하는 기하학 유물" loading="lazy" /><figcaption><b>556</b> 부유하는 기하학 유물</figcaption></figure>
+      <figure class="thumb"><img src="webp/557.webp" alt="덩굴에 잠긴 폐쇄 구역" loading="lazy" /><figcaption><b>557</b> 덩굴에 잠긴 폐쇄 구역</figcaption></figure>
+      <figure class="thumb"><img src="webp/558.webp" alt="국장 집무실" loading="lazy" /><figcaption><b>558</b> 국장 집무실</figcaption></figure>
+      <figure class="thumb"><img src="webp/559.webp" alt="제독 에어록" loading="lazy" /><figcaption><b>559</b> 제독 에어록</figcaption></figure>
+      <figure class="thumb"><img src="webp/560.webp" alt="새벽 헬기 착륙장" loading="lazy" /><figcaption><b>560</b> 새벽 헬기 착륙장</figcaption></figure>
+      <figure class="thumb"><img src="webp/561.webp" alt="공간 균열 시험장" loading="lazy" /><figcaption><b>561</b> 공간 균열 시험장</figcaption></figure>
+      <figure class="thumb"><img src="webp/562.webp" alt="취조실" loading="lazy" /><figcaption><b>562</b> 취조실</figcaption></figure>
+      <figure class="thumb"><img src="webp/563.webp" alt="서버 코어실" loading="lazy" /><figcaption><b>563</b> 서버 코어실</figcaption></figure>
+      <figure class="thumb"><img src="webp/564.webp" alt="지하 모노레일" loading="lazy" /><figcaption><b>564</b> 지하 모노레일</figcaption></figure>
+      <figure class="thumb"><img src="webp/565.webp" alt="전투 시뮬레이션 훈련장" loading="lazy" /><figcaption><b>565</b> 전투 시뮬레이션 훈련장</figcaption></figure>
+      <figure class="thumb"><img src="webp/566.webp" alt="빗속 위장 시가지" loading="lazy" /><figcaption><b>566</b> 빗속 위장 시가지</figcaption></figure>
+      <figure class="thumb"><img src="webp/567.webp" alt="고대 석판 격리조" loading="lazy" /><figcaption><b>567</b> 고대 석판 격리조</figcaption></figure>
+      <figure class="thumb"><img src="webp/568.webp" alt="붉은 달" loading="lazy" /><figcaption><b>568</b> 붉은 달</figcaption></figure>
+      <figure class="thumb"><img src="webp/569.webp" alt="관리관 기숙사" loading="lazy" /><figcaption><b>569</b> 관리관 기숙사</figcaption></figure>
+      <figure class="thumb"><img src="webp/570.webp" alt="봉쇄 방폭문" loading="lazy" /><figcaption><b>570</b> 봉쇄 방폭문</figcaption></figure>
+      <figure class="thumb"><img src="webp/571.webp" alt="황금 깃털의 예배당" loading="lazy" /><figcaption><b>571</b> 황금 깃털의 예배당</figcaption></figure>
+      <figure class="thumb"><img src="webp/572.webp" alt="극저온 냉동 보관실" loading="lazy" /><figcaption><b>572</b> 극저온 냉동 보관실</figcaption></figure>
+      <figure class="thumb"><img src="webp/573.webp" alt="폭주한 실험실" loading="lazy" /><figcaption><b>573</b> 폭주한 실험실</figcaption></figure>
+      <figure class="thumb"><img src="webp/574.webp" alt="지하 저수조" loading="lazy" /><figcaption><b>574</b> 지하 저수조</figcaption></figure>
+      <figure class="thumb"><img src="webp/575.webp" alt="MTF 장갑차량 격납고" loading="lazy" /><figcaption><b>575</b> MTF 장갑차량 격납고</figcaption></figure>
+      <figure class="thumb"><img src="webp/576.webp" alt="무한 거울 방" loading="lazy" /><figcaption><b>576</b> 무한 거울 방</figcaption></figure>
+      <figure class="thumb"><img src="webp/577.webp" alt="뇌전 시험실" loading="lazy" /><figcaption><b>577</b> 뇌전 시험실</figcaption></figure>
+      <figure class="thumb"><img src="webp/578.webp" alt="옥상 정원" loading="lazy" /><figcaption><b>578</b> 옥상 정원</figcaption></figure>
+      <figure class="thumb"><img src="webp/579.webp" alt="멈춘 태엽 유물" loading="lazy" /><figcaption><b>579</b> 멈춘 태엽 유물</figcaption></figure>
+      <figure class="thumb"><img src="webp/580.webp" alt="비상 벙커" loading="lazy" /><figcaption><b>580</b> 비상 벙커</figcaption></figure>
+      <figure class="thumb"><img src="webp/581.webp" alt="은안개 숲 경계" loading="lazy" /><figcaption><b>581</b> 은안개 숲 경계</figcaption></figure>
+      <figure class="thumb"><img src="webp/582.webp" alt="홀로그램 브리핑 룸" loading="lazy" /><figcaption><b>582</b> 홀로그램 브리핑 룸</figcaption></figure>
+      <figure class="thumb"><img src="webp/583.webp" alt="발전기 터빈 홀" loading="lazy" /><figcaption><b>583</b> 발전기 터빈 홀</figcaption></figure>
+      <figure class="thumb"><img src="webp/584.webp" alt="흑요석 차원문" loading="lazy" /><figcaption><b>584</b> 흑요석 차원문</figcaption></figure>
+      <figure class="thumb"><img src="webp/585.webp" alt="지하철 보급로" loading="lazy" /><figcaption><b>585</b> 지하철 보급로</figcaption></figure>
+      <figure class="thumb"><img src="webp/586.webp" alt="행정동 아트리움" loading="lazy" /><figcaption><b>586</b> 행정동 아트리움</figcaption></figure>
+      <figure class="thumb"><img src="webp/587.webp" alt="레이저 보안 그리드" loading="lazy" /><figcaption><b>587</b> 레이저 보안 그리드</figcaption></figure>
+      <figure class="thumb"><img src="webp/588.webp" alt="몰수 유물 보관함" loading="lazy" /><figcaption><b>588</b> 몰수 유물 보관함</figcaption></figure>
+      <figure class="thumb"><img src="webp/589.webp" alt="돌파된 정문" loading="lazy" /><figcaption><b>589</b> 돌파된 정문</figcaption></figure>
+      <figure class="thumb"><img src="webp/590.webp" alt="위기 종료 후의 석양" loading="lazy" /><figcaption><b>590</b> 위기 종료 후의 석양</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="prologue">
+    <div class="sec-head"><span class="sec-num">05</span><h2>프롤로그 웹툰 — 10컷</h2></div>
+    <div class="thumb-grid pro-grid">
+      <figure class="thumb pro"><img src="webp/591.webp" alt="폭우 속 제13격리구역 정문" loading="lazy" /><figcaption><b>591</b> 폭우 속 제13격리구역 정문</figcaption></figure>
+      <figure class="thumb pro"><img src="webp/592.webp" alt="B13까지 내려가는 유리 엘리베이터" loading="lazy" /><figcaption><b>592</b> B13까지 내려가는 유리 엘리베이터</figcaption></figure>
+      <figure class="thumb pro"><img src="webp/593.webp" alt="최도진 국장의 보안 키카드" loading="lazy" /><figcaption><b>593</b> 최도진 국장의 보안 키카드</figcaption></figure>
+      <figure class="thumb pro"><img src="webp/594.webp" alt="SECTOR-13 백색 복도" loading="lazy" /><figcaption><b>594</b> SECTOR-13 백색 복도</figcaption></figure>
+      <figure class="thumb pro"><img src="webp/595.webp" alt="붉은 비상 사이렌" loading="lazy" /><figcaption><b>595</b> 붉은 비상 사이렌</figcaption></figure>
+      <figure class="thumb pro"><img src="webp/596.webp" alt="안개 속에서 나타난 루나" loading="lazy" /><figcaption><b>596</b> 안개 속에서 나타난 루나</figcaption></figure>
+      <figure class="thumb pro"><img src="webp/597.webp" alt="유리벽 너머의 미호" loading="lazy" /><figcaption><b>597</b> 유리벽 너머의 미호</figcaption></figure>
+      <figure class="thumb pro"><img src="webp/598.webp" alt="격리진 위의 세라핌" loading="lazy" /><figcaption><b>598</b> 격리진 위의 세라핌</figcaption></figure>
+      <figure class="thumb pro"><img src="webp/599.webp" alt="강시은·한서연과 15개체 홀로그램" loading="lazy" /><figcaption><b>599</b> 강시은·한서연과 15개체 홀로그램</figcaption></figure>
+      <figure class="thumb pro"><img src="webp/600.webp" alt="15개 격리실이 내려다보이는 중앙 관측 데크" loading="lazy" /><figcaption><b>600</b> 15개 격리실이 내려다보이는 중앙 관측 데크</figcaption></figure>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="sec-head"><span class="sec-num">06</span><h2>전체 갤러리 — 600컷</h2></div>
+    <p class="note" style="margin:0 0 14px">인물별로 접혀 있습니다. 이름을 눌러 펼치면 36컷 전체가 보입니다.</p>
+    <details class="gal-group" id="gal-luna">
+      <summary>루나 <span>001 ~ 036 · 36컷</span></summary>
+      <div class="gal-grid">
+        <figure class="thumb"><img src="webp/001.webp" alt="루나 기본" loading="lazy" /><figcaption><b>001</b> 기본</figcaption></figure>
+        <figure class="thumb"><img src="webp/002.webp" alt="루나 미소" loading="lazy" /><figcaption><b>002</b> 미소</figcaption></figure>
+        <figure class="thumb"><img src="webp/003.webp" alt="루나 경계" loading="lazy" /><figcaption><b>003</b> 경계</figcaption></figure>
+        <figure class="thumb"><img src="webp/004.webp" alt="루나 당황" loading="lazy" /><figcaption><b>004</b> 당황</figcaption></figure>
+        <figure class="thumb"><img src="webp/005.webp" alt="루나 위협" loading="lazy" /><figcaption><b>005</b> 위협</figcaption></figure>
+        <figure class="thumb"><img src="webp/006.webp" alt="루나 부상" loading="lazy" /><figcaption><b>006</b> 부상</figcaption></figure>
+        <figure class="thumb"><img src="webp/007.webp" alt="루나 속삭임" loading="lazy" /><figcaption><b>007</b> 속삭임</figcaption></figure>
+        <figure class="thumb"><img src="webp/008.webp" alt="루나 휴식" loading="lazy" /><figcaption><b>008</b> 휴식</figcaption></figure>
+        <figure class="thumb"><img src="webp/009.webp" alt="루나 전투" loading="lazy" /><figcaption><b>009</b> 전투</figcaption></figure>
+        <figure class="thumb"><img src="webp/010.webp" alt="루나 야간 복도" loading="lazy" /><figcaption><b>010</b> 야간 복도</figcaption></figure>
+        <figure class="thumb"><img src="webp/011.webp" alt="루나 기밀 열람" loading="lazy" /><figcaption><b>011</b> 기밀 열람</figcaption></figure>
+        <figure class="thumb"><img src="webp/012.webp" alt="루나 오열" loading="lazy" /><figcaption><b>012</b> 오열</figcaption></figure>
+        <figure class="thumb"><img src="webp/013.webp" alt="루나 뒤돌아보기" loading="lazy" /><figcaption><b>013</b> 뒤돌아보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/014.webp" alt="루나 격리실" loading="lazy" /><figcaption><b>014</b> 격리실</figcaption></figure>
+        <figure class="thumb"><img src="webp/015.webp" alt="루나 유리벽 밀착" loading="lazy" /><figcaption><b>015</b> 유리벽 밀착</figcaption></figure>
+        <figure class="thumb"><img src="webp/016.webp" alt="루나 도발" loading="lazy" /><figcaption><b>016</b> 도발</figcaption></figure>
+        <figure class="thumb"><img src="webp/017.webp" alt="루나 구속" loading="lazy" /><figcaption><b>017</b> 구속</figcaption></figure>
+        <figure class="thumb"><img src="webp/018.webp" alt="루나 빗속" loading="lazy" /><figcaption><b>018</b> 빗속</figcaption></figure>
+        <figure class="thumb"><img src="webp/019.webp" alt="루나 의무실" loading="lazy" /><figcaption><b>019</b> 의무실</figcaption></figure>
+        <figure class="thumb"><img src="webp/020.webp" alt="루나 식당" loading="lazy" /><figcaption><b>020</b> 식당</figcaption></figure>
+        <figure class="thumb"><img src="webp/021.webp" alt="루나 엿보기" loading="lazy" /><figcaption><b>021</b> 엿보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/022.webp" alt="루나 기지개" loading="lazy" /><figcaption><b>022</b> 기지개</figcaption></figure>
+        <figure class="thumb"><img src="webp/023.webp" alt="루나 수호" loading="lazy" /><figcaption><b>023</b> 수호</figcaption></figure>
+        <figure class="thumb"><img src="webp/024.webp" alt="루나 클로즈업" loading="lazy" /><figcaption><b>024</b> 클로즈업</figcaption></figure>
+        <figure class="thumb"><img src="webp/025.webp" alt="루나 나란히 걷기" loading="lazy" /><figcaption><b>025</b> 나란히 걷기</figcaption></figure>
+        <figure class="thumb"><img src="webp/026.webp" alt="루나 유물" loading="lazy" /><figcaption><b>026</b> 유물</figcaption></figure>
+        <figure class="thumb"><img src="webp/027.webp" alt="루나 창고" loading="lazy" /><figcaption><b>027</b> 창고</figcaption></figure>
+        <figure class="thumb"><img src="webp/028.webp" alt="루나 노을" loading="lazy" /><figcaption><b>028</b> 노을</figcaption></figure>
+        <figure class="thumb"><img src="webp/029.webp" alt="루나 사복" loading="lazy" /><figcaption><b>029</b> 사복</figcaption></figure>
+        <figure class="thumb"><img src="webp/030.webp" alt="루나 전술복" loading="lazy" /><figcaption><b>030</b> 전술복</figcaption></figure>
+        <figure class="thumb"><img src="webp/031.webp" alt="루나 소파" loading="lazy" /><figcaption><b>031</b> 소파</figcaption></figure>
+        <figure class="thumb"><img src="webp/032.webp" alt="루나 정전" loading="lazy" /><figcaption><b>032</b> 정전</figcaption></figure>
+        <figure class="thumb"><img src="webp/033.webp" alt="루나 붕대" loading="lazy" /><figcaption><b>033</b> 붕대</figcaption></figure>
+        <figure class="thumb"><img src="webp/034.webp" alt="루나 웃음" loading="lazy" /><figcaption><b>034</b> 웃음</figcaption></figure>
+        <figure class="thumb"><img src="webp/035.webp" alt="루나 경계음" loading="lazy" /><figcaption><b>035</b> 경계음</figcaption></figure>
+        <figure class="thumb"><img src="webp/036.webp" alt="루나 손짓" loading="lazy" /><figcaption><b>036</b> 손짓</figcaption></figure>
+      </div>
+    </details>
+    <details class="gal-group" id="gal-miho">
+      <summary>미호 <span>037 ~ 072 · 36컷</span></summary>
+      <div class="gal-grid">
+        <figure class="thumb"><img src="webp/037.webp" alt="미호 기본" loading="lazy" /><figcaption><b>037</b> 기본</figcaption></figure>
+        <figure class="thumb"><img src="webp/038.webp" alt="미호 미소" loading="lazy" /><figcaption><b>038</b> 미소</figcaption></figure>
+        <figure class="thumb"><img src="webp/039.webp" alt="미호 경계" loading="lazy" /><figcaption><b>039</b> 경계</figcaption></figure>
+        <figure class="thumb"><img src="webp/040.webp" alt="미호 당황" loading="lazy" /><figcaption><b>040</b> 당황</figcaption></figure>
+        <figure class="thumb"><img src="webp/041.webp" alt="미호 위협" loading="lazy" /><figcaption><b>041</b> 위협</figcaption></figure>
+        <figure class="thumb"><img src="webp/042.webp" alt="미호 부상" loading="lazy" /><figcaption><b>042</b> 부상</figcaption></figure>
+        <figure class="thumb"><img src="webp/043.webp" alt="미호 속삭임" loading="lazy" /><figcaption><b>043</b> 속삭임</figcaption></figure>
+        <figure class="thumb"><img src="webp/044.webp" alt="미호 휴식" loading="lazy" /><figcaption><b>044</b> 휴식</figcaption></figure>
+        <figure class="thumb"><img src="webp/045.webp" alt="미호 전투" loading="lazy" /><figcaption><b>045</b> 전투</figcaption></figure>
+        <figure class="thumb"><img src="webp/046.webp" alt="미호 야간 복도" loading="lazy" /><figcaption><b>046</b> 야간 복도</figcaption></figure>
+        <figure class="thumb"><img src="webp/047.webp" alt="미호 기밀 열람" loading="lazy" /><figcaption><b>047</b> 기밀 열람</figcaption></figure>
+        <figure class="thumb"><img src="webp/048.webp" alt="미호 오열" loading="lazy" /><figcaption><b>048</b> 오열</figcaption></figure>
+        <figure class="thumb"><img src="webp/049.webp" alt="미호 뒤돌아보기" loading="lazy" /><figcaption><b>049</b> 뒤돌아보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/050.webp" alt="미호 격리실" loading="lazy" /><figcaption><b>050</b> 격리실</figcaption></figure>
+        <figure class="thumb"><img src="webp/051.webp" alt="미호 유리벽 밀착" loading="lazy" /><figcaption><b>051</b> 유리벽 밀착</figcaption></figure>
+        <figure class="thumb"><img src="webp/052.webp" alt="미호 도발" loading="lazy" /><figcaption><b>052</b> 도발</figcaption></figure>
+        <figure class="thumb"><img src="webp/053.webp" alt="미호 구속" loading="lazy" /><figcaption><b>053</b> 구속</figcaption></figure>
+        <figure class="thumb"><img src="webp/054.webp" alt="미호 빗속" loading="lazy" /><figcaption><b>054</b> 빗속</figcaption></figure>
+        <figure class="thumb"><img src="webp/055.webp" alt="미호 의무실" loading="lazy" /><figcaption><b>055</b> 의무실</figcaption></figure>
+        <figure class="thumb"><img src="webp/056.webp" alt="미호 식당" loading="lazy" /><figcaption><b>056</b> 식당</figcaption></figure>
+        <figure class="thumb"><img src="webp/057.webp" alt="미호 엿보기" loading="lazy" /><figcaption><b>057</b> 엿보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/058.webp" alt="미호 기지개" loading="lazy" /><figcaption><b>058</b> 기지개</figcaption></figure>
+        <figure class="thumb"><img src="webp/059.webp" alt="미호 수호" loading="lazy" /><figcaption><b>059</b> 수호</figcaption></figure>
+        <figure class="thumb"><img src="webp/060.webp" alt="미호 클로즈업" loading="lazy" /><figcaption><b>060</b> 클로즈업</figcaption></figure>
+        <figure class="thumb"><img src="webp/061.webp" alt="미호 나란히 걷기" loading="lazy" /><figcaption><b>061</b> 나란히 걷기</figcaption></figure>
+        <figure class="thumb"><img src="webp/062.webp" alt="미호 유물" loading="lazy" /><figcaption><b>062</b> 유물</figcaption></figure>
+        <figure class="thumb"><img src="webp/063.webp" alt="미호 창고" loading="lazy" /><figcaption><b>063</b> 창고</figcaption></figure>
+        <figure class="thumb"><img src="webp/064.webp" alt="미호 노을" loading="lazy" /><figcaption><b>064</b> 노을</figcaption></figure>
+        <figure class="thumb"><img src="webp/065.webp" alt="미호 사복" loading="lazy" /><figcaption><b>065</b> 사복</figcaption></figure>
+        <figure class="thumb"><img src="webp/066.webp" alt="미호 전술복" loading="lazy" /><figcaption><b>066</b> 전술복</figcaption></figure>
+        <figure class="thumb"><img src="webp/067.webp" alt="미호 소파" loading="lazy" /><figcaption><b>067</b> 소파</figcaption></figure>
+        <figure class="thumb"><img src="webp/068.webp" alt="미호 정전" loading="lazy" /><figcaption><b>068</b> 정전</figcaption></figure>
+        <figure class="thumb"><img src="webp/069.webp" alt="미호 붕대" loading="lazy" /><figcaption><b>069</b> 붕대</figcaption></figure>
+        <figure class="thumb"><img src="webp/070.webp" alt="미호 웃음" loading="lazy" /><figcaption><b>070</b> 웃음</figcaption></figure>
+        <figure class="thumb"><img src="webp/071.webp" alt="미호 경계음" loading="lazy" /><figcaption><b>071</b> 경계음</figcaption></figure>
+        <figure class="thumb"><img src="webp/072.webp" alt="미호 손짓" loading="lazy" /><figcaption><b>072</b> 손짓</figcaption></figure>
+      </div>
+    </details>
+    <details class="gal-group" id="gal-kaya">
+      <summary>카야 <span>073 ~ 108 · 36컷</span></summary>
+      <div class="gal-grid">
+        <figure class="thumb"><img src="webp/073.webp" alt="카야 기본" loading="lazy" /><figcaption><b>073</b> 기본</figcaption></figure>
+        <figure class="thumb"><img src="webp/074.webp" alt="카야 미소" loading="lazy" /><figcaption><b>074</b> 미소</figcaption></figure>
+        <figure class="thumb"><img src="webp/075.webp" alt="카야 경계" loading="lazy" /><figcaption><b>075</b> 경계</figcaption></figure>
+        <figure class="thumb"><img src="webp/076.webp" alt="카야 당황" loading="lazy" /><figcaption><b>076</b> 당황</figcaption></figure>
+        <figure class="thumb"><img src="webp/077.webp" alt="카야 위협" loading="lazy" /><figcaption><b>077</b> 위협</figcaption></figure>
+        <figure class="thumb"><img src="webp/078.webp" alt="카야 부상" loading="lazy" /><figcaption><b>078</b> 부상</figcaption></figure>
+        <figure class="thumb"><img src="webp/079.webp" alt="카야 속삭임" loading="lazy" /><figcaption><b>079</b> 속삭임</figcaption></figure>
+        <figure class="thumb"><img src="webp/080.webp" alt="카야 휴식" loading="lazy" /><figcaption><b>080</b> 휴식</figcaption></figure>
+        <figure class="thumb"><img src="webp/081.webp" alt="카야 전투" loading="lazy" /><figcaption><b>081</b> 전투</figcaption></figure>
+        <figure class="thumb"><img src="webp/082.webp" alt="카야 야간 복도" loading="lazy" /><figcaption><b>082</b> 야간 복도</figcaption></figure>
+        <figure class="thumb"><img src="webp/083.webp" alt="카야 기밀 열람" loading="lazy" /><figcaption><b>083</b> 기밀 열람</figcaption></figure>
+        <figure class="thumb"><img src="webp/084.webp" alt="카야 오열" loading="lazy" /><figcaption><b>084</b> 오열</figcaption></figure>
+        <figure class="thumb"><img src="webp/085.webp" alt="카야 뒤돌아보기" loading="lazy" /><figcaption><b>085</b> 뒤돌아보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/086.webp" alt="카야 격리실" loading="lazy" /><figcaption><b>086</b> 격리실</figcaption></figure>
+        <figure class="thumb"><img src="webp/087.webp" alt="카야 유리벽 밀착" loading="lazy" /><figcaption><b>087</b> 유리벽 밀착</figcaption></figure>
+        <figure class="thumb"><img src="webp/088.webp" alt="카야 도발" loading="lazy" /><figcaption><b>088</b> 도발</figcaption></figure>
+        <figure class="thumb"><img src="webp/089.webp" alt="카야 구속" loading="lazy" /><figcaption><b>089</b> 구속</figcaption></figure>
+        <figure class="thumb"><img src="webp/090.webp" alt="카야 빗속" loading="lazy" /><figcaption><b>090</b> 빗속</figcaption></figure>
+        <figure class="thumb"><img src="webp/091.webp" alt="카야 의무실" loading="lazy" /><figcaption><b>091</b> 의무실</figcaption></figure>
+        <figure class="thumb"><img src="webp/092.webp" alt="카야 식당" loading="lazy" /><figcaption><b>092</b> 식당</figcaption></figure>
+        <figure class="thumb"><img src="webp/093.webp" alt="카야 엿보기" loading="lazy" /><figcaption><b>093</b> 엿보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/094.webp" alt="카야 기지개" loading="lazy" /><figcaption><b>094</b> 기지개</figcaption></figure>
+        <figure class="thumb"><img src="webp/095.webp" alt="카야 수호" loading="lazy" /><figcaption><b>095</b> 수호</figcaption></figure>
+        <figure class="thumb"><img src="webp/096.webp" alt="카야 클로즈업" loading="lazy" /><figcaption><b>096</b> 클로즈업</figcaption></figure>
+        <figure class="thumb"><img src="webp/097.webp" alt="카야 나란히 걷기" loading="lazy" /><figcaption><b>097</b> 나란히 걷기</figcaption></figure>
+        <figure class="thumb"><img src="webp/098.webp" alt="카야 유물" loading="lazy" /><figcaption><b>098</b> 유물</figcaption></figure>
+        <figure class="thumb"><img src="webp/099.webp" alt="카야 창고" loading="lazy" /><figcaption><b>099</b> 창고</figcaption></figure>
+        <figure class="thumb"><img src="webp/100.webp" alt="카야 노을" loading="lazy" /><figcaption><b>100</b> 노을</figcaption></figure>
+        <figure class="thumb"><img src="webp/101.webp" alt="카야 사복" loading="lazy" /><figcaption><b>101</b> 사복</figcaption></figure>
+        <figure class="thumb"><img src="webp/102.webp" alt="카야 전술복" loading="lazy" /><figcaption><b>102</b> 전술복</figcaption></figure>
+        <figure class="thumb"><img src="webp/103.webp" alt="카야 소파" loading="lazy" /><figcaption><b>103</b> 소파</figcaption></figure>
+        <figure class="thumb"><img src="webp/104.webp" alt="카야 정전" loading="lazy" /><figcaption><b>104</b> 정전</figcaption></figure>
+        <figure class="thumb"><img src="webp/105.webp" alt="카야 붕대" loading="lazy" /><figcaption><b>105</b> 붕대</figcaption></figure>
+        <figure class="thumb"><img src="webp/106.webp" alt="카야 웃음" loading="lazy" /><figcaption><b>106</b> 웃음</figcaption></figure>
+        <figure class="thumb"><img src="webp/107.webp" alt="카야 경계음" loading="lazy" /><figcaption><b>107</b> 경계음</figcaption></figure>
+        <figure class="thumb"><img src="webp/108.webp" alt="카야 손짓" loading="lazy" /><figcaption><b>108</b> 손짓</figcaption></figure>
+      </div>
+    </details>
+    <details class="gal-group" id="gal-seraphim">
+      <summary>세라핌 <span>109 ~ 144 · 36컷</span></summary>
+      <div class="gal-grid">
+        <figure class="thumb"><img src="webp/109.webp" alt="세라핌 기본" loading="lazy" /><figcaption><b>109</b> 기본</figcaption></figure>
+        <figure class="thumb"><img src="webp/110.webp" alt="세라핌 미소" loading="lazy" /><figcaption><b>110</b> 미소</figcaption></figure>
+        <figure class="thumb"><img src="webp/111.webp" alt="세라핌 경계" loading="lazy" /><figcaption><b>111</b> 경계</figcaption></figure>
+        <figure class="thumb"><img src="webp/112.webp" alt="세라핌 당황" loading="lazy" /><figcaption><b>112</b> 당황</figcaption></figure>
+        <figure class="thumb"><img src="webp/113.webp" alt="세라핌 위협" loading="lazy" /><figcaption><b>113</b> 위협</figcaption></figure>
+        <figure class="thumb"><img src="webp/114.webp" alt="세라핌 부상" loading="lazy" /><figcaption><b>114</b> 부상</figcaption></figure>
+        <figure class="thumb"><img src="webp/115.webp" alt="세라핌 속삭임" loading="lazy" /><figcaption><b>115</b> 속삭임</figcaption></figure>
+        <figure class="thumb"><img src="webp/116.webp" alt="세라핌 휴식" loading="lazy" /><figcaption><b>116</b> 휴식</figcaption></figure>
+        <figure class="thumb"><img src="webp/117.webp" alt="세라핌 전투" loading="lazy" /><figcaption><b>117</b> 전투</figcaption></figure>
+        <figure class="thumb"><img src="webp/118.webp" alt="세라핌 야간 복도" loading="lazy" /><figcaption><b>118</b> 야간 복도</figcaption></figure>
+        <figure class="thumb"><img src="webp/119.webp" alt="세라핌 기밀 열람" loading="lazy" /><figcaption><b>119</b> 기밀 열람</figcaption></figure>
+        <figure class="thumb"><img src="webp/120.webp" alt="세라핌 오열" loading="lazy" /><figcaption><b>120</b> 오열</figcaption></figure>
+        <figure class="thumb"><img src="webp/121.webp" alt="세라핌 뒤돌아보기" loading="lazy" /><figcaption><b>121</b> 뒤돌아보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/122.webp" alt="세라핌 격리실" loading="lazy" /><figcaption><b>122</b> 격리실</figcaption></figure>
+        <figure class="thumb"><img src="webp/123.webp" alt="세라핌 유리벽 밀착" loading="lazy" /><figcaption><b>123</b> 유리벽 밀착</figcaption></figure>
+        <figure class="thumb"><img src="webp/124.webp" alt="세라핌 도발" loading="lazy" /><figcaption><b>124</b> 도발</figcaption></figure>
+        <figure class="thumb"><img src="webp/125.webp" alt="세라핌 구속" loading="lazy" /><figcaption><b>125</b> 구속</figcaption></figure>
+        <figure class="thumb"><img src="webp/126.webp" alt="세라핌 빗속" loading="lazy" /><figcaption><b>126</b> 빗속</figcaption></figure>
+        <figure class="thumb"><img src="webp/127.webp" alt="세라핌 의무실" loading="lazy" /><figcaption><b>127</b> 의무실</figcaption></figure>
+        <figure class="thumb"><img src="webp/128.webp" alt="세라핌 식당" loading="lazy" /><figcaption><b>128</b> 식당</figcaption></figure>
+        <figure class="thumb"><img src="webp/129.webp" alt="세라핌 엿보기" loading="lazy" /><figcaption><b>129</b> 엿보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/130.webp" alt="세라핌 기지개" loading="lazy" /><figcaption><b>130</b> 기지개</figcaption></figure>
+        <figure class="thumb"><img src="webp/131.webp" alt="세라핌 수호" loading="lazy" /><figcaption><b>131</b> 수호</figcaption></figure>
+        <figure class="thumb"><img src="webp/132.webp" alt="세라핌 클로즈업" loading="lazy" /><figcaption><b>132</b> 클로즈업</figcaption></figure>
+        <figure class="thumb"><img src="webp/133.webp" alt="세라핌 나란히 걷기" loading="lazy" /><figcaption><b>133</b> 나란히 걷기</figcaption></figure>
+        <figure class="thumb"><img src="webp/134.webp" alt="세라핌 유물" loading="lazy" /><figcaption><b>134</b> 유물</figcaption></figure>
+        <figure class="thumb"><img src="webp/135.webp" alt="세라핌 창고" loading="lazy" /><figcaption><b>135</b> 창고</figcaption></figure>
+        <figure class="thumb"><img src="webp/136.webp" alt="세라핌 노을" loading="lazy" /><figcaption><b>136</b> 노을</figcaption></figure>
+        <figure class="thumb"><img src="webp/137.webp" alt="세라핌 사복" loading="lazy" /><figcaption><b>137</b> 사복</figcaption></figure>
+        <figure class="thumb"><img src="webp/138.webp" alt="세라핌 전술복" loading="lazy" /><figcaption><b>138</b> 전술복</figcaption></figure>
+        <figure class="thumb"><img src="webp/139.webp" alt="세라핌 소파" loading="lazy" /><figcaption><b>139</b> 소파</figcaption></figure>
+        <figure class="thumb"><img src="webp/140.webp" alt="세라핌 정전" loading="lazy" /><figcaption><b>140</b> 정전</figcaption></figure>
+        <figure class="thumb"><img src="webp/141.webp" alt="세라핌 붕대" loading="lazy" /><figcaption><b>141</b> 붕대</figcaption></figure>
+        <figure class="thumb"><img src="webp/142.webp" alt="세라핌 웃음" loading="lazy" /><figcaption><b>142</b> 웃음</figcaption></figure>
+        <figure class="thumb"><img src="webp/143.webp" alt="세라핌 경계음" loading="lazy" /><figcaption><b>143</b> 경계음</figcaption></figure>
+        <figure class="thumb"><img src="webp/144.webp" alt="세라핌 손짓" loading="lazy" /><figcaption><b>144</b> 손짓</figcaption></figure>
+      </div>
+    </details>
+    <details class="gal-group" id="gal-lilith">
+      <summary>릴리스 <span>145 ~ 180 · 36컷</span></summary>
+      <div class="gal-grid">
+        <figure class="thumb"><img src="webp/145.webp" alt="릴리스 기본" loading="lazy" /><figcaption><b>145</b> 기본</figcaption></figure>
+        <figure class="thumb"><img src="webp/146.webp" alt="릴리스 미소" loading="lazy" /><figcaption><b>146</b> 미소</figcaption></figure>
+        <figure class="thumb"><img src="webp/147.webp" alt="릴리스 경계" loading="lazy" /><figcaption><b>147</b> 경계</figcaption></figure>
+        <figure class="thumb"><img src="webp/148.webp" alt="릴리스 당황" loading="lazy" /><figcaption><b>148</b> 당황</figcaption></figure>
+        <figure class="thumb"><img src="webp/149.webp" alt="릴리스 위협" loading="lazy" /><figcaption><b>149</b> 위협</figcaption></figure>
+        <figure class="thumb"><img src="webp/150.webp" alt="릴리스 부상" loading="lazy" /><figcaption><b>150</b> 부상</figcaption></figure>
+        <figure class="thumb"><img src="webp/151.webp" alt="릴리스 속삭임" loading="lazy" /><figcaption><b>151</b> 속삭임</figcaption></figure>
+        <figure class="thumb"><img src="webp/152.webp" alt="릴리스 휴식" loading="lazy" /><figcaption><b>152</b> 휴식</figcaption></figure>
+        <figure class="thumb"><img src="webp/153.webp" alt="릴리스 전투" loading="lazy" /><figcaption><b>153</b> 전투</figcaption></figure>
+        <figure class="thumb"><img src="webp/154.webp" alt="릴리스 야간 복도" loading="lazy" /><figcaption><b>154</b> 야간 복도</figcaption></figure>
+        <figure class="thumb"><img src="webp/155.webp" alt="릴리스 기밀 열람" loading="lazy" /><figcaption><b>155</b> 기밀 열람</figcaption></figure>
+        <figure class="thumb"><img src="webp/156.webp" alt="릴리스 오열" loading="lazy" /><figcaption><b>156</b> 오열</figcaption></figure>
+        <figure class="thumb"><img src="webp/157.webp" alt="릴리스 뒤돌아보기" loading="lazy" /><figcaption><b>157</b> 뒤돌아보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/158.webp" alt="릴리스 격리실" loading="lazy" /><figcaption><b>158</b> 격리실</figcaption></figure>
+        <figure class="thumb"><img src="webp/159.webp" alt="릴리스 유리벽 밀착" loading="lazy" /><figcaption><b>159</b> 유리벽 밀착</figcaption></figure>
+        <figure class="thumb"><img src="webp/160.webp" alt="릴리스 도발" loading="lazy" /><figcaption><b>160</b> 도발</figcaption></figure>
+        <figure class="thumb"><img src="webp/161.webp" alt="릴리스 구속" loading="lazy" /><figcaption><b>161</b> 구속</figcaption></figure>
+        <figure class="thumb"><img src="webp/162.webp" alt="릴리스 빗속" loading="lazy" /><figcaption><b>162</b> 빗속</figcaption></figure>
+        <figure class="thumb"><img src="webp/163.webp" alt="릴리스 의무실" loading="lazy" /><figcaption><b>163</b> 의무실</figcaption></figure>
+        <figure class="thumb"><img src="webp/164.webp" alt="릴리스 식당" loading="lazy" /><figcaption><b>164</b> 식당</figcaption></figure>
+        <figure class="thumb"><img src="webp/165.webp" alt="릴리스 엿보기" loading="lazy" /><figcaption><b>165</b> 엿보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/166.webp" alt="릴리스 기지개" loading="lazy" /><figcaption><b>166</b> 기지개</figcaption></figure>
+        <figure class="thumb"><img src="webp/167.webp" alt="릴리스 수호" loading="lazy" /><figcaption><b>167</b> 수호</figcaption></figure>
+        <figure class="thumb"><img src="webp/168.webp" alt="릴리스 클로즈업" loading="lazy" /><figcaption><b>168</b> 클로즈업</figcaption></figure>
+        <figure class="thumb"><img src="webp/169.webp" alt="릴리스 나란히 걷기" loading="lazy" /><figcaption><b>169</b> 나란히 걷기</figcaption></figure>
+        <figure class="thumb"><img src="webp/170.webp" alt="릴리스 유물" loading="lazy" /><figcaption><b>170</b> 유물</figcaption></figure>
+        <figure class="thumb"><img src="webp/171.webp" alt="릴리스 창고" loading="lazy" /><figcaption><b>171</b> 창고</figcaption></figure>
+        <figure class="thumb"><img src="webp/172.webp" alt="릴리스 노을" loading="lazy" /><figcaption><b>172</b> 노을</figcaption></figure>
+        <figure class="thumb"><img src="webp/173.webp" alt="릴리스 사복" loading="lazy" /><figcaption><b>173</b> 사복</figcaption></figure>
+        <figure class="thumb"><img src="webp/174.webp" alt="릴리스 전술복" loading="lazy" /><figcaption><b>174</b> 전술복</figcaption></figure>
+        <figure class="thumb"><img src="webp/175.webp" alt="릴리스 소파" loading="lazy" /><figcaption><b>175</b> 소파</figcaption></figure>
+        <figure class="thumb"><img src="webp/176.webp" alt="릴리스 정전" loading="lazy" /><figcaption><b>176</b> 정전</figcaption></figure>
+        <figure class="thumb"><img src="webp/177.webp" alt="릴리스 붕대" loading="lazy" /><figcaption><b>177</b> 붕대</figcaption></figure>
+        <figure class="thumb"><img src="webp/178.webp" alt="릴리스 웃음" loading="lazy" /><figcaption><b>178</b> 웃음</figcaption></figure>
+        <figure class="thumb"><img src="webp/179.webp" alt="릴리스 경계음" loading="lazy" /><figcaption><b>179</b> 경계음</figcaption></figure>
+        <figure class="thumb"><img src="webp/180.webp" alt="릴리스 손짓" loading="lazy" /><figcaption><b>180</b> 손짓</figcaption></figure>
+      </div>
+    </details>
+    <details class="gal-group" id="gal-ella">
+      <summary>엘라 <span>181 ~ 216 · 36컷</span></summary>
+      <div class="gal-grid">
+        <figure class="thumb"><img src="webp/181.webp" alt="엘라 기본" loading="lazy" /><figcaption><b>181</b> 기본</figcaption></figure>
+        <figure class="thumb"><img src="webp/182.webp" alt="엘라 미소" loading="lazy" /><figcaption><b>182</b> 미소</figcaption></figure>
+        <figure class="thumb"><img src="webp/183.webp" alt="엘라 경계" loading="lazy" /><figcaption><b>183</b> 경계</figcaption></figure>
+        <figure class="thumb"><img src="webp/184.webp" alt="엘라 당황" loading="lazy" /><figcaption><b>184</b> 당황</figcaption></figure>
+        <figure class="thumb"><img src="webp/185.webp" alt="엘라 위협" loading="lazy" /><figcaption><b>185</b> 위협</figcaption></figure>
+        <figure class="thumb"><img src="webp/186.webp" alt="엘라 부상" loading="lazy" /><figcaption><b>186</b> 부상</figcaption></figure>
+        <figure class="thumb"><img src="webp/187.webp" alt="엘라 속삭임" loading="lazy" /><figcaption><b>187</b> 속삭임</figcaption></figure>
+        <figure class="thumb"><img src="webp/188.webp" alt="엘라 휴식" loading="lazy" /><figcaption><b>188</b> 휴식</figcaption></figure>
+        <figure class="thumb"><img src="webp/189.webp" alt="엘라 전투" loading="lazy" /><figcaption><b>189</b> 전투</figcaption></figure>
+        <figure class="thumb"><img src="webp/190.webp" alt="엘라 야간 복도" loading="lazy" /><figcaption><b>190</b> 야간 복도</figcaption></figure>
+        <figure class="thumb"><img src="webp/191.webp" alt="엘라 기밀 열람" loading="lazy" /><figcaption><b>191</b> 기밀 열람</figcaption></figure>
+        <figure class="thumb"><img src="webp/192.webp" alt="엘라 오열" loading="lazy" /><figcaption><b>192</b> 오열</figcaption></figure>
+        <figure class="thumb"><img src="webp/193.webp" alt="엘라 뒤돌아보기" loading="lazy" /><figcaption><b>193</b> 뒤돌아보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/194.webp" alt="엘라 격리실" loading="lazy" /><figcaption><b>194</b> 격리실</figcaption></figure>
+        <figure class="thumb"><img src="webp/195.webp" alt="엘라 유리벽 밀착" loading="lazy" /><figcaption><b>195</b> 유리벽 밀착</figcaption></figure>
+        <figure class="thumb"><img src="webp/196.webp" alt="엘라 도발" loading="lazy" /><figcaption><b>196</b> 도발</figcaption></figure>
+        <figure class="thumb"><img src="webp/197.webp" alt="엘라 구속" loading="lazy" /><figcaption><b>197</b> 구속</figcaption></figure>
+        <figure class="thumb"><img src="webp/198.webp" alt="엘라 빗속" loading="lazy" /><figcaption><b>198</b> 빗속</figcaption></figure>
+        <figure class="thumb"><img src="webp/199.webp" alt="엘라 의무실" loading="lazy" /><figcaption><b>199</b> 의무실</figcaption></figure>
+        <figure class="thumb"><img src="webp/200.webp" alt="엘라 식당" loading="lazy" /><figcaption><b>200</b> 식당</figcaption></figure>
+        <figure class="thumb"><img src="webp/201.webp" alt="엘라 엿보기" loading="lazy" /><figcaption><b>201</b> 엿보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/202.webp" alt="엘라 기지개" loading="lazy" /><figcaption><b>202</b> 기지개</figcaption></figure>
+        <figure class="thumb"><img src="webp/203.webp" alt="엘라 수호" loading="lazy" /><figcaption><b>203</b> 수호</figcaption></figure>
+        <figure class="thumb"><img src="webp/204.webp" alt="엘라 클로즈업" loading="lazy" /><figcaption><b>204</b> 클로즈업</figcaption></figure>
+        <figure class="thumb"><img src="webp/205.webp" alt="엘라 나란히 걷기" loading="lazy" /><figcaption><b>205</b> 나란히 걷기</figcaption></figure>
+        <figure class="thumb"><img src="webp/206.webp" alt="엘라 유물" loading="lazy" /><figcaption><b>206</b> 유물</figcaption></figure>
+        <figure class="thumb"><img src="webp/207.webp" alt="엘라 창고" loading="lazy" /><figcaption><b>207</b> 창고</figcaption></figure>
+        <figure class="thumb"><img src="webp/208.webp" alt="엘라 노을" loading="lazy" /><figcaption><b>208</b> 노을</figcaption></figure>
+        <figure class="thumb"><img src="webp/209.webp" alt="엘라 사복" loading="lazy" /><figcaption><b>209</b> 사복</figcaption></figure>
+        <figure class="thumb"><img src="webp/210.webp" alt="엘라 전술복" loading="lazy" /><figcaption><b>210</b> 전술복</figcaption></figure>
+        <figure class="thumb"><img src="webp/211.webp" alt="엘라 소파" loading="lazy" /><figcaption><b>211</b> 소파</figcaption></figure>
+        <figure class="thumb"><img src="webp/212.webp" alt="엘라 정전" loading="lazy" /><figcaption><b>212</b> 정전</figcaption></figure>
+        <figure class="thumb"><img src="webp/213.webp" alt="엘라 붕대" loading="lazy" /><figcaption><b>213</b> 붕대</figcaption></figure>
+        <figure class="thumb"><img src="webp/214.webp" alt="엘라 웃음" loading="lazy" /><figcaption><b>214</b> 웃음</figcaption></figure>
+        <figure class="thumb"><img src="webp/215.webp" alt="엘라 경계음" loading="lazy" /><figcaption><b>215</b> 경계음</figcaption></figure>
+        <figure class="thumb"><img src="webp/216.webp" alt="엘라 손짓" loading="lazy" /><figcaption><b>216</b> 손짓</figcaption></figure>
+      </div>
+    </details>
+    <details class="gal-group" id="gal-jenny">
+      <summary>제니 <span>217 ~ 252 · 36컷</span></summary>
+      <div class="gal-grid">
+        <figure class="thumb"><img src="webp/217.webp" alt="제니 기본" loading="lazy" /><figcaption><b>217</b> 기본</figcaption></figure>
+        <figure class="thumb"><img src="webp/218.webp" alt="제니 미소" loading="lazy" /><figcaption><b>218</b> 미소</figcaption></figure>
+        <figure class="thumb"><img src="webp/219.webp" alt="제니 경계" loading="lazy" /><figcaption><b>219</b> 경계</figcaption></figure>
+        <figure class="thumb"><img src="webp/220.webp" alt="제니 당황" loading="lazy" /><figcaption><b>220</b> 당황</figcaption></figure>
+        <figure class="thumb"><img src="webp/221.webp" alt="제니 위협" loading="lazy" /><figcaption><b>221</b> 위협</figcaption></figure>
+        <figure class="thumb"><img src="webp/222.webp" alt="제니 부상" loading="lazy" /><figcaption><b>222</b> 부상</figcaption></figure>
+        <figure class="thumb"><img src="webp/223.webp" alt="제니 속삭임" loading="lazy" /><figcaption><b>223</b> 속삭임</figcaption></figure>
+        <figure class="thumb"><img src="webp/224.webp" alt="제니 휴식" loading="lazy" /><figcaption><b>224</b> 휴식</figcaption></figure>
+        <figure class="thumb"><img src="webp/225.webp" alt="제니 전투" loading="lazy" /><figcaption><b>225</b> 전투</figcaption></figure>
+        <figure class="thumb"><img src="webp/226.webp" alt="제니 야간 복도" loading="lazy" /><figcaption><b>226</b> 야간 복도</figcaption></figure>
+        <figure class="thumb"><img src="webp/227.webp" alt="제니 기밀 열람" loading="lazy" /><figcaption><b>227</b> 기밀 열람</figcaption></figure>
+        <figure class="thumb"><img src="webp/228.webp" alt="제니 오열" loading="lazy" /><figcaption><b>228</b> 오열</figcaption></figure>
+        <figure class="thumb"><img src="webp/229.webp" alt="제니 뒤돌아보기" loading="lazy" /><figcaption><b>229</b> 뒤돌아보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/230.webp" alt="제니 격리실" loading="lazy" /><figcaption><b>230</b> 격리실</figcaption></figure>
+        <figure class="thumb"><img src="webp/231.webp" alt="제니 유리벽 밀착" loading="lazy" /><figcaption><b>231</b> 유리벽 밀착</figcaption></figure>
+        <figure class="thumb"><img src="webp/232.webp" alt="제니 도발" loading="lazy" /><figcaption><b>232</b> 도발</figcaption></figure>
+        <figure class="thumb"><img src="webp/233.webp" alt="제니 구속" loading="lazy" /><figcaption><b>233</b> 구속</figcaption></figure>
+        <figure class="thumb"><img src="webp/234.webp" alt="제니 빗속" loading="lazy" /><figcaption><b>234</b> 빗속</figcaption></figure>
+        <figure class="thumb"><img src="webp/235.webp" alt="제니 의무실" loading="lazy" /><figcaption><b>235</b> 의무실</figcaption></figure>
+        <figure class="thumb"><img src="webp/236.webp" alt="제니 식당" loading="lazy" /><figcaption><b>236</b> 식당</figcaption></figure>
+        <figure class="thumb"><img src="webp/237.webp" alt="제니 엿보기" loading="lazy" /><figcaption><b>237</b> 엿보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/238.webp" alt="제니 기지개" loading="lazy" /><figcaption><b>238</b> 기지개</figcaption></figure>
+        <figure class="thumb"><img src="webp/239.webp" alt="제니 수호" loading="lazy" /><figcaption><b>239</b> 수호</figcaption></figure>
+        <figure class="thumb"><img src="webp/240.webp" alt="제니 클로즈업" loading="lazy" /><figcaption><b>240</b> 클로즈업</figcaption></figure>
+        <figure class="thumb"><img src="webp/241.webp" alt="제니 나란히 걷기" loading="lazy" /><figcaption><b>241</b> 나란히 걷기</figcaption></figure>
+        <figure class="thumb"><img src="webp/242.webp" alt="제니 유물" loading="lazy" /><figcaption><b>242</b> 유물</figcaption></figure>
+        <figure class="thumb"><img src="webp/243.webp" alt="제니 창고" loading="lazy" /><figcaption><b>243</b> 창고</figcaption></figure>
+        <figure class="thumb"><img src="webp/244.webp" alt="제니 노을" loading="lazy" /><figcaption><b>244</b> 노을</figcaption></figure>
+        <figure class="thumb"><img src="webp/245.webp" alt="제니 사복" loading="lazy" /><figcaption><b>245</b> 사복</figcaption></figure>
+        <figure class="thumb"><img src="webp/246.webp" alt="제니 전술복" loading="lazy" /><figcaption><b>246</b> 전술복</figcaption></figure>
+        <figure class="thumb"><img src="webp/247.webp" alt="제니 소파" loading="lazy" /><figcaption><b>247</b> 소파</figcaption></figure>
+        <figure class="thumb"><img src="webp/248.webp" alt="제니 정전" loading="lazy" /><figcaption><b>248</b> 정전</figcaption></figure>
+        <figure class="thumb"><img src="webp/249.webp" alt="제니 붕대" loading="lazy" /><figcaption><b>249</b> 붕대</figcaption></figure>
+        <figure class="thumb"><img src="webp/250.webp" alt="제니 웃음" loading="lazy" /><figcaption><b>250</b> 웃음</figcaption></figure>
+        <figure class="thumb"><img src="webp/251.webp" alt="제니 경계음" loading="lazy" /><figcaption><b>251</b> 경계음</figcaption></figure>
+        <figure class="thumb"><img src="webp/252.webp" alt="제니 손짓" loading="lazy" /><figcaption><b>252</b> 손짓</figcaption></figure>
+      </div>
+    </details>
+    <details class="gal-group" id="gal-aria">
+      <summary>아리아 <span>253 ~ 288 · 36컷</span></summary>
+      <div class="gal-grid">
+        <figure class="thumb"><img src="webp/253.webp" alt="아리아 기본" loading="lazy" /><figcaption><b>253</b> 기본</figcaption></figure>
+        <figure class="thumb"><img src="webp/254.webp" alt="아리아 미소" loading="lazy" /><figcaption><b>254</b> 미소</figcaption></figure>
+        <figure class="thumb"><img src="webp/255.webp" alt="아리아 경계" loading="lazy" /><figcaption><b>255</b> 경계</figcaption></figure>
+        <figure class="thumb"><img src="webp/256.webp" alt="아리아 당황" loading="lazy" /><figcaption><b>256</b> 당황</figcaption></figure>
+        <figure class="thumb"><img src="webp/257.webp" alt="아리아 위협" loading="lazy" /><figcaption><b>257</b> 위협</figcaption></figure>
+        <figure class="thumb"><img src="webp/258.webp" alt="아리아 부상" loading="lazy" /><figcaption><b>258</b> 부상</figcaption></figure>
+        <figure class="thumb"><img src="webp/259.webp" alt="아리아 속삭임" loading="lazy" /><figcaption><b>259</b> 속삭임</figcaption></figure>
+        <figure class="thumb"><img src="webp/260.webp" alt="아리아 휴식" loading="lazy" /><figcaption><b>260</b> 휴식</figcaption></figure>
+        <figure class="thumb"><img src="webp/261.webp" alt="아리아 전투" loading="lazy" /><figcaption><b>261</b> 전투</figcaption></figure>
+        <figure class="thumb"><img src="webp/262.webp" alt="아리아 야간 복도" loading="lazy" /><figcaption><b>262</b> 야간 복도</figcaption></figure>
+        <figure class="thumb"><img src="webp/263.webp" alt="아리아 기밀 열람" loading="lazy" /><figcaption><b>263</b> 기밀 열람</figcaption></figure>
+        <figure class="thumb"><img src="webp/264.webp" alt="아리아 오열" loading="lazy" /><figcaption><b>264</b> 오열</figcaption></figure>
+        <figure class="thumb"><img src="webp/265.webp" alt="아리아 뒤돌아보기" loading="lazy" /><figcaption><b>265</b> 뒤돌아보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/266.webp" alt="아리아 격리실" loading="lazy" /><figcaption><b>266</b> 격리실</figcaption></figure>
+        <figure class="thumb"><img src="webp/267.webp" alt="아리아 유리벽 밀착" loading="lazy" /><figcaption><b>267</b> 유리벽 밀착</figcaption></figure>
+        <figure class="thumb"><img src="webp/268.webp" alt="아리아 도발" loading="lazy" /><figcaption><b>268</b> 도발</figcaption></figure>
+        <figure class="thumb"><img src="webp/269.webp" alt="아리아 구속" loading="lazy" /><figcaption><b>269</b> 구속</figcaption></figure>
+        <figure class="thumb"><img src="webp/270.webp" alt="아리아 빗속" loading="lazy" /><figcaption><b>270</b> 빗속</figcaption></figure>
+        <figure class="thumb"><img src="webp/271.webp" alt="아리아 의무실" loading="lazy" /><figcaption><b>271</b> 의무실</figcaption></figure>
+        <figure class="thumb"><img src="webp/272.webp" alt="아리아 식당" loading="lazy" /><figcaption><b>272</b> 식당</figcaption></figure>
+        <figure class="thumb"><img src="webp/273.webp" alt="아리아 엿보기" loading="lazy" /><figcaption><b>273</b> 엿보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/274.webp" alt="아리아 기지개" loading="lazy" /><figcaption><b>274</b> 기지개</figcaption></figure>
+        <figure class="thumb"><img src="webp/275.webp" alt="아리아 수호" loading="lazy" /><figcaption><b>275</b> 수호</figcaption></figure>
+        <figure class="thumb"><img src="webp/276.webp" alt="아리아 클로즈업" loading="lazy" /><figcaption><b>276</b> 클로즈업</figcaption></figure>
+        <figure class="thumb"><img src="webp/277.webp" alt="아리아 나란히 걷기" loading="lazy" /><figcaption><b>277</b> 나란히 걷기</figcaption></figure>
+        <figure class="thumb"><img src="webp/278.webp" alt="아리아 유물" loading="lazy" /><figcaption><b>278</b> 유물</figcaption></figure>
+        <figure class="thumb"><img src="webp/279.webp" alt="아리아 창고" loading="lazy" /><figcaption><b>279</b> 창고</figcaption></figure>
+        <figure class="thumb"><img src="webp/280.webp" alt="아리아 노을" loading="lazy" /><figcaption><b>280</b> 노을</figcaption></figure>
+        <figure class="thumb"><img src="webp/281.webp" alt="아리아 사복" loading="lazy" /><figcaption><b>281</b> 사복</figcaption></figure>
+        <figure class="thumb"><img src="webp/282.webp" alt="아리아 전술복" loading="lazy" /><figcaption><b>282</b> 전술복</figcaption></figure>
+        <figure class="thumb"><img src="webp/283.webp" alt="아리아 소파" loading="lazy" /><figcaption><b>283</b> 소파</figcaption></figure>
+        <figure class="thumb"><img src="webp/284.webp" alt="아리아 정전" loading="lazy" /><figcaption><b>284</b> 정전</figcaption></figure>
+        <figure class="thumb"><img src="webp/285.webp" alt="아리아 붕대" loading="lazy" /><figcaption><b>285</b> 붕대</figcaption></figure>
+        <figure class="thumb"><img src="webp/286.webp" alt="아리아 웃음" loading="lazy" /><figcaption><b>286</b> 웃음</figcaption></figure>
+        <figure class="thumb"><img src="webp/287.webp" alt="아리아 경계음" loading="lazy" /><figcaption><b>287</b> 경계음</figcaption></figure>
+        <figure class="thumb"><img src="webp/288.webp" alt="아리아 손짓" loading="lazy" /><figcaption><b>288</b> 손짓</figcaption></figure>
+      </div>
+    </details>
+    <details class="gal-group" id="gal-berna">
+      <summary>베르나 <span>289 ~ 324 · 36컷</span></summary>
+      <div class="gal-grid">
+        <figure class="thumb"><img src="webp/289.webp" alt="베르나 기본" loading="lazy" /><figcaption><b>289</b> 기본</figcaption></figure>
+        <figure class="thumb"><img src="webp/290.webp" alt="베르나 미소" loading="lazy" /><figcaption><b>290</b> 미소</figcaption></figure>
+        <figure class="thumb"><img src="webp/291.webp" alt="베르나 경계" loading="lazy" /><figcaption><b>291</b> 경계</figcaption></figure>
+        <figure class="thumb"><img src="webp/292.webp" alt="베르나 당황" loading="lazy" /><figcaption><b>292</b> 당황</figcaption></figure>
+        <figure class="thumb"><img src="webp/293.webp" alt="베르나 위협" loading="lazy" /><figcaption><b>293</b> 위협</figcaption></figure>
+        <figure class="thumb"><img src="webp/294.webp" alt="베르나 부상" loading="lazy" /><figcaption><b>294</b> 부상</figcaption></figure>
+        <figure class="thumb"><img src="webp/295.webp" alt="베르나 속삭임" loading="lazy" /><figcaption><b>295</b> 속삭임</figcaption></figure>
+        <figure class="thumb"><img src="webp/296.webp" alt="베르나 휴식" loading="lazy" /><figcaption><b>296</b> 휴식</figcaption></figure>
+        <figure class="thumb"><img src="webp/297.webp" alt="베르나 전투" loading="lazy" /><figcaption><b>297</b> 전투</figcaption></figure>
+        <figure class="thumb"><img src="webp/298.webp" alt="베르나 야간 복도" loading="lazy" /><figcaption><b>298</b> 야간 복도</figcaption></figure>
+        <figure class="thumb"><img src="webp/299.webp" alt="베르나 기밀 열람" loading="lazy" /><figcaption><b>299</b> 기밀 열람</figcaption></figure>
+        <figure class="thumb"><img src="webp/300.webp" alt="베르나 오열" loading="lazy" /><figcaption><b>300</b> 오열</figcaption></figure>
+        <figure class="thumb"><img src="webp/301.webp" alt="베르나 뒤돌아보기" loading="lazy" /><figcaption><b>301</b> 뒤돌아보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/302.webp" alt="베르나 격리실" loading="lazy" /><figcaption><b>302</b> 격리실</figcaption></figure>
+        <figure class="thumb"><img src="webp/303.webp" alt="베르나 유리벽 밀착" loading="lazy" /><figcaption><b>303</b> 유리벽 밀착</figcaption></figure>
+        <figure class="thumb"><img src="webp/304.webp" alt="베르나 도발" loading="lazy" /><figcaption><b>304</b> 도발</figcaption></figure>
+        <figure class="thumb"><img src="webp/305.webp" alt="베르나 구속" loading="lazy" /><figcaption><b>305</b> 구속</figcaption></figure>
+        <figure class="thumb"><img src="webp/306.webp" alt="베르나 빗속" loading="lazy" /><figcaption><b>306</b> 빗속</figcaption></figure>
+        <figure class="thumb"><img src="webp/307.webp" alt="베르나 의무실" loading="lazy" /><figcaption><b>307</b> 의무실</figcaption></figure>
+        <figure class="thumb"><img src="webp/308.webp" alt="베르나 식당" loading="lazy" /><figcaption><b>308</b> 식당</figcaption></figure>
+        <figure class="thumb"><img src="webp/309.webp" alt="베르나 엿보기" loading="lazy" /><figcaption><b>309</b> 엿보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/310.webp" alt="베르나 기지개" loading="lazy" /><figcaption><b>310</b> 기지개</figcaption></figure>
+        <figure class="thumb"><img src="webp/311.webp" alt="베르나 수호" loading="lazy" /><figcaption><b>311</b> 수호</figcaption></figure>
+        <figure class="thumb"><img src="webp/312.webp" alt="베르나 클로즈업" loading="lazy" /><figcaption><b>312</b> 클로즈업</figcaption></figure>
+        <figure class="thumb"><img src="webp/313.webp" alt="베르나 나란히 걷기" loading="lazy" /><figcaption><b>313</b> 나란히 걷기</figcaption></figure>
+        <figure class="thumb"><img src="webp/314.webp" alt="베르나 유물" loading="lazy" /><figcaption><b>314</b> 유물</figcaption></figure>
+        <figure class="thumb"><img src="webp/315.webp" alt="베르나 창고" loading="lazy" /><figcaption><b>315</b> 창고</figcaption></figure>
+        <figure class="thumb"><img src="webp/316.webp" alt="베르나 노을" loading="lazy" /><figcaption><b>316</b> 노을</figcaption></figure>
+        <figure class="thumb"><img src="webp/317.webp" alt="베르나 사복" loading="lazy" /><figcaption><b>317</b> 사복</figcaption></figure>
+        <figure class="thumb"><img src="webp/318.webp" alt="베르나 전술복" loading="lazy" /><figcaption><b>318</b> 전술복</figcaption></figure>
+        <figure class="thumb"><img src="webp/319.webp" alt="베르나 소파" loading="lazy" /><figcaption><b>319</b> 소파</figcaption></figure>
+        <figure class="thumb"><img src="webp/320.webp" alt="베르나 정전" loading="lazy" /><figcaption><b>320</b> 정전</figcaption></figure>
+        <figure class="thumb"><img src="webp/321.webp" alt="베르나 붕대" loading="lazy" /><figcaption><b>321</b> 붕대</figcaption></figure>
+        <figure class="thumb"><img src="webp/322.webp" alt="베르나 웃음" loading="lazy" /><figcaption><b>322</b> 웃음</figcaption></figure>
+        <figure class="thumb"><img src="webp/323.webp" alt="베르나 경계음" loading="lazy" /><figcaption><b>323</b> 경계음</figcaption></figure>
+        <figure class="thumb"><img src="webp/324.webp" alt="베르나 손짓" loading="lazy" /><figcaption><b>324</b> 손짓</figcaption></figure>
+      </div>
+    </details>
+    <details class="gal-group" id="gal-draco">
+      <summary>드라코 <span>325 ~ 360 · 36컷</span></summary>
+      <div class="gal-grid">
+        <figure class="thumb"><img src="webp/325.webp" alt="드라코 기본" loading="lazy" /><figcaption><b>325</b> 기본</figcaption></figure>
+        <figure class="thumb"><img src="webp/326.webp" alt="드라코 미소" loading="lazy" /><figcaption><b>326</b> 미소</figcaption></figure>
+        <figure class="thumb"><img src="webp/327.webp" alt="드라코 경계" loading="lazy" /><figcaption><b>327</b> 경계</figcaption></figure>
+        <figure class="thumb"><img src="webp/328.webp" alt="드라코 당황" loading="lazy" /><figcaption><b>328</b> 당황</figcaption></figure>
+        <figure class="thumb"><img src="webp/329.webp" alt="드라코 위협" loading="lazy" /><figcaption><b>329</b> 위협</figcaption></figure>
+        <figure class="thumb"><img src="webp/330.webp" alt="드라코 부상" loading="lazy" /><figcaption><b>330</b> 부상</figcaption></figure>
+        <figure class="thumb"><img src="webp/331.webp" alt="드라코 속삭임" loading="lazy" /><figcaption><b>331</b> 속삭임</figcaption></figure>
+        <figure class="thumb"><img src="webp/332.webp" alt="드라코 휴식" loading="lazy" /><figcaption><b>332</b> 휴식</figcaption></figure>
+        <figure class="thumb"><img src="webp/333.webp" alt="드라코 전투" loading="lazy" /><figcaption><b>333</b> 전투</figcaption></figure>
+        <figure class="thumb"><img src="webp/334.webp" alt="드라코 야간 복도" loading="lazy" /><figcaption><b>334</b> 야간 복도</figcaption></figure>
+        <figure class="thumb"><img src="webp/335.webp" alt="드라코 기밀 열람" loading="lazy" /><figcaption><b>335</b> 기밀 열람</figcaption></figure>
+        <figure class="thumb"><img src="webp/336.webp" alt="드라코 오열" loading="lazy" /><figcaption><b>336</b> 오열</figcaption></figure>
+        <figure class="thumb"><img src="webp/337.webp" alt="드라코 뒤돌아보기" loading="lazy" /><figcaption><b>337</b> 뒤돌아보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/338.webp" alt="드라코 격리실" loading="lazy" /><figcaption><b>338</b> 격리실</figcaption></figure>
+        <figure class="thumb"><img src="webp/339.webp" alt="드라코 유리벽 밀착" loading="lazy" /><figcaption><b>339</b> 유리벽 밀착</figcaption></figure>
+        <figure class="thumb"><img src="webp/340.webp" alt="드라코 도발" loading="lazy" /><figcaption><b>340</b> 도발</figcaption></figure>
+        <figure class="thumb"><img src="webp/341.webp" alt="드라코 구속" loading="lazy" /><figcaption><b>341</b> 구속</figcaption></figure>
+        <figure class="thumb"><img src="webp/342.webp" alt="드라코 빗속" loading="lazy" /><figcaption><b>342</b> 빗속</figcaption></figure>
+        <figure class="thumb"><img src="webp/343.webp" alt="드라코 의무실" loading="lazy" /><figcaption><b>343</b> 의무실</figcaption></figure>
+        <figure class="thumb"><img src="webp/344.webp" alt="드라코 식당" loading="lazy" /><figcaption><b>344</b> 식당</figcaption></figure>
+        <figure class="thumb"><img src="webp/345.webp" alt="드라코 엿보기" loading="lazy" /><figcaption><b>345</b> 엿보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/346.webp" alt="드라코 기지개" loading="lazy" /><figcaption><b>346</b> 기지개</figcaption></figure>
+        <figure class="thumb"><img src="webp/347.webp" alt="드라코 수호" loading="lazy" /><figcaption><b>347</b> 수호</figcaption></figure>
+        <figure class="thumb"><img src="webp/348.webp" alt="드라코 클로즈업" loading="lazy" /><figcaption><b>348</b> 클로즈업</figcaption></figure>
+        <figure class="thumb"><img src="webp/349.webp" alt="드라코 나란히 걷기" loading="lazy" /><figcaption><b>349</b> 나란히 걷기</figcaption></figure>
+        <figure class="thumb"><img src="webp/350.webp" alt="드라코 유물" loading="lazy" /><figcaption><b>350</b> 유물</figcaption></figure>
+        <figure class="thumb"><img src="webp/351.webp" alt="드라코 창고" loading="lazy" /><figcaption><b>351</b> 창고</figcaption></figure>
+        <figure class="thumb"><img src="webp/352.webp" alt="드라코 노을" loading="lazy" /><figcaption><b>352</b> 노을</figcaption></figure>
+        <figure class="thumb"><img src="webp/353.webp" alt="드라코 사복" loading="lazy" /><figcaption><b>353</b> 사복</figcaption></figure>
+        <figure class="thumb"><img src="webp/354.webp" alt="드라코 전술복" loading="lazy" /><figcaption><b>354</b> 전술복</figcaption></figure>
+        <figure class="thumb"><img src="webp/355.webp" alt="드라코 소파" loading="lazy" /><figcaption><b>355</b> 소파</figcaption></figure>
+        <figure class="thumb"><img src="webp/356.webp" alt="드라코 정전" loading="lazy" /><figcaption><b>356</b> 정전</figcaption></figure>
+        <figure class="thumb"><img src="webp/357.webp" alt="드라코 붕대" loading="lazy" /><figcaption><b>357</b> 붕대</figcaption></figure>
+        <figure class="thumb"><img src="webp/358.webp" alt="드라코 웃음" loading="lazy" /><figcaption><b>358</b> 웃음</figcaption></figure>
+        <figure class="thumb"><img src="webp/359.webp" alt="드라코 경계음" loading="lazy" /><figcaption><b>359</b> 경계음</figcaption></figure>
+        <figure class="thumb"><img src="webp/360.webp" alt="드라코 손짓" loading="lazy" /><figcaption><b>360</b> 손짓</figcaption></figure>
+      </div>
+    </details>
+    <details class="gal-group" id="gal-seoyeon">
+      <summary>한서연 <span>361 ~ 396 · 36컷</span></summary>
+      <div class="gal-grid">
+        <figure class="thumb"><img src="webp/361.webp" alt="한서연 기본" loading="lazy" /><figcaption><b>361</b> 기본</figcaption></figure>
+        <figure class="thumb"><img src="webp/362.webp" alt="한서연 미소" loading="lazy" /><figcaption><b>362</b> 미소</figcaption></figure>
+        <figure class="thumb"><img src="webp/363.webp" alt="한서연 경계" loading="lazy" /><figcaption><b>363</b> 경계</figcaption></figure>
+        <figure class="thumb"><img src="webp/364.webp" alt="한서연 당황" loading="lazy" /><figcaption><b>364</b> 당황</figcaption></figure>
+        <figure class="thumb"><img src="webp/365.webp" alt="한서연 위협" loading="lazy" /><figcaption><b>365</b> 위협</figcaption></figure>
+        <figure class="thumb"><img src="webp/366.webp" alt="한서연 부상" loading="lazy" /><figcaption><b>366</b> 부상</figcaption></figure>
+        <figure class="thumb"><img src="webp/367.webp" alt="한서연 속삭임" loading="lazy" /><figcaption><b>367</b> 속삭임</figcaption></figure>
+        <figure class="thumb"><img src="webp/368.webp" alt="한서연 휴식" loading="lazy" /><figcaption><b>368</b> 휴식</figcaption></figure>
+        <figure class="thumb"><img src="webp/369.webp" alt="한서연 전투" loading="lazy" /><figcaption><b>369</b> 전투</figcaption></figure>
+        <figure class="thumb"><img src="webp/370.webp" alt="한서연 야간 복도" loading="lazy" /><figcaption><b>370</b> 야간 복도</figcaption></figure>
+        <figure class="thumb"><img src="webp/371.webp" alt="한서연 기밀 열람" loading="lazy" /><figcaption><b>371</b> 기밀 열람</figcaption></figure>
+        <figure class="thumb"><img src="webp/372.webp" alt="한서연 오열" loading="lazy" /><figcaption><b>372</b> 오열</figcaption></figure>
+        <figure class="thumb"><img src="webp/373.webp" alt="한서연 뒤돌아보기" loading="lazy" /><figcaption><b>373</b> 뒤돌아보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/374.webp" alt="한서연 격리실" loading="lazy" /><figcaption><b>374</b> 격리실</figcaption></figure>
+        <figure class="thumb"><img src="webp/375.webp" alt="한서연 유리벽 밀착" loading="lazy" /><figcaption><b>375</b> 유리벽 밀착</figcaption></figure>
+        <figure class="thumb"><img src="webp/376.webp" alt="한서연 도발" loading="lazy" /><figcaption><b>376</b> 도발</figcaption></figure>
+        <figure class="thumb"><img src="webp/377.webp" alt="한서연 구속" loading="lazy" /><figcaption><b>377</b> 구속</figcaption></figure>
+        <figure class="thumb"><img src="webp/378.webp" alt="한서연 빗속" loading="lazy" /><figcaption><b>378</b> 빗속</figcaption></figure>
+        <figure class="thumb"><img src="webp/379.webp" alt="한서연 의무실" loading="lazy" /><figcaption><b>379</b> 의무실</figcaption></figure>
+        <figure class="thumb"><img src="webp/380.webp" alt="한서연 식당" loading="lazy" /><figcaption><b>380</b> 식당</figcaption></figure>
+        <figure class="thumb"><img src="webp/381.webp" alt="한서연 엿보기" loading="lazy" /><figcaption><b>381</b> 엿보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/382.webp" alt="한서연 기지개" loading="lazy" /><figcaption><b>382</b> 기지개</figcaption></figure>
+        <figure class="thumb"><img src="webp/383.webp" alt="한서연 수호" loading="lazy" /><figcaption><b>383</b> 수호</figcaption></figure>
+        <figure class="thumb"><img src="webp/384.webp" alt="한서연 클로즈업" loading="lazy" /><figcaption><b>384</b> 클로즈업</figcaption></figure>
+        <figure class="thumb"><img src="webp/385.webp" alt="한서연 나란히 걷기" loading="lazy" /><figcaption><b>385</b> 나란히 걷기</figcaption></figure>
+        <figure class="thumb"><img src="webp/386.webp" alt="한서연 유물" loading="lazy" /><figcaption><b>386</b> 유물</figcaption></figure>
+        <figure class="thumb"><img src="webp/387.webp" alt="한서연 창고" loading="lazy" /><figcaption><b>387</b> 창고</figcaption></figure>
+        <figure class="thumb"><img src="webp/388.webp" alt="한서연 노을" loading="lazy" /><figcaption><b>388</b> 노을</figcaption></figure>
+        <figure class="thumb"><img src="webp/389.webp" alt="한서연 사복" loading="lazy" /><figcaption><b>389</b> 사복</figcaption></figure>
+        <figure class="thumb"><img src="webp/390.webp" alt="한서연 전술복" loading="lazy" /><figcaption><b>390</b> 전술복</figcaption></figure>
+        <figure class="thumb"><img src="webp/391.webp" alt="한서연 소파" loading="lazy" /><figcaption><b>391</b> 소파</figcaption></figure>
+        <figure class="thumb"><img src="webp/392.webp" alt="한서연 정전" loading="lazy" /><figcaption><b>392</b> 정전</figcaption></figure>
+        <figure class="thumb"><img src="webp/393.webp" alt="한서연 붕대" loading="lazy" /><figcaption><b>393</b> 붕대</figcaption></figure>
+        <figure class="thumb"><img src="webp/394.webp" alt="한서연 웃음" loading="lazy" /><figcaption><b>394</b> 웃음</figcaption></figure>
+        <figure class="thumb"><img src="webp/395.webp" alt="한서연 경계음" loading="lazy" /><figcaption><b>395</b> 경계음</figcaption></figure>
+        <figure class="thumb"><img src="webp/396.webp" alt="한서연 손짓" loading="lazy" /><figcaption><b>396</b> 손짓</figcaption></figure>
+      </div>
+    </details>
+    <details class="gal-group" id="gal-sieun">
+      <summary>강시은 <span>397 ~ 432 · 36컷</span></summary>
+      <div class="gal-grid">
+        <figure class="thumb"><img src="webp/397.webp" alt="강시은 기본" loading="lazy" /><figcaption><b>397</b> 기본</figcaption></figure>
+        <figure class="thumb"><img src="webp/398.webp" alt="강시은 미소" loading="lazy" /><figcaption><b>398</b> 미소</figcaption></figure>
+        <figure class="thumb"><img src="webp/399.webp" alt="강시은 경계" loading="lazy" /><figcaption><b>399</b> 경계</figcaption></figure>
+        <figure class="thumb"><img src="webp/400.webp" alt="강시은 당황" loading="lazy" /><figcaption><b>400</b> 당황</figcaption></figure>
+        <figure class="thumb"><img src="webp/401.webp" alt="강시은 위협" loading="lazy" /><figcaption><b>401</b> 위협</figcaption></figure>
+        <figure class="thumb"><img src="webp/402.webp" alt="강시은 부상" loading="lazy" /><figcaption><b>402</b> 부상</figcaption></figure>
+        <figure class="thumb"><img src="webp/403.webp" alt="강시은 속삭임" loading="lazy" /><figcaption><b>403</b> 속삭임</figcaption></figure>
+        <figure class="thumb"><img src="webp/404.webp" alt="강시은 휴식" loading="lazy" /><figcaption><b>404</b> 휴식</figcaption></figure>
+        <figure class="thumb"><img src="webp/405.webp" alt="강시은 전투" loading="lazy" /><figcaption><b>405</b> 전투</figcaption></figure>
+        <figure class="thumb"><img src="webp/406.webp" alt="강시은 야간 복도" loading="lazy" /><figcaption><b>406</b> 야간 복도</figcaption></figure>
+        <figure class="thumb"><img src="webp/407.webp" alt="강시은 기밀 열람" loading="lazy" /><figcaption><b>407</b> 기밀 열람</figcaption></figure>
+        <figure class="thumb"><img src="webp/408.webp" alt="강시은 오열" loading="lazy" /><figcaption><b>408</b> 오열</figcaption></figure>
+        <figure class="thumb"><img src="webp/409.webp" alt="강시은 뒤돌아보기" loading="lazy" /><figcaption><b>409</b> 뒤돌아보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/410.webp" alt="강시은 격리실" loading="lazy" /><figcaption><b>410</b> 격리실</figcaption></figure>
+        <figure class="thumb"><img src="webp/411.webp" alt="강시은 유리벽 밀착" loading="lazy" /><figcaption><b>411</b> 유리벽 밀착</figcaption></figure>
+        <figure class="thumb"><img src="webp/412.webp" alt="강시은 도발" loading="lazy" /><figcaption><b>412</b> 도발</figcaption></figure>
+        <figure class="thumb"><img src="webp/413.webp" alt="강시은 구속" loading="lazy" /><figcaption><b>413</b> 구속</figcaption></figure>
+        <figure class="thumb"><img src="webp/414.webp" alt="강시은 빗속" loading="lazy" /><figcaption><b>414</b> 빗속</figcaption></figure>
+        <figure class="thumb"><img src="webp/415.webp" alt="강시은 의무실" loading="lazy" /><figcaption><b>415</b> 의무실</figcaption></figure>
+        <figure class="thumb"><img src="webp/416.webp" alt="강시은 식당" loading="lazy" /><figcaption><b>416</b> 식당</figcaption></figure>
+        <figure class="thumb"><img src="webp/417.webp" alt="강시은 엿보기" loading="lazy" /><figcaption><b>417</b> 엿보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/418.webp" alt="강시은 기지개" loading="lazy" /><figcaption><b>418</b> 기지개</figcaption></figure>
+        <figure class="thumb"><img src="webp/419.webp" alt="강시은 수호" loading="lazy" /><figcaption><b>419</b> 수호</figcaption></figure>
+        <figure class="thumb"><img src="webp/420.webp" alt="강시은 클로즈업" loading="lazy" /><figcaption><b>420</b> 클로즈업</figcaption></figure>
+        <figure class="thumb"><img src="webp/421.webp" alt="강시은 나란히 걷기" loading="lazy" /><figcaption><b>421</b> 나란히 걷기</figcaption></figure>
+        <figure class="thumb"><img src="webp/422.webp" alt="강시은 유물" loading="lazy" /><figcaption><b>422</b> 유물</figcaption></figure>
+        <figure class="thumb"><img src="webp/423.webp" alt="강시은 창고" loading="lazy" /><figcaption><b>423</b> 창고</figcaption></figure>
+        <figure class="thumb"><img src="webp/424.webp" alt="강시은 노을" loading="lazy" /><figcaption><b>424</b> 노을</figcaption></figure>
+        <figure class="thumb"><img src="webp/425.webp" alt="강시은 사복" loading="lazy" /><figcaption><b>425</b> 사복</figcaption></figure>
+        <figure class="thumb"><img src="webp/426.webp" alt="강시은 전술복" loading="lazy" /><figcaption><b>426</b> 전술복</figcaption></figure>
+        <figure class="thumb"><img src="webp/427.webp" alt="강시은 소파" loading="lazy" /><figcaption><b>427</b> 소파</figcaption></figure>
+        <figure class="thumb"><img src="webp/428.webp" alt="강시은 정전" loading="lazy" /><figcaption><b>428</b> 정전</figcaption></figure>
+        <figure class="thumb"><img src="webp/429.webp" alt="강시은 붕대" loading="lazy" /><figcaption><b>429</b> 붕대</figcaption></figure>
+        <figure class="thumb"><img src="webp/430.webp" alt="강시은 웃음" loading="lazy" /><figcaption><b>430</b> 웃음</figcaption></figure>
+        <figure class="thumb"><img src="webp/431.webp" alt="강시은 경계음" loading="lazy" /><figcaption><b>431</b> 경계음</figcaption></figure>
+        <figure class="thumb"><img src="webp/432.webp" alt="강시은 손짓" loading="lazy" /><figcaption><b>432</b> 손짓</figcaption></figure>
+      </div>
+    </details>
+    <details class="gal-group" id="gal-dojin">
+      <summary>최도진 <span>433 ~ 468 · 36컷</span></summary>
+      <div class="gal-grid">
+        <figure class="thumb"><img src="webp/433.webp" alt="최도진 기본" loading="lazy" /><figcaption><b>433</b> 기본</figcaption></figure>
+        <figure class="thumb"><img src="webp/434.webp" alt="최도진 미소" loading="lazy" /><figcaption><b>434</b> 미소</figcaption></figure>
+        <figure class="thumb"><img src="webp/435.webp" alt="최도진 경계" loading="lazy" /><figcaption><b>435</b> 경계</figcaption></figure>
+        <figure class="thumb"><img src="webp/436.webp" alt="최도진 당황" loading="lazy" /><figcaption><b>436</b> 당황</figcaption></figure>
+        <figure class="thumb"><img src="webp/437.webp" alt="최도진 위협" loading="lazy" /><figcaption><b>437</b> 위협</figcaption></figure>
+        <figure class="thumb"><img src="webp/438.webp" alt="최도진 부상" loading="lazy" /><figcaption><b>438</b> 부상</figcaption></figure>
+        <figure class="thumb"><img src="webp/439.webp" alt="최도진 속삭임" loading="lazy" /><figcaption><b>439</b> 속삭임</figcaption></figure>
+        <figure class="thumb"><img src="webp/440.webp" alt="최도진 휴식" loading="lazy" /><figcaption><b>440</b> 휴식</figcaption></figure>
+        <figure class="thumb"><img src="webp/441.webp" alt="최도진 전투" loading="lazy" /><figcaption><b>441</b> 전투</figcaption></figure>
+        <figure class="thumb"><img src="webp/442.webp" alt="최도진 야간 복도" loading="lazy" /><figcaption><b>442</b> 야간 복도</figcaption></figure>
+        <figure class="thumb"><img src="webp/443.webp" alt="최도진 기밀 열람" loading="lazy" /><figcaption><b>443</b> 기밀 열람</figcaption></figure>
+        <figure class="thumb"><img src="webp/444.webp" alt="최도진 오열" loading="lazy" /><figcaption><b>444</b> 오열</figcaption></figure>
+        <figure class="thumb"><img src="webp/445.webp" alt="최도진 뒤돌아보기" loading="lazy" /><figcaption><b>445</b> 뒤돌아보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/446.webp" alt="최도진 격리실" loading="lazy" /><figcaption><b>446</b> 격리실</figcaption></figure>
+        <figure class="thumb"><img src="webp/447.webp" alt="최도진 유리벽 밀착" loading="lazy" /><figcaption><b>447</b> 유리벽 밀착</figcaption></figure>
+        <figure class="thumb"><img src="webp/448.webp" alt="최도진 도발" loading="lazy" /><figcaption><b>448</b> 도발</figcaption></figure>
+        <figure class="thumb"><img src="webp/449.webp" alt="최도진 구속" loading="lazy" /><figcaption><b>449</b> 구속</figcaption></figure>
+        <figure class="thumb"><img src="webp/450.webp" alt="최도진 빗속" loading="lazy" /><figcaption><b>450</b> 빗속</figcaption></figure>
+        <figure class="thumb"><img src="webp/451.webp" alt="최도진 의무실" loading="lazy" /><figcaption><b>451</b> 의무실</figcaption></figure>
+        <figure class="thumb"><img src="webp/452.webp" alt="최도진 식당" loading="lazy" /><figcaption><b>452</b> 식당</figcaption></figure>
+        <figure class="thumb"><img src="webp/453.webp" alt="최도진 엿보기" loading="lazy" /><figcaption><b>453</b> 엿보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/454.webp" alt="최도진 기지개" loading="lazy" /><figcaption><b>454</b> 기지개</figcaption></figure>
+        <figure class="thumb"><img src="webp/455.webp" alt="최도진 수호" loading="lazy" /><figcaption><b>455</b> 수호</figcaption></figure>
+        <figure class="thumb"><img src="webp/456.webp" alt="최도진 클로즈업" loading="lazy" /><figcaption><b>456</b> 클로즈업</figcaption></figure>
+        <figure class="thumb"><img src="webp/457.webp" alt="최도진 나란히 걷기" loading="lazy" /><figcaption><b>457</b> 나란히 걷기</figcaption></figure>
+        <figure class="thumb"><img src="webp/458.webp" alt="최도진 유물" loading="lazy" /><figcaption><b>458</b> 유물</figcaption></figure>
+        <figure class="thumb"><img src="webp/459.webp" alt="최도진 창고" loading="lazy" /><figcaption><b>459</b> 창고</figcaption></figure>
+        <figure class="thumb"><img src="webp/460.webp" alt="최도진 노을" loading="lazy" /><figcaption><b>460</b> 노을</figcaption></figure>
+        <figure class="thumb"><img src="webp/461.webp" alt="최도진 사복" loading="lazy" /><figcaption><b>461</b> 사복</figcaption></figure>
+        <figure class="thumb"><img src="webp/462.webp" alt="최도진 전술복" loading="lazy" /><figcaption><b>462</b> 전술복</figcaption></figure>
+        <figure class="thumb"><img src="webp/463.webp" alt="최도진 소파" loading="lazy" /><figcaption><b>463</b> 소파</figcaption></figure>
+        <figure class="thumb"><img src="webp/464.webp" alt="최도진 정전" loading="lazy" /><figcaption><b>464</b> 정전</figcaption></figure>
+        <figure class="thumb"><img src="webp/465.webp" alt="최도진 붕대" loading="lazy" /><figcaption><b>465</b> 붕대</figcaption></figure>
+        <figure class="thumb"><img src="webp/466.webp" alt="최도진 웃음" loading="lazy" /><figcaption><b>466</b> 웃음</figcaption></figure>
+        <figure class="thumb"><img src="webp/467.webp" alt="최도진 경계음" loading="lazy" /><figcaption><b>467</b> 경계음</figcaption></figure>
+        <figure class="thumb"><img src="webp/468.webp" alt="최도진 손짓" loading="lazy" /><figcaption><b>468</b> 손짓</figcaption></figure>
+      </div>
+    </details>
+    <details class="gal-group" id="gal-kanghyuk">
+      <summary>이강혁 <span>469 ~ 504 · 36컷</span></summary>
+      <div class="gal-grid">
+        <figure class="thumb"><img src="webp/469.webp" alt="이강혁 기본" loading="lazy" /><figcaption><b>469</b> 기본</figcaption></figure>
+        <figure class="thumb"><img src="webp/470.webp" alt="이강혁 미소" loading="lazy" /><figcaption><b>470</b> 미소</figcaption></figure>
+        <figure class="thumb"><img src="webp/471.webp" alt="이강혁 경계" loading="lazy" /><figcaption><b>471</b> 경계</figcaption></figure>
+        <figure class="thumb"><img src="webp/472.webp" alt="이강혁 당황" loading="lazy" /><figcaption><b>472</b> 당황</figcaption></figure>
+        <figure class="thumb"><img src="webp/473.webp" alt="이강혁 위협" loading="lazy" /><figcaption><b>473</b> 위협</figcaption></figure>
+        <figure class="thumb"><img src="webp/474.webp" alt="이강혁 부상" loading="lazy" /><figcaption><b>474</b> 부상</figcaption></figure>
+        <figure class="thumb"><img src="webp/475.webp" alt="이강혁 속삭임" loading="lazy" /><figcaption><b>475</b> 속삭임</figcaption></figure>
+        <figure class="thumb"><img src="webp/476.webp" alt="이강혁 휴식" loading="lazy" /><figcaption><b>476</b> 휴식</figcaption></figure>
+        <figure class="thumb"><img src="webp/477.webp" alt="이강혁 전투" loading="lazy" /><figcaption><b>477</b> 전투</figcaption></figure>
+        <figure class="thumb"><img src="webp/478.webp" alt="이강혁 야간 복도" loading="lazy" /><figcaption><b>478</b> 야간 복도</figcaption></figure>
+        <figure class="thumb"><img src="webp/479.webp" alt="이강혁 기밀 열람" loading="lazy" /><figcaption><b>479</b> 기밀 열람</figcaption></figure>
+        <figure class="thumb"><img src="webp/480.webp" alt="이강혁 오열" loading="lazy" /><figcaption><b>480</b> 오열</figcaption></figure>
+        <figure class="thumb"><img src="webp/481.webp" alt="이강혁 뒤돌아보기" loading="lazy" /><figcaption><b>481</b> 뒤돌아보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/482.webp" alt="이강혁 격리실" loading="lazy" /><figcaption><b>482</b> 격리실</figcaption></figure>
+        <figure class="thumb"><img src="webp/483.webp" alt="이강혁 유리벽 밀착" loading="lazy" /><figcaption><b>483</b> 유리벽 밀착</figcaption></figure>
+        <figure class="thumb"><img src="webp/484.webp" alt="이강혁 도발" loading="lazy" /><figcaption><b>484</b> 도발</figcaption></figure>
+        <figure class="thumb"><img src="webp/485.webp" alt="이강혁 구속" loading="lazy" /><figcaption><b>485</b> 구속</figcaption></figure>
+        <figure class="thumb"><img src="webp/486.webp" alt="이강혁 빗속" loading="lazy" /><figcaption><b>486</b> 빗속</figcaption></figure>
+        <figure class="thumb"><img src="webp/487.webp" alt="이강혁 의무실" loading="lazy" /><figcaption><b>487</b> 의무실</figcaption></figure>
+        <figure class="thumb"><img src="webp/488.webp" alt="이강혁 식당" loading="lazy" /><figcaption><b>488</b> 식당</figcaption></figure>
+        <figure class="thumb"><img src="webp/489.webp" alt="이강혁 엿보기" loading="lazy" /><figcaption><b>489</b> 엿보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/490.webp" alt="이강혁 기지개" loading="lazy" /><figcaption><b>490</b> 기지개</figcaption></figure>
+        <figure class="thumb"><img src="webp/491.webp" alt="이강혁 수호" loading="lazy" /><figcaption><b>491</b> 수호</figcaption></figure>
+        <figure class="thumb"><img src="webp/492.webp" alt="이강혁 클로즈업" loading="lazy" /><figcaption><b>492</b> 클로즈업</figcaption></figure>
+        <figure class="thumb"><img src="webp/493.webp" alt="이강혁 나란히 걷기" loading="lazy" /><figcaption><b>493</b> 나란히 걷기</figcaption></figure>
+        <figure class="thumb"><img src="webp/494.webp" alt="이강혁 유물" loading="lazy" /><figcaption><b>494</b> 유물</figcaption></figure>
+        <figure class="thumb"><img src="webp/495.webp" alt="이강혁 창고" loading="lazy" /><figcaption><b>495</b> 창고</figcaption></figure>
+        <figure class="thumb"><img src="webp/496.webp" alt="이강혁 노을" loading="lazy" /><figcaption><b>496</b> 노을</figcaption></figure>
+        <figure class="thumb"><img src="webp/497.webp" alt="이강혁 사복" loading="lazy" /><figcaption><b>497</b> 사복</figcaption></figure>
+        <figure class="thumb"><img src="webp/498.webp" alt="이강혁 전술복" loading="lazy" /><figcaption><b>498</b> 전술복</figcaption></figure>
+        <figure class="thumb"><img src="webp/499.webp" alt="이강혁 소파" loading="lazy" /><figcaption><b>499</b> 소파</figcaption></figure>
+        <figure class="thumb"><img src="webp/500.webp" alt="이강혁 정전" loading="lazy" /><figcaption><b>500</b> 정전</figcaption></figure>
+        <figure class="thumb"><img src="webp/501.webp" alt="이강혁 붕대" loading="lazy" /><figcaption><b>501</b> 붕대</figcaption></figure>
+        <figure class="thumb"><img src="webp/502.webp" alt="이강혁 웃음" loading="lazy" /><figcaption><b>502</b> 웃음</figcaption></figure>
+        <figure class="thumb"><img src="webp/503.webp" alt="이강혁 경계음" loading="lazy" /><figcaption><b>503</b> 경계음</figcaption></figure>
+        <figure class="thumb"><img src="webp/504.webp" alt="이강혁 손짓" loading="lazy" /><figcaption><b>504</b> 손짓</figcaption></figure>
+      </div>
+    </details>
+    <details class="gal-group" id="gal-hajun">
+      <summary>백하준 <span>505 ~ 540 · 36컷</span></summary>
+      <div class="gal-grid">
+        <figure class="thumb"><img src="webp/505.webp" alt="백하준 기본" loading="lazy" /><figcaption><b>505</b> 기본</figcaption></figure>
+        <figure class="thumb"><img src="webp/506.webp" alt="백하준 미소" loading="lazy" /><figcaption><b>506</b> 미소</figcaption></figure>
+        <figure class="thumb"><img src="webp/507.webp" alt="백하준 경계" loading="lazy" /><figcaption><b>507</b> 경계</figcaption></figure>
+        <figure class="thumb"><img src="webp/508.webp" alt="백하준 당황" loading="lazy" /><figcaption><b>508</b> 당황</figcaption></figure>
+        <figure class="thumb"><img src="webp/509.webp" alt="백하준 위협" loading="lazy" /><figcaption><b>509</b> 위협</figcaption></figure>
+        <figure class="thumb"><img src="webp/510.webp" alt="백하준 부상" loading="lazy" /><figcaption><b>510</b> 부상</figcaption></figure>
+        <figure class="thumb"><img src="webp/511.webp" alt="백하준 속삭임" loading="lazy" /><figcaption><b>511</b> 속삭임</figcaption></figure>
+        <figure class="thumb"><img src="webp/512.webp" alt="백하준 휴식" loading="lazy" /><figcaption><b>512</b> 휴식</figcaption></figure>
+        <figure class="thumb"><img src="webp/513.webp" alt="백하준 전투" loading="lazy" /><figcaption><b>513</b> 전투</figcaption></figure>
+        <figure class="thumb"><img src="webp/514.webp" alt="백하준 야간 복도" loading="lazy" /><figcaption><b>514</b> 야간 복도</figcaption></figure>
+        <figure class="thumb"><img src="webp/515.webp" alt="백하준 기밀 열람" loading="lazy" /><figcaption><b>515</b> 기밀 열람</figcaption></figure>
+        <figure class="thumb"><img src="webp/516.webp" alt="백하준 오열" loading="lazy" /><figcaption><b>516</b> 오열</figcaption></figure>
+        <figure class="thumb"><img src="webp/517.webp" alt="백하준 뒤돌아보기" loading="lazy" /><figcaption><b>517</b> 뒤돌아보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/518.webp" alt="백하준 격리실" loading="lazy" /><figcaption><b>518</b> 격리실</figcaption></figure>
+        <figure class="thumb"><img src="webp/519.webp" alt="백하준 유리벽 밀착" loading="lazy" /><figcaption><b>519</b> 유리벽 밀착</figcaption></figure>
+        <figure class="thumb"><img src="webp/520.webp" alt="백하준 도발" loading="lazy" /><figcaption><b>520</b> 도발</figcaption></figure>
+        <figure class="thumb"><img src="webp/521.webp" alt="백하준 구속" loading="lazy" /><figcaption><b>521</b> 구속</figcaption></figure>
+        <figure class="thumb"><img src="webp/522.webp" alt="백하준 빗속" loading="lazy" /><figcaption><b>522</b> 빗속</figcaption></figure>
+        <figure class="thumb"><img src="webp/523.webp" alt="백하준 의무실" loading="lazy" /><figcaption><b>523</b> 의무실</figcaption></figure>
+        <figure class="thumb"><img src="webp/524.webp" alt="백하준 식당" loading="lazy" /><figcaption><b>524</b> 식당</figcaption></figure>
+        <figure class="thumb"><img src="webp/525.webp" alt="백하준 엿보기" loading="lazy" /><figcaption><b>525</b> 엿보기</figcaption></figure>
+        <figure class="thumb"><img src="webp/526.webp" alt="백하준 기지개" loading="lazy" /><figcaption><b>526</b> 기지개</figcaption></figure>
+        <figure class="thumb"><img src="webp/527.webp" alt="백하준 수호" loading="lazy" /><figcaption><b>527</b> 수호</figcaption></figure>
+        <figure class="thumb"><img src="webp/528.webp" alt="백하준 클로즈업" loading="lazy" /><figcaption><b>528</b> 클로즈업</figcaption></figure>
+        <figure class="thumb"><img src="webp/529.webp" alt="백하준 나란히 걷기" loading="lazy" /><figcaption><b>529</b> 나란히 걷기</figcaption></figure>
+        <figure class="thumb"><img src="webp/530.webp" alt="백하준 유물" loading="lazy" /><figcaption><b>530</b> 유물</figcaption></figure>
+        <figure class="thumb"><img src="webp/531.webp" alt="백하준 창고" loading="lazy" /><figcaption><b>531</b> 창고</figcaption></figure>
+        <figure class="thumb"><img src="webp/532.webp" alt="백하준 노을" loading="lazy" /><figcaption><b>532</b> 노을</figcaption></figure>
+        <figure class="thumb"><img src="webp/533.webp" alt="백하준 사복" loading="lazy" /><figcaption><b>533</b> 사복</figcaption></figure>
+        <figure class="thumb"><img src="webp/534.webp" alt="백하준 전술복" loading="lazy" /><figcaption><b>534</b> 전술복</figcaption></figure>
+        <figure class="thumb"><img src="webp/535.webp" alt="백하준 소파" loading="lazy" /><figcaption><b>535</b> 소파</figcaption></figure>
+        <figure class="thumb"><img src="webp/536.webp" alt="백하준 정전" loading="lazy" /><figcaption><b>536</b> 정전</figcaption></figure>
+        <figure class="thumb"><img src="webp/537.webp" alt="백하준 붕대" loading="lazy" /><figcaption><b>537</b> 붕대</figcaption></figure>
+        <figure class="thumb"><img src="webp/538.webp" alt="백하준 웃음" loading="lazy" /><figcaption><b>538</b> 웃음</figcaption></figure>
+        <figure class="thumb"><img src="webp/539.webp" alt="백하준 경계음" loading="lazy" /><figcaption><b>539</b> 경계음</figcaption></figure>
+        <figure class="thumb"><img src="webp/540.webp" alt="백하준 손짓" loading="lazy" /><figcaption><b>540</b> 손짓</figcaption></figure>
+      </div>
+    </details>
+    <details class="gal-group" id="gal-bg">
+      <summary>격리시설 · 이상현상 <span>541 ~ 590 · 50컷</span></summary>
+      <div class="gal-grid">
+      <figure class="thumb"><img src="webp/541.webp" alt="격리 관찰실" loading="lazy" /><figcaption><b>541</b> 격리 관찰실</figcaption></figure>
+      <figure class="thumb"><img src="webp/542.webp" alt="중앙 연구 복도" loading="lazy" /><figcaption><b>542</b> 중앙 연구 복도</figcaption></figure>
+      <figure class="thumb"><img src="webp/543.webp" alt="격리 붕괴 경보" loading="lazy" /><figcaption><b>543</b> 격리 붕괴 경보</figcaption></figure>
+      <figure class="thumb"><img src="webp/544.webp" alt="중앙 지휘 통제실" loading="lazy" /><figcaption><b>544</b> 중앙 지휘 통제실</figcaption></figure>
+      <figure class="thumb"><img src="webp/545.webp" alt="기밀 아카이브 보관고" loading="lazy" /><figcaption><b>545</b> 기밀 아카이브 보관고</figcaption></figure>
+      <figure class="thumb"><img src="webp/546.webp" alt="발광 변칙 정원" loading="lazy" /><figcaption><b>546</b> 발광 변칙 정원</figcaption></figure>
+      <figure class="thumb"><img src="webp/547.webp" alt="심층 격리 엘리베이터" loading="lazy" /><figcaption><b>547</b> 심층 격리 엘리베이터</figcaption></figure>
+      <figure class="thumb"><img src="webp/548.webp" alt="야간 휴게실" loading="lazy" /><figcaption><b>548</b> 야간 휴게실</figcaption></figure>
+      <figure class="thumb"><img src="webp/549.webp" alt="의료 격리실" loading="lazy" /><figcaption><b>549</b> 의료 격리실</figcaption></figure>
+      <figure class="thumb"><img src="webp/550.webp" alt="기밀 문서실" loading="lazy" /><figcaption><b>550</b> 기밀 문서실</figcaption></figure>
+      <figure class="thumb"><img src="webp/551.webp" alt="파손된 격리 유리" loading="lazy" /><figcaption><b>551</b> 파손된 격리 유리</figcaption></figure>
+      <figure class="thumb"><img src="webp/552.webp" alt="설산 야간 정문" loading="lazy" /><figcaption><b>552</b> 설산 야간 정문</figcaption></figure>
+      <figure class="thumb"><img src="webp/553.webp" alt="지하 무기고" loading="lazy" /><figcaption><b>553</b> 지하 무기고</figcaption></figure>
+      <figure class="thumb"><img src="webp/554.webp" alt="자정의 식당" loading="lazy" /><figcaption><b>554</b> 자정의 식당</figcaption></figure>
+      <figure class="thumb"><img src="webp/555.webp" alt="심해 압력 수조실" loading="lazy" /><figcaption><b>555</b> 심해 압력 수조실</figcaption></figure>
+      <figure class="thumb"><img src="webp/556.webp" alt="부유하는 기하학 유물" loading="lazy" /><figcaption><b>556</b> 부유하는 기하학 유물</figcaption></figure>
+      <figure class="thumb"><img src="webp/557.webp" alt="덩굴에 잠긴 폐쇄 구역" loading="lazy" /><figcaption><b>557</b> 덩굴에 잠긴 폐쇄 구역</figcaption></figure>
+      <figure class="thumb"><img src="webp/558.webp" alt="국장 집무실" loading="lazy" /><figcaption><b>558</b> 국장 집무실</figcaption></figure>
+      <figure class="thumb"><img src="webp/559.webp" alt="제독 에어록" loading="lazy" /><figcaption><b>559</b> 제독 에어록</figcaption></figure>
+      <figure class="thumb"><img src="webp/560.webp" alt="새벽 헬기 착륙장" loading="lazy" /><figcaption><b>560</b> 새벽 헬기 착륙장</figcaption></figure>
+      <figure class="thumb"><img src="webp/561.webp" alt="공간 균열 시험장" loading="lazy" /><figcaption><b>561</b> 공간 균열 시험장</figcaption></figure>
+      <figure class="thumb"><img src="webp/562.webp" alt="취조실" loading="lazy" /><figcaption><b>562</b> 취조실</figcaption></figure>
+      <figure class="thumb"><img src="webp/563.webp" alt="서버 코어실" loading="lazy" /><figcaption><b>563</b> 서버 코어실</figcaption></figure>
+      <figure class="thumb"><img src="webp/564.webp" alt="지하 모노레일" loading="lazy" /><figcaption><b>564</b> 지하 모노레일</figcaption></figure>
+      <figure class="thumb"><img src="webp/565.webp" alt="전투 시뮬레이션 훈련장" loading="lazy" /><figcaption><b>565</b> 전투 시뮬레이션 훈련장</figcaption></figure>
+      <figure class="thumb"><img src="webp/566.webp" alt="빗속 위장 시가지" loading="lazy" /><figcaption><b>566</b> 빗속 위장 시가지</figcaption></figure>
+      <figure class="thumb"><img src="webp/567.webp" alt="고대 석판 격리조" loading="lazy" /><figcaption><b>567</b> 고대 석판 격리조</figcaption></figure>
+      <figure class="thumb"><img src="webp/568.webp" alt="붉은 달" loading="lazy" /><figcaption><b>568</b> 붉은 달</figcaption></figure>
+      <figure class="thumb"><img src="webp/569.webp" alt="관리관 기숙사" loading="lazy" /><figcaption><b>569</b> 관리관 기숙사</figcaption></figure>
+      <figure class="thumb"><img src="webp/570.webp" alt="봉쇄 방폭문" loading="lazy" /><figcaption><b>570</b> 봉쇄 방폭문</figcaption></figure>
+      <figure class="thumb"><img src="webp/571.webp" alt="황금 깃털의 예배당" loading="lazy" /><figcaption><b>571</b> 황금 깃털의 예배당</figcaption></figure>
+      <figure class="thumb"><img src="webp/572.webp" alt="극저온 냉동 보관실" loading="lazy" /><figcaption><b>572</b> 극저온 냉동 보관실</figcaption></figure>
+      <figure class="thumb"><img src="webp/573.webp" alt="폭주한 실험실" loading="lazy" /><figcaption><b>573</b> 폭주한 실험실</figcaption></figure>
+      <figure class="thumb"><img src="webp/574.webp" alt="지하 저수조" loading="lazy" /><figcaption><b>574</b> 지하 저수조</figcaption></figure>
+      <figure class="thumb"><img src="webp/575.webp" alt="MTF 장갑차량 격납고" loading="lazy" /><figcaption><b>575</b> MTF 장갑차량 격납고</figcaption></figure>
+      <figure class="thumb"><img src="webp/576.webp" alt="무한 거울 방" loading="lazy" /><figcaption><b>576</b> 무한 거울 방</figcaption></figure>
+      <figure class="thumb"><img src="webp/577.webp" alt="뇌전 시험실" loading="lazy" /><figcaption><b>577</b> 뇌전 시험실</figcaption></figure>
+      <figure class="thumb"><img src="webp/578.webp" alt="옥상 정원" loading="lazy" /><figcaption><b>578</b> 옥상 정원</figcaption></figure>
+      <figure class="thumb"><img src="webp/579.webp" alt="멈춘 태엽 유물" loading="lazy" /><figcaption><b>579</b> 멈춘 태엽 유물</figcaption></figure>
+      <figure class="thumb"><img src="webp/580.webp" alt="비상 벙커" loading="lazy" /><figcaption><b>580</b> 비상 벙커</figcaption></figure>
+      <figure class="thumb"><img src="webp/581.webp" alt="은안개 숲 경계" loading="lazy" /><figcaption><b>581</b> 은안개 숲 경계</figcaption></figure>
+      <figure class="thumb"><img src="webp/582.webp" alt="홀로그램 브리핑 룸" loading="lazy" /><figcaption><b>582</b> 홀로그램 브리핑 룸</figcaption></figure>
+      <figure class="thumb"><img src="webp/583.webp" alt="발전기 터빈 홀" loading="lazy" /><figcaption><b>583</b> 발전기 터빈 홀</figcaption></figure>
+      <figure class="thumb"><img src="webp/584.webp" alt="흑요석 차원문" loading="lazy" /><figcaption><b>584</b> 흑요석 차원문</figcaption></figure>
+      <figure class="thumb"><img src="webp/585.webp" alt="지하철 보급로" loading="lazy" /><figcaption><b>585</b> 지하철 보급로</figcaption></figure>
+      <figure class="thumb"><img src="webp/586.webp" alt="행정동 아트리움" loading="lazy" /><figcaption><b>586</b> 행정동 아트리움</figcaption></figure>
+      <figure class="thumb"><img src="webp/587.webp" alt="레이저 보안 그리드" loading="lazy" /><figcaption><b>587</b> 레이저 보안 그리드</figcaption></figure>
+      <figure class="thumb"><img src="webp/588.webp" alt="몰수 유물 보관함" loading="lazy" /><figcaption><b>588</b> 몰수 유물 보관함</figcaption></figure>
+      <figure class="thumb"><img src="webp/589.webp" alt="돌파된 정문" loading="lazy" /><figcaption><b>589</b> 돌파된 정문</figcaption></figure>
+      <figure class="thumb"><img src="webp/590.webp" alt="위기 종료 후의 석양" loading="lazy" /><figcaption><b>590</b> 위기 종료 후의 석양</figcaption></figure>
+      </div>
+    </details>
+    <details class="gal-group" id="gal-prologue">
+      <summary>프롤로그 웹툰 <span>591 ~ 600 · 10컷</span></summary>
+      <div class="gal-grid pro-grid">
+      <figure class="thumb pro"><img src="webp/591.webp" alt="폭우 속 제13격리구역 정문" loading="lazy" /><figcaption><b>591</b> 폭우 속 제13격리구역 정문</figcaption></figure>
+      <figure class="thumb pro"><img src="webp/592.webp" alt="B13까지 내려가는 유리 엘리베이터" loading="lazy" /><figcaption><b>592</b> B13까지 내려가는 유리 엘리베이터</figcaption></figure>
+      <figure class="thumb pro"><img src="webp/593.webp" alt="최도진 국장의 보안 키카드" loading="lazy" /><figcaption><b>593</b> 최도진 국장의 보안 키카드</figcaption></figure>
+      <figure class="thumb pro"><img src="webp/594.webp" alt="SECTOR-13 백색 복도" loading="lazy" /><figcaption><b>594</b> SECTOR-13 백색 복도</figcaption></figure>
+      <figure class="thumb pro"><img src="webp/595.webp" alt="붉은 비상 사이렌" loading="lazy" /><figcaption><b>595</b> 붉은 비상 사이렌</figcaption></figure>
+      <figure class="thumb pro"><img src="webp/596.webp" alt="안개 속에서 나타난 루나" loading="lazy" /><figcaption><b>596</b> 안개 속에서 나타난 루나</figcaption></figure>
+      <figure class="thumb pro"><img src="webp/597.webp" alt="유리벽 너머의 미호" loading="lazy" /><figcaption><b>597</b> 유리벽 너머의 미호</figcaption></figure>
+      <figure class="thumb pro"><img src="webp/598.webp" alt="격리진 위의 세라핌" loading="lazy" /><figcaption><b>598</b> 격리진 위의 세라핌</figcaption></figure>
+      <figure class="thumb pro"><img src="webp/599.webp" alt="강시은·한서연과 15개체 홀로그램" loading="lazy" /><figcaption><b>599</b> 강시은·한서연과 15개체 홀로그램</figcaption></figure>
+      <figure class="thumb pro"><img src="webp/600.webp" alt="15개 격리실이 내려다보이는 중앙 관측 데크" loading="lazy" /><figcaption><b>600</b> 15개 격리실이 내려다보이는 중앙 관측 데크</figcaption></figure>
+      </div>
+    </details>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>제13격리구역: 변칙 개체 관리국 — 크랙 인터랙티브 스토리 세계관 아카이브 · 이미지 600장(001–600) · 표지 1장</p>
+    <p>이미지 주소 규칙: <code>https://skswhffu0-hash.github.io/eclipse-seoul/site-13/webp/NNN.webp</code> (NNN = 001~600)</p>
+  </div>
+</footer>
+</body>
+</html>
